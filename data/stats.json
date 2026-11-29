@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-28T15:34:59.664Z",
+  "generatedAt": "2026-11-29T15:36:45.804Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 830,
-  "totalInstitutions": 122,
-  "totalCitations": 10,
-  "averageCitations": 0.1,
-  "openAccessRatio": 0.775,
+  "totalResearchers": 682,
+  "totalInstitutions": 152,
+  "totalCitations": 262,
+  "averageCitations": 1.6,
+  "openAccessRatio": 0.86875,
   "weeklySeries": [
     {
       "weekStart": "2026-11-23",
@@ -15,195 +15,191 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 44
-    },
-    {
-      "label": "Computer science",
-      "count": 12
-    },
-    {
-      "label": "Chemistry",
-      "count": 6
-    },
-    {
-      "label": "Mathematics",
-      "count": 5
+      "count": 18
     },
     {
       "label": "Psychology",
+      "count": 9
+    },
+    {
+      "label": "Computer science",
+      "count": 8
+    },
+    {
+      "label": "Mathematics",
+      "count": 6
+    },
+    {
+      "label": "Physics",
       "count": 5
     },
     {
-      "label": "Biology",
-      "count": 4
-    },
-    {
       "label": "Humanities",
+      "count": 5
+    },
+    {
+      "label": "Political science",
       "count": 3
     },
     {
-      "label": "Materials science",
+      "label": "Mental health",
       "count": 3
     },
     {
-      "label": "Business",
-      "count": 3
+      "label": "Social media",
+      "count": 2
     },
     {
-      "label": "Context (archaeology)",
+      "label": "Sociology",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi",
-      "count": 6
+      "label": "Centre National de la Recherche Scientifique",
+      "count": 3
     },
     {
-      "label": "Universitas PGRI Argopuro Jember",
-      "count": 5
+      "label": "Tarsus University",
+      "count": 3
     },
     {
-      "label": "Sapienza University of Rome",
+      "label": "Muhammadiyah University of Surakarta",
+      "count": 3
+    },
+    {
+      "label": "Universidade de São Paulo",
       "count": 2
     },
     {
-      "label": "Universitat de València",
+      "label": "University of Michigan",
       "count": 2
     },
     {
-      "label": "Sultan Ageng Tirtayasa University",
+      "label": "Cardiff University",
       "count": 2
     },
     {
-      "label": "Universitas Bina Darma",
+      "label": "Stanford University",
       "count": 2
     },
     {
-      "label": "Shandong University of Traditional Chinese Medicine",
+      "label": "University of Otago",
       "count": 2
     },
     {
-      "label": "Aarhus University",
-      "count": 1
+      "label": "University of York",
+      "count": 2
     },
     {
-      "label": "Charles University",
-      "count": 1
-    },
-    {
-      "label": "Universidad Autónoma de Madrid",
-      "count": 1
+      "label": "Mersin Üniversitesi",
+      "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 35
+      "label": "US",
+      "count": 24
     },
     {
       "label": "ID",
-      "count": 29
+      "count": 23
     },
     {
-      "label": "IN",
+      "label": "CN",
+      "count": 19
+    },
+    {
+      "label": "TR",
+      "count": 14
+    },
+    {
+      "label": "DE",
+      "count": 10
+    },
+    {
+      "label": "GB",
       "count": 9
     },
     {
-      "label": "ES",
-      "count": 8
+      "label": "NZ",
+      "count": 7
     },
     {
-      "label": "US",
+      "label": "BR",
       "count": 6
     },
     {
-      "label": "IT",
+      "label": "CA",
+      "count": 5
+    },
+    {
+      "label": "FR",
       "count": 4
-    },
-    {
-      "label": "CZ",
-      "count": 4
-    },
-    {
-      "label": "EG",
-      "count": 4
-    },
-    {
-      "label": "ZA",
-      "count": 3
-    },
-    {
-      "label": "KR",
-      "count": 3
     }
   ],
   "topResearchers": [
     {
-      "label": "Mihaela Zavolan",
-      "count": 39557
+      "label": "Philip L. De Jager",
+      "count": 120335
     },
     {
-      "label": "Jiří Damborský",
-      "count": 21235
+      "label": "Alán Aspuru‐Guzik",
+      "count": 117321
     },
     {
-      "label": "Alexander Schmidt",
-      "count": 18031
+      "label": "Masashi Fujita",
+      "count": 20218
     },
     {
-      "label": "Salvatore Piscuoglio",
-      "count": 13946
+      "label": "Jihan Kim",
+      "count": 17257
     },
     {
-      "label": "Zbyněk Prokop",
-      "count": 7388
+      "label": "Vilas Menon",
+      "count": 16338
     },
     {
-      "label": "Lukáš Kubala",
-      "count": 6086
+      "label": "Bernard Ng",
+      "count": 8919
     },
     {
-      "label": "David Bednář",
-      "count": 5924
+      "label": "Chris Gaiteri",
+      "count": 8033
     },
     {
-      "label": "Rasheed Adegbola Adeleke",
-      "count": 4926
+      "label": "Elisa D’Este",
+      "count": 5719
     },
     {
-      "label": "Asier González",
-      "count": 2974
+      "label": "Jishu Xu",
+      "count": 5456
     },
     {
-      "label": "Ashira Roopnarain",
-      "count": 2490
+      "label": "Kátia de Paiva Lopes",
+      "count": 4338
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 108
+      "count": 136
     },
     {
       "label": "Hospital / healthcare",
-      "count": 20
+      "count": 14
     },
     {
       "label": "Research facility",
-      "count": 5
+      "count": 11
     },
     {
       "label": "Government",
-      "count": 1
+      "count": 5
     },
     {
-      "label": "Organization",
-      "count": 1
-    },
-    {
-      "label": "Archive",
-      "count": 1
+      "label": "Nonprofit / institute",
+      "count": 2
     }
   ]
 }
