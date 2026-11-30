@@ -1,205 +1,205 @@
 {
-  "generatedAt": "2026-11-29T15:36:45.804Z",
+  "generatedAt": "2026-11-30T19:18:16.573Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 682,
-  "totalInstitutions": 152,
-  "totalCitations": 262,
-  "averageCitations": 1.6,
-  "openAccessRatio": 0.86875,
+  "totalResearchers": 508,
+  "totalInstitutions": 110,
+  "totalCitations": 38,
+  "averageCitations": 0.2,
+  "openAccessRatio": 0.96875,
   "weeklySeries": [
     {
-      "weekStart": "2026-11-23",
+      "weekStart": "2026-11-30",
       "count": 160
     }
   ],
   "topConcepts": [
     {
-      "label": "Medicine",
-      "count": 18
-    },
-    {
-      "label": "Psychology",
-      "count": 9
-    },
-    {
-      "label": "Computer science",
-      "count": 8
+      "label": "Physics",
+      "count": 16
     },
     {
       "label": "Mathematics",
-      "count": 6
+      "count": 15
     },
     {
-      "label": "Physics",
+      "label": "Process (computing)",
+      "count": 12
+    },
+    {
+      "label": "Medicine",
+      "count": 10
+    },
+    {
+      "label": "Psychology",
+      "count": 10
+    },
+    {
+      "label": "Computer science",
       "count": 5
     },
     {
-      "label": "Humanities",
-      "count": 5
-    },
-    {
-      "label": "Political science",
+      "label": "Econometrics",
       "count": 3
-    },
-    {
-      "label": "Mental health",
-      "count": 3
-    },
-    {
-      "label": "Social media",
-      "count": 2
     },
     {
       "label": "Sociology",
+      "count": 2
+    },
+    {
+      "label": "Artificial intelligence",
+      "count": 2
+    },
+    {
+      "label": "Statistics",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Centre National de la Recherche Scientifique",
+      "label": "Universitas Negeri Surabaya",
+      "count": 12
+    },
+    {
+      "label": "University of Brawijaya",
+      "count": 12
+    },
+    {
+      "label": "University of Singaperbangsa Karawang",
+      "count": 11
+    },
+    {
+      "label": "Universitas Gadjah Mada",
+      "count": 4
+    },
+    {
+      "label": "Universitas Nahdlatul Ulama Surabaya",
+      "count": 4
+    },
+    {
+      "label": "Universidad de Guadalajara",
+      "count": 4
+    },
+    {
+      "label": "Hasanuddin University",
       "count": 3
     },
     {
-      "label": "Tarsus University",
+      "label": "IPB University",
       "count": 3
     },
     {
-      "label": "Muhammadiyah University of Surakarta",
+      "label": "Tanjungpura University",
       "count": 3
     },
     {
-      "label": "Universidade de São Paulo",
-      "count": 2
-    },
-    {
-      "label": "University of Michigan",
-      "count": 2
-    },
-    {
-      "label": "Cardiff University",
-      "count": 2
-    },
-    {
-      "label": "Stanford University",
-      "count": 2
-    },
-    {
-      "label": "University of Otago",
-      "count": 2
-    },
-    {
-      "label": "University of York",
-      "count": 2
-    },
-    {
-      "label": "Mersin Üniversitesi",
+      "label": "Universitas Borobudur",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "US",
-      "count": 24
+      "label": "ID",
+      "count": 105
     },
     {
-      "label": "ID",
-      "count": 23
+      "label": "US",
+      "count": 13
     },
     {
       "label": "CN",
-      "count": 19
-    },
-    {
-      "label": "TR",
-      "count": 14
-    },
-    {
-      "label": "DE",
       "count": 10
     },
     {
-      "label": "GB",
-      "count": 9
+      "label": "TR",
+      "count": 8
     },
     {
-      "label": "NZ",
-      "count": 7
-    },
-    {
-      "label": "BR",
-      "count": 6
-    },
-    {
-      "label": "CA",
-      "count": 5
-    },
-    {
-      "label": "FR",
+      "label": "MX",
       "count": 4
+    },
+    {
+      "label": "MA",
+      "count": 4
+    },
+    {
+      "label": "IN",
+      "count": 2
+    },
+    {
+      "label": "MY",
+      "count": 2
+    },
+    {
+      "label": "KE",
+      "count": 2
+    },
+    {
+      "label": "SA",
+      "count": 1
     }
   ],
   "topResearchers": [
     {
-      "label": "Philip L. De Jager",
-      "count": 120335
+      "label": "Luca Izzo",
+      "count": 17062
     },
     {
-      "label": "Alán Aspuru‐Guzik",
-      "count": 117321
+      "label": "Orlando Luongo",
+      "count": 8211
     },
     {
-      "label": "Masashi Fujita",
-      "count": 20218
+      "label": "Marco Muccino",
+      "count": 3174
     },
     {
-      "label": "Jihan Kim",
-      "count": 17257
+      "label": "Fang Wang",
+      "count": 2437
     },
     {
-      "label": "Vilas Menon",
-      "count": 16338
+      "label": "Chaoyu Quan",
+      "count": 1328
     },
     {
-      "label": "Bernard Ng",
-      "count": 8919
+      "label": "Asep Erik Nugraha",
+      "count": 534
     },
     {
-      "label": "Chris Gaiteri",
-      "count": 8033
+      "label": "Risma Fitriani",
+      "count": 473
     },
     {
-      "label": "Elisa D’Este",
-      "count": 5719
+      "label": "Chang‐Yu Guo",
+      "count": 436
     },
     {
-      "label": "Jishu Xu",
-      "count": 5456
+      "label": "Fahriza Nurul Azizah",
+      "count": 414
     },
     {
-      "label": "Kátia de Paiva Lopes",
-      "count": 4338
+      "label": "A’yunin Sofro",
+      "count": 297
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 136
+      "count": 155
     },
     {
       "label": "Hospital / healthcare",
-      "count": 14
+      "count": 5
     },
     {
       "label": "Research facility",
-      "count": 11
-    },
-    {
-      "label": "Government",
-      "count": 5
+      "count": 2
     },
     {
       "label": "Nonprofit / institute",
       "count": 2
+    },
+    {
+      "label": "Government",
+      "count": 1
     }
   ]
 }
