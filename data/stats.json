@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-30T19:18:16.573Z",
+  "generatedAt": "2026-12-02T02:38:47.060Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 508,
-  "totalInstitutions": 110,
-  "totalCitations": 38,
-  "averageCitations": 0.2,
-  "openAccessRatio": 0.96875,
+  "totalResearchers": 550,
+  "totalInstitutions": 155,
+  "totalCitations": 81,
+  "averageCitations": 0.5,
+  "openAccessRatio": 0.7375,
   "weeklySeries": [
     {
       "weekStart": "2026-11-30",
@@ -14,191 +14,195 @@
   ],
   "topConcepts": [
     {
-      "label": "Physics",
-      "count": 16
-    },
-    {
-      "label": "Mathematics",
-      "count": 15
-    },
-    {
-      "label": "Process (computing)",
-      "count": 12
+      "label": "Psychology",
+      "count": 30
     },
     {
       "label": "Medicine",
-      "count": 10
+      "count": 17
     },
     {
-      "label": "Psychology",
-      "count": 10
-    },
-    {
-      "label": "Computer science",
+      "label": "Biology",
       "count": 5
     },
     {
-      "label": "Econometrics",
+      "label": "Computer science",
+      "count": 4
+    },
+    {
+      "label": "Structural equation modeling",
       "count": 3
     },
     {
-      "label": "Sociology",
-      "count": 2
+      "label": "Psychosocial",
+      "count": 3
     },
     {
-      "label": "Artificial intelligence",
-      "count": 2
+      "label": "Physics",
+      "count": 3
     },
     {
-      "label": "Statistics",
-      "count": 2
+      "label": "Political science",
+      "count": 3
+    },
+    {
+      "label": "Philosophy",
+      "count": 3
+    },
+    {
+      "label": "Materials science",
+      "count": 3
     }
   ],
   "topInstitutions": [
     {
-      "label": "Universitas Negeri Surabaya",
-      "count": 12
+      "label": "Samarkand State Medical Institute",
+      "count": 9
     },
     {
-      "label": "University of Brawijaya",
-      "count": 12
+      "label": "Termez University of Economics and Service",
+      "count": 7
     },
     {
-      "label": "University of Singaperbangsa Karawang",
-      "count": 11
+      "label": "Bukhara State Medical Institute named after Abu Ali ibn Sino",
+      "count": 6
     },
     {
-      "label": "Universitas Gadjah Mada",
+      "label": "INTI International University",
+      "count": 5
+    },
+    {
+      "label": "University of Santo Tomas",
       "count": 4
     },
     {
-      "label": "Universitas Nahdlatul Ulama Surabaya",
+      "label": "Andijan State Medical Institute",
       "count": 4
     },
     {
-      "label": "Universidad de Guadalajara",
+      "label": "Tashkent State Agrarian University",
       "count": 4
     },
     {
-      "label": "Hasanuddin University",
+      "label": "Tashkent State Medical University",
       "count": 3
     },
     {
-      "label": "IPB University",
+      "label": "Kokand University",
       "count": 3
     },
     {
-      "label": "Tanjungpura University",
+      "label": "Al al-Bayt University",
       "count": 3
-    },
-    {
-      "label": "Universitas Borobudur",
-      "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "ID",
-      "count": 105
+      "label": "UZ",
+      "count": 45
     },
     {
-      "label": "US",
+      "label": "ID",
+      "count": 24
+    },
+    {
+      "label": "IN",
       "count": 13
     },
     {
       "label": "CN",
+      "count": 12
+    },
+    {
+      "label": "US",
+      "count": 12
+    },
+    {
+      "label": "PH",
+      "count": 11
+    },
+    {
+      "label": "GB",
       "count": 10
     },
     {
-      "label": "TR",
-      "count": 8
-    },
-    {
-      "label": "MX",
-      "count": 4
-    },
-    {
-      "label": "MA",
-      "count": 4
-    },
-    {
-      "label": "IN",
-      "count": 2
+      "label": "DE",
+      "count": 7
     },
     {
       "label": "MY",
-      "count": 2
+      "count": 6
     },
     {
-      "label": "KE",
-      "count": 2
-    },
-    {
-      "label": "SA",
-      "count": 1
+      "label": "JO",
+      "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Luca Izzo",
-      "count": 17062
+      "label": "Johan P. Wagemans",
+      "count": 22173
     },
     {
-      "label": "Orlando Luongo",
-      "count": 8211
+      "label": "Hugo Mercier",
+      "count": 15436
     },
     {
-      "label": "Marco Muccino",
-      "count": 3174
+      "label": "Yoed Nissan Kenett",
+      "count": 10347
     },
     {
-      "label": "Fang Wang",
-      "count": 2437
+      "label": "Nina H. M. Kupper",
+      "count": 6780
     },
     {
-      "label": "Chaoyu Quan",
-      "count": 1328
+      "label": "H.J.A. van Bakel",
+      "count": 5478
     },
     {
-      "label": "Asep Erik Nugraha",
-      "count": 534
+      "label": "Philipp Doebler",
+      "count": 3880
     },
     {
-      "label": "Risma Fitriani",
-      "count": 473
+      "label": "Boris Forthmann",
+      "count": 3792
     },
     {
-      "label": "Chang‐Yu Guo",
-      "count": 436
+      "label": "Yubo Hou",
+      "count": 3681
     },
     {
-      "label": "Fahriza Nurul Azizah",
-      "count": 414
+      "label": "Lisa Bardach",
+      "count": 3466
     },
     {
-      "label": "A’yunin Sofro",
-      "count": 297
+      "label": "Yvonne Kammerer",
+      "count": 3213
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 155
+      "count": 173
     },
     {
       "label": "Hospital / healthcare",
-      "count": 5
+      "count": 23
     },
     {
       "label": "Research facility",
+      "count": 4
+    },
+    {
+      "label": "Government",
+      "count": 3
+    },
+    {
+      "label": "Company",
       "count": 2
     },
     {
       "label": "Nonprofit / institute",
-      "count": 2
-    },
-    {
-      "label": "Government",
       "count": 1
     }
   ]
