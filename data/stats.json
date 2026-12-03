@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T02:38:47.060Z",
+  "generatedAt": "2026-12-03T07:28:49.487Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 550,
-  "totalInstitutions": 155,
-  "totalCitations": 81,
-  "averageCitations": 0.5,
-  "openAccessRatio": 0.7375,
+  "totalResearchers": 453,
+  "totalInstitutions": 141,
+  "totalCitations": 39,
+  "averageCitations": 0.2,
+  "openAccessRatio": 0.6625,
   "weeklySeries": [
     {
       "weekStart": "2026-11-30",
@@ -14,16 +14,16 @@
   ],
   "topConcepts": [
     {
+      "label": "Process (computing)",
+      "count": 21
+    },
+    {
       "label": "Psychology",
-      "count": 30
-    },
-    {
-      "label": "Medicine",
-      "count": 17
-    },
-    {
-      "label": "Biology",
       "count": 5
+    },
+    {
+      "label": "Physics",
+      "count": 4
     },
     {
       "label": "Computer science",
@@ -34,172 +34,168 @@
       "count": 3
     },
     {
-      "label": "Psychosocial",
+      "label": "Business administration",
       "count": 3
     },
     {
-      "label": "Physics",
+      "label": "Tourism",
       "count": 3
     },
     {
-      "label": "Political science",
-      "count": 3
-    },
-    {
-      "label": "Philosophy",
+      "label": "Digital transformation",
       "count": 3
     },
     {
       "label": "Materials science",
       "count": 3
+    },
+    {
+      "label": "Medicine",
+      "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Samarkand State Medical Institute",
-      "count": 9
+      "label": "National Academy of Sciences of Ukraine",
+      "count": 10
     },
     {
-      "label": "Termez University of Economics and Service",
-      "count": 7
-    },
-    {
-      "label": "Bukhara State Medical Institute named after Abu Ali ibn Sino",
-      "count": 6
-    },
-    {
-      "label": "INTI International University",
+      "label": "Azzaytuna University",
       "count": 5
     },
     {
-      "label": "University of Santo Tomas",
+      "label": "University of Gharyan",
+      "count": 5
+    },
+    {
+      "label": "Federal Penitentiary Service",
       "count": 4
     },
     {
-      "label": "Andijan State Medical Institute",
+      "label": "Alasmarya Islamic University",
       "count": 4
     },
     {
-      "label": "Tashkent State Agrarian University",
-      "count": 4
-    },
-    {
-      "label": "Tashkent State Medical University",
+      "label": "Sayyid Muhammad bin Ali al-Sanusi Islamic University",
       "count": 3
     },
     {
-      "label": "Kokand University",
+      "label": "Misurata University",
       "count": 3
     },
     {
-      "label": "Al al-Bayt University",
+      "label": "University of Tripoli",
       "count": 3
+    },
+    {
+      "label": "University of Warwick",
+      "count": 2
+    },
+    {
+      "label": "Columbia University",
+      "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "UZ",
-      "count": 45
+      "label": "LY",
+      "count": 31
     },
     {
-      "label": "ID",
-      "count": 24
-    },
-    {
-      "label": "IN",
-      "count": 13
-    },
-    {
-      "label": "CN",
-      "count": 12
+      "label": "RU",
+      "count": 16
     },
     {
       "label": "US",
+      "count": 16
+    },
+    {
+      "label": "ID",
+      "count": 15
+    },
+    {
+      "label": "UA",
+      "count": 14
+    },
+    {
+      "label": "UZ",
       "count": 12
     },
     {
-      "label": "PH",
-      "count": 11
-    },
-    {
-      "label": "GB",
+      "label": "CN",
       "count": 10
     },
     {
-      "label": "DE",
+      "label": "IN",
+      "count": 10
+    },
+    {
+      "label": "GB",
       "count": 7
     },
     {
-      "label": "MY",
-      "count": 6
-    },
-    {
-      "label": "JO",
-      "count": 6
+      "label": "GE",
+      "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "Johan P. Wagemans",
-      "count": 22173
+      "label": "David Alan Bennett",
+      "count": 201953
     },
     {
-      "label": "Hugo Mercier",
-      "count": 15436
+      "label": "Philip L. De Jager",
+      "count": 120626
     },
     {
-      "label": "Yoed Nissan Kenett",
-      "count": 10347
+      "label": "R. Chornock",
+      "count": 61529
     },
     {
-      "label": "Nina H. M. Kupper",
-      "count": 6780
+      "label": "M. R. Drout",
+      "count": 23391
     },
     {
-      "label": "H.J.A. van Bakel",
-      "count": 5478
+      "label": "Luca Pinello",
+      "count": 19351
     },
     {
-      "label": "Philipp Doebler",
-      "count": 3880
+      "label": "Gao Wang",
+      "count": 15321
     },
     {
-      "label": "Boris Forthmann",
-      "count": 3792
+      "label": "Zhijian Li",
+      "count": 14925
     },
     {
-      "label": "Yubo Hou",
-      "count": 3681
+      "label": "Philip S. Muirhead",
+      "count": 10588
     },
     {
-      "label": "Lisa Bardach",
-      "count": 3466
+      "label": "Pier-Emmanuel Tremblay",
+      "count": 9985
     },
     {
-      "label": "Yvonne Kammerer",
-      "count": 3213
+      "label": "Hans‐Ulrich Klein",
+      "count": 9676
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 173
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 23
-    },
-    {
-      "label": "Research facility",
-      "count": 4
+      "count": 148
     },
     {
       "label": "Government",
-      "count": 3
+      "count": 19
     },
     {
-      "label": "Company",
-      "count": 2
+      "label": "Hospital / healthcare",
+      "count": 9
+    },
+    {
+      "label": "Research facility",
+      "count": 3
     },
     {
       "label": "Nonprofit / institute",
