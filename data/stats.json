@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-03T07:28:49.487Z",
+  "generatedAt": "2026-12-04T14:54:10.227Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 453,
-  "totalInstitutions": 141,
-  "totalCitations": 39,
-  "averageCitations": 0.2,
-  "openAccessRatio": 0.6625,
+  "totalResearchers": 544,
+  "totalInstitutions": 118,
+  "totalCitations": 17,
+  "averageCitations": 0.1,
+  "openAccessRatio": 0.63125,
   "weeklySeries": [
     {
       "weekStart": "2026-11-30",
@@ -14,191 +14,195 @@
   ],
   "topConcepts": [
     {
-      "label": "Process (computing)",
-      "count": 21
-    },
-    {
       "label": "Psychology",
-      "count": 5
-    },
-    {
-      "label": "Physics",
-      "count": 4
+      "count": 10
     },
     {
       "label": "Computer science",
-      "count": 4
+      "count": 10
     },
     {
-      "label": "Structural equation modeling",
-      "count": 3
+      "label": "Humanities",
+      "count": 10
     },
     {
-      "label": "Business administration",
-      "count": 3
-    },
-    {
-      "label": "Tourism",
-      "count": 3
-    },
-    {
-      "label": "Digital transformation",
-      "count": 3
-    },
-    {
-      "label": "Materials science",
-      "count": 3
+      "label": "Physics",
+      "count": 8
     },
     {
       "label": "Medicine",
-      "count": 2
+      "count": 8
+    },
+    {
+      "label": "Political science",
+      "count": 7
+    },
+    {
+      "label": "Philosophy",
+      "count": 5
+    },
+    {
+      "label": "Materials science",
+      "count": 4
+    },
+    {
+      "label": "Process (computing)",
+      "count": 4
+    },
+    {
+      "label": "Biology",
+      "count": 4
     }
   ],
   "topInstitutions": [
     {
-      "label": "National Academy of Sciences of Ukraine",
-      "count": 10
+      "label": "Ural Federal University",
+      "count": 6
     },
     {
-      "label": "Azzaytuna University",
-      "count": 5
-    },
-    {
-      "label": "University of Gharyan",
-      "count": 5
-    },
-    {
-      "label": "Federal Penitentiary Service",
-      "count": 4
-    },
-    {
-      "label": "Alasmarya Islamic University",
-      "count": 4
-    },
-    {
-      "label": "Sayyid Muhammad bin Ali al-Sanusi Islamic University",
+      "label": "Universidad Veracruzana",
       "count": 3
     },
     {
-      "label": "Misurata University",
+      "label": "Universidad de Xalapa",
       "count": 3
     },
     {
-      "label": "University of Tripoli",
+      "label": "Peking University",
       "count": 3
     },
     {
-      "label": "University of Warwick",
+      "label": "Universitas Muhammadiyah Bandung",
       "count": 2
     },
     {
-      "label": "Columbia University",
+      "label": "Universitas Islam Negeri Imam Bonjol Padang",
+      "count": 2
+    },
+    {
+      "label": "Russian Academy of Sciences",
+      "count": 2
+    },
+    {
+      "label": "El Colegio de Veracruz",
+      "count": 2
+    },
+    {
+      "label": "Nakhchivan State University",
+      "count": 2
+    },
+    {
+      "label": "Ewha Womans University",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "LY",
-      "count": 31
+      "label": "CN",
+      "count": 23
     },
     {
       "label": "RU",
       "count": 16
     },
     {
-      "label": "US",
-      "count": 16
-    },
-    {
-      "label": "ID",
-      "count": 15
-    },
-    {
-      "label": "UA",
-      "count": 14
-    },
-    {
-      "label": "UZ",
+      "label": "MX",
       "count": 12
     },
     {
-      "label": "CN",
-      "count": 10
+      "label": "US",
+      "count": 12
     },
     {
-      "label": "IN",
-      "count": 10
+      "label": "ID",
+      "count": 11
+    },
+    {
+      "label": "UA",
+      "count": 8
     },
     {
       "label": "GB",
-      "count": 7
+      "count": 6
     },
     {
-      "label": "GE",
+      "label": "IN",
+      "count": 6
+    },
+    {
+      "label": "AU",
+      "count": 5
+    },
+    {
+      "label": "KR",
       "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "David Alan Bennett",
-      "count": 201953
+      "label": "A. V. Filippenko",
+      "count": 213497
     },
     {
-      "label": "Philip L. De Jager",
-      "count": 120626
+      "label": "Alberto Sesana",
+      "count": 39876
     },
     {
-      "label": "R. Chornock",
-      "count": 61529
+      "label": "K. Azalee Bostroem",
+      "count": 34370
     },
     {
-      "label": "M. R. Drout",
-      "count": 23391
+      "label": "Stefano Valenti",
+      "count": 31146
     },
     {
-      "label": "Luca Pinello",
-      "count": 19351
+      "label": "Luc Dessart",
+      "count": 24409
     },
     {
-      "label": "Gao Wang",
-      "count": 15321
+      "label": "Thomas G. Brink",
+      "count": 9774
     },
     {
-      "label": "Zhijian Li",
-      "count": 14925
+      "label": "David Izquierdo–Villalba",
+      "count": 6511
     },
     {
-      "label": "Philip S. Muirhead",
-      "count": 10588
+      "label": "Quirino D’Amato",
+      "count": 1185
     },
     {
-      "label": "Pier-Emmanuel Tremblay",
-      "count": 9985
+      "label": "E. Cataldi",
+      "count": 393
     },
     {
-      "label": "Hans‐Ulrich Klein",
-      "count": 9676
+      "label": "Fabio Rigamonti",
+      "count": 303
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 148
-    },
-    {
-      "label": "Government",
-      "count": 19
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 9
+      "count": 119
     },
     {
       "label": "Research facility",
-      "count": 3
+      "count": 7
+    },
+    {
+      "label": "Hospital / healthcare",
+      "count": 6
+    },
+    {
+      "label": "Government",
+      "count": 2
     },
     {
       "label": "Nonprofit / institute",
+      "count": 1
+    },
+    {
+      "label": "Organization",
       "count": 1
     }
   ]
