@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T14:54:10.227Z",
+  "generatedAt": "2026-12-05T15:40:36.698Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 544,
-  "totalInstitutions": 118,
-  "totalCitations": 17,
-  "averageCitations": 0.1,
-  "openAccessRatio": 0.63125,
+  "totalResearchers": 583,
+  "totalInstitutions": 85,
+  "totalCitations": 3,
+  "averageCitations": 0,
+  "openAccessRatio": 0.85,
   "weeklySeries": [
     {
       "weekStart": "2026-11-30",
@@ -14,195 +14,191 @@
   ],
   "topConcepts": [
     {
-      "label": "Psychology",
-      "count": 10
-    },
-    {
-      "label": "Computer science",
-      "count": 10
+      "label": "Medicine",
+      "count": 29
     },
     {
       "label": "Humanities",
-      "count": 10
+      "count": 9
     },
     {
-      "label": "Physics",
+      "label": "Computer science",
       "count": 8
     },
     {
-      "label": "Medicine",
-      "count": 8
+      "label": "Psychology",
+      "count": 6
     },
     {
       "label": "Political science",
-      "count": 7
-    },
-    {
-      "label": "Philosophy",
       "count": 5
     },
     {
       "label": "Materials science",
-      "count": 4
+      "count": 5
+    },
+    {
+      "label": "Environmental science",
+      "count": 3
     },
     {
       "label": "Process (computing)",
-      "count": 4
+      "count": 3
     },
     {
-      "label": "Biology",
-      "count": 4
+      "label": "Indonesian",
+      "count": 3
+    },
+    {
+      "label": "Interoperability",
+      "count": 3
     }
   ],
   "topInstitutions": [
     {
-      "label": "Ural Federal University",
-      "count": 6
+      "label": "Universidad de Málaga",
+      "count": 5
     },
     {
-      "label": "Universidad Veracruzana",
+      "label": "Politecnica Salesiana University",
+      "count": 5
+    },
+    {
+      "label": "Universidad Laica Eloy Alfaro de Manabí",
       "count": 3
     },
     {
-      "label": "Universidad de Xalapa",
+      "label": "Sultan Agung Islamic University",
       "count": 3
     },
     {
-      "label": "Peking University",
+      "label": "Universitas Negeri Surabaya",
       "count": 3
     },
     {
-      "label": "Universitas Muhammadiyah Bandung",
+      "label": "Namangan davlat texnika universiteti",
+      "count": 3
+    },
+    {
+      "label": "Khoo Teck Puat Hospital",
       "count": 2
     },
     {
-      "label": "Universitas Islam Negeri Imam Bonjol Padang",
+      "label": "Savitribai Phule Pune University",
       "count": 2
     },
     {
-      "label": "Russian Academy of Sciences",
+      "label": "State University of Makassar",
       "count": 2
     },
     {
-      "label": "El Colegio de Veracruz",
-      "count": 2
-    },
-    {
-      "label": "Nakhchivan State University",
-      "count": 2
-    },
-    {
-      "label": "Ewha Womans University",
+      "label": "Agricultural Research Center",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 23
-    },
-    {
-      "label": "RU",
-      "count": 16
-    },
-    {
-      "label": "MX",
-      "count": 12
-    },
-    {
-      "label": "US",
-      "count": 12
-    },
-    {
       "label": "ID",
-      "count": 11
+      "count": 30
     },
     {
-      "label": "UA",
-      "count": 8
-    },
-    {
-      "label": "GB",
-      "count": 6
+      "label": "EC",
+      "count": 9
     },
     {
       "label": "IN",
+      "count": 9
+    },
+    {
+      "label": "DE",
+      "count": 8
+    },
+    {
+      "label": "ES",
       "count": 6
     },
     {
-      "label": "AU",
+      "label": "UZ",
       "count": 5
     },
     {
-      "label": "KR",
+      "label": "BR",
+      "count": 5
+    },
+    {
+      "label": "US",
+      "count": 5
+    },
+    {
+      "label": "EG",
       "count": 4
+    },
+    {
+      "label": "SG",
+      "count": 3
     }
   ],
   "topResearchers": [
     {
-      "label": "A. V. Filippenko",
-      "count": 213497
+      "label": "Vishal Girishchandra Shelat",
+      "count": 13272
     },
     {
-      "label": "Alberto Sesana",
-      "count": 39876
+      "label": "Wolfgang Gaissmaier",
+      "count": 12669
     },
     {
-      "label": "K. Azalee Bostroem",
-      "count": 34370
+      "label": "Koki Uno",
+      "count": 2863
     },
     {
-      "label": "Stefano Valenti",
-      "count": 31146
+      "label": "Kai Siang Chan",
+      "count": 2444
     },
     {
-      "label": "Luc Dessart",
-      "count": 24409
+      "label": "Ángel Torres-Toukoumidis",
+      "count": 2100
     },
     {
-      "label": "Thomas G. Brink",
-      "count": 9774
+      "label": "Chidozie Charles Nnaji",
+      "count": 1844
     },
     {
-      "label": "David Izquierdo–Villalba",
-      "count": 6511
+      "label": "Oliver Damm",
+      "count": 1631
     },
     {
-      "label": "Quirino D’Amato",
-      "count": 1185
+      "label": "Mengmeng Wang",
+      "count": 1399
     },
     {
-      "label": "E. Cataldi",
-      "count": 393
+      "label": "Hideki Nakamoto",
+      "count": 1327
     },
     {
-      "label": "Fabio Rigamonti",
-      "count": 303
+      "label": "Yuedong Wang",
+      "count": 1315
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 119
-    },
-    {
-      "label": "Research facility",
-      "count": 7
+      "count": 91
     },
     {
       "label": "Hospital / healthcare",
-      "count": 6
+      "count": 10
     },
     {
-      "label": "Government",
+      "label": "Research facility",
+      "count": 4
+    },
+    {
+      "label": "Archive",
       "count": 2
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 1
-    },
-    {
-      "label": "Organization",
+      "label": "Company",
       "count": 1
     }
   ]
