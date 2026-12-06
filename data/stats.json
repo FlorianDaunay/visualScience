@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T15:40:36.698Z",
+  "generatedAt": "2026-12-06T15:42:24.698Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 583,
-  "totalInstitutions": 85,
-  "totalCitations": 3,
-  "averageCitations": 0,
-  "openAccessRatio": 0.85,
+  "totalResearchers": 693,
+  "totalInstitutions": 188,
+  "totalCitations": 151,
+  "averageCitations": 0.9,
+  "openAccessRatio": 0.925,
   "weeklySeries": [
     {
       "weekStart": "2026-11-30",
@@ -15,22 +15,22 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 29
+      "count": 12
     },
     {
-      "label": "Humanities",
-      "count": 9
-    },
-    {
-      "label": "Computer science",
-      "count": 8
+      "label": "Mathematics",
+      "count": 7
     },
     {
       "label": "Psychology",
       "count": 6
     },
     {
-      "label": "Political science",
+      "label": "Physics",
+      "count": 6
+    },
+    {
+      "label": "Process (computing)",
       "count": 5
     },
     {
@@ -38,167 +38,179 @@
       "count": 5
     },
     {
-      "label": "Environmental science",
+      "label": "Computer science",
+      "count": 5
+    },
+    {
+      "label": "Business administration",
+      "count": 4
+    },
+    {
+      "label": "Political science",
       "count": 3
     },
     {
-      "label": "Process (computing)",
-      "count": 3
-    },
-    {
-      "label": "Indonesian",
-      "count": 3
-    },
-    {
-      "label": "Interoperability",
-      "count": 3
+      "label": "Biology",
+      "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Universidad de Málaga",
-      "count": 5
+      "label": "Sultan Ageng Tirtayasa University",
+      "count": 8
     },
     {
-      "label": "Politecnica Salesiana University",
-      "count": 5
-    },
-    {
-      "label": "Universidad Laica Eloy Alfaro de Manabí",
+      "label": "Centre National de la Recherche Scientifique",
       "count": 3
     },
     {
-      "label": "Sultan Agung Islamic University",
-      "count": 3
-    },
-    {
-      "label": "Universitas Negeri Surabaya",
-      "count": 3
-    },
-    {
-      "label": "Namangan davlat texnika universiteti",
-      "count": 3
-    },
-    {
-      "label": "Khoo Teck Puat Hospital",
+      "label": "University of Pennsylvania",
       "count": 2
     },
     {
-      "label": "Savitribai Phule Pune University",
+      "label": "University of Vienna",
       "count": 2
     },
     {
-      "label": "State University of Makassar",
+      "label": "Goethe University Frankfurt",
       "count": 2
     },
     {
-      "label": "Agricultural Research Center",
+      "label": "The University of Tokyo",
+      "count": 2
+    },
+    {
+      "label": "University of Basrah",
+      "count": 2
+    },
+    {
+      "label": "Stony Brook University",
+      "count": 2
+    },
+    {
+      "label": "Princeton University",
+      "count": 2
+    },
+    {
+      "label": "Al-Qasim Green University",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "ID",
-      "count": 30
+      "label": "US",
+      "count": 41
     },
     {
-      "label": "EC",
-      "count": 9
+      "label": "ID",
+      "count": 25
+    },
+    {
+      "label": "CN",
+      "count": 20
     },
     {
       "label": "IN",
-      "count": 9
+      "count": 19
     },
     {
       "label": "DE",
+      "count": 16
+    },
+    {
+      "label": "JP",
       "count": 8
     },
     {
+      "label": "FR",
+      "count": 5
+    },
+    {
+      "label": "IQ",
+      "count": 5
+    },
+    {
       "label": "ES",
-      "count": 6
-    },
-    {
-      "label": "UZ",
       "count": 5
     },
     {
-      "label": "BR",
+      "label": "KR",
       "count": 5
-    },
-    {
-      "label": "US",
-      "count": 5
-    },
-    {
-      "label": "EG",
-      "count": 4
-    },
-    {
-      "label": "SG",
-      "count": 3
     }
   ],
   "topResearchers": [
     {
-      "label": "Vishal Girishchandra Shelat",
-      "count": 13272
+      "label": "Xin Yao",
+      "count": 74800
     },
     {
-      "label": "Wolfgang Gaissmaier",
-      "count": 12669
+      "label": "Drew Weissman",
+      "count": 49330
     },
     {
-      "label": "Koki Uno",
-      "count": 2863
+      "label": "Bernard Legras",
+      "count": 9705
     },
     {
-      "label": "Kai Siang Chan",
-      "count": 2444
+      "label": "Houping Ni",
+      "count": 7566
     },
     {
-      "label": "Ángel Torres-Toukoumidis",
-      "count": 2100
+      "label": "Si‐Han Wu",
+      "count": 7256
     },
     {
-      "label": "Chidozie Charles Nnaji",
-      "count": 1844
+      "label": "Marcos Kalinowski",
+      "count": 6372
     },
     {
-      "label": "Oliver Damm",
-      "count": 1631
+      "label": "Hiroki Sayama",
+      "count": 5913
     },
     {
-      "label": "Mengmeng Wang",
-      "count": 1399
+      "label": "Daniel Méndez",
+      "count": 5477
     },
     {
-      "label": "Hideki Nakamoto",
-      "count": 1327
+      "label": "Honghong Sun",
+      "count": 4755
     },
     {
-      "label": "Yuedong Wang",
-      "count": 1315
+      "label": "Jacob W. Myerson",
+      "count": 4401
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 91
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 10
+      "count": 165
     },
     {
       "label": "Research facility",
+      "count": 15
+    },
+    {
+      "label": "Government",
+      "count": 11
+    },
+    {
+      "label": "Hospital / healthcare",
+      "count": 9
+    },
+    {
+      "label": "Nonprofit / institute",
       "count": 4
     },
     {
-      "label": "Archive",
-      "count": 2
+      "label": "Company",
+      "count": 1
     },
     {
-      "label": "Company",
+      "label": "Archive",
+      "count": 1
+    },
+    {
+      "label": "Organization",
       "count": 1
     }
   ]
