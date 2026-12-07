@@ -1,217 +1,205 @@
 {
-  "generatedAt": "2026-12-06T15:42:24.698Z",
+  "generatedAt": "2026-12-07T19:40:44.432Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 693,
+  "totalResearchers": 783,
   "totalInstitutions": 188,
-  "totalCitations": 151,
-  "averageCitations": 0.9,
-  "openAccessRatio": 0.925,
+  "totalCitations": 13,
+  "averageCitations": 0.1,
+  "openAccessRatio": 0.4875,
   "weeklySeries": [
     {
-      "weekStart": "2026-11-30",
+      "weekStart": "2026-12-07",
       "count": 160
     }
   ],
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 12
-    },
-    {
-      "label": "Mathematics",
-      "count": 7
-    },
-    {
-      "label": "Psychology",
-      "count": 6
+      "count": 16
     },
     {
       "label": "Physics",
-      "count": 6
-    },
-    {
-      "label": "Process (computing)",
-      "count": 5
+      "count": 12
     },
     {
       "label": "Materials science",
+      "count": 10
+    },
+    {
+      "label": "Psychology",
+      "count": 7
+    },
+    {
+      "label": "Political science",
+      "count": 7
+    },
+    {
+      "label": "Chemistry",
       "count": 5
     },
     {
       "label": "Computer science",
-      "count": 5
-    },
-    {
-      "label": "Business administration",
       "count": 4
     },
     {
-      "label": "Political science",
+      "label": "Artificial intelligence",
       "count": 3
     },
     {
-      "label": "Biology",
+      "label": "Humanities",
+      "count": 3
+    },
+    {
+      "label": "Landslide",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Sultan Ageng Tirtayasa University",
-      "count": 8
-    },
-    {
-      "label": "Centre National de la Recherche Scientifique",
+      "label": "Hangzhou Dianzi University",
       "count": 3
     },
     {
-      "label": "University of Pennsylvania",
+      "label": "University of Cambridge",
       "count": 2
     },
     {
-      "label": "University of Vienna",
+      "label": "University of Mississippi Medical Center",
       "count": 2
     },
     {
-      "label": "Goethe University Frankfurt",
+      "label": "Riau University",
       "count": 2
     },
     {
-      "label": "The University of Tokyo",
+      "label": "Johns Hopkins University",
       "count": 2
     },
     {
-      "label": "University of Basrah",
+      "label": "Wayne State University",
       "count": 2
     },
     {
-      "label": "Stony Brook University",
+      "label": "Utrecht University",
       "count": 2
     },
     {
-      "label": "Princeton University",
+      "label": "National Chengchi University",
       "count": 2
     },
     {
-      "label": "Al-Qasim Green University",
+      "label": "Vignan's Foundation for Science, Technology & Research",
+      "count": 2
+    },
+    {
+      "label": "Fu Jen Catholic University",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "US",
-      "count": 41
-    },
-    {
-      "label": "ID",
-      "count": 25
-    },
-    {
       "label": "CN",
-      "count": 20
+      "count": 45
+    },
+    {
+      "label": "US",
+      "count": 26
     },
     {
       "label": "IN",
-      "count": 19
+      "count": 17
+    },
+    {
+      "label": "GB",
+      "count": 10
+    },
+    {
+      "label": "AU",
+      "count": 10
+    },
+    {
+      "label": "IT",
+      "count": 9
+    },
+    {
+      "label": "ID",
+      "count": 7
+    },
+    {
+      "label": "TW",
+      "count": 7
+    },
+    {
+      "label": "TR",
+      "count": 6
     },
     {
       "label": "DE",
-      "count": 16
-    },
-    {
-      "label": "JP",
-      "count": 8
-    },
-    {
-      "label": "FR",
-      "count": 5
-    },
-    {
-      "label": "IQ",
-      "count": 5
-    },
-    {
-      "label": "ES",
-      "count": 5
-    },
-    {
-      "label": "KR",
       "count": 5
     }
   ],
   "topResearchers": [
     {
-      "label": "Xin Yao",
-      "count": 74800
+      "label": "R. Ciolfi",
+      "count": 88491
     },
     {
-      "label": "Drew Weissman",
-      "count": 49330
+      "label": "Michela Mapelli",
+      "count": 56749
     },
     {
-      "label": "Bernard Legras",
-      "count": 9705
+      "label": "Ralf Stephan Klessen",
+      "count": 53398
     },
     {
-      "label": "Houping Ni",
-      "count": 7566
+      "label": "Om Sharan Salafia",
+      "count": 51960
     },
     {
-      "label": "Si‐Han Wu",
-      "count": 7256
+      "label": "Marta Volonteri",
+      "count": 46356
     },
     {
-      "label": "Marcos Kalinowski",
-      "count": 6372
+      "label": "K. Azalee Bostroem",
+      "count": 34429
     },
     {
-      "label": "Hiroki Sayama",
-      "count": 5913
+      "label": "Luc Dessart",
+      "count": 24421
     },
     {
-      "label": "Daniel Méndez",
-      "count": 5477
+      "label": "A. Celotti",
+      "count": 22810
     },
     {
-      "label": "Honghong Sun",
-      "count": 4755
+      "label": "Manuel Arca Sedda",
+      "count": 10835
     },
     {
-      "label": "Jacob W. Myerson",
-      "count": 4401
+      "label": "Jintong Tang",
+      "count": 7842
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 165
-    },
-    {
-      "label": "Research facility",
-      "count": 15
-    },
-    {
-      "label": "Government",
-      "count": 11
+      "count": 164
     },
     {
       "label": "Hospital / healthcare",
-      "count": 9
+      "count": 25
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 4
+      "label": "Government",
+      "count": 7
+    },
+    {
+      "label": "Research facility",
+      "count": 2
     },
     {
       "label": "Company",
-      "count": 1
-    },
-    {
-      "label": "Archive",
-      "count": 1
-    },
-    {
-      "label": "Organization",
-      "count": 1
+      "count": 2
     }
   ]
 }
