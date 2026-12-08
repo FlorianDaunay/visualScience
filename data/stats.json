@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T19:40:44.432Z",
+  "generatedAt": "2026-12-08T18:33:00.004Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 783,
-  "totalInstitutions": 188,
-  "totalCitations": 13,
-  "averageCitations": 0.1,
-  "openAccessRatio": 0.4875,
+  "totalResearchers": 647,
+  "totalInstitutions": 180,
+  "totalCitations": 36,
+  "averageCitations": 0.2,
+  "openAccessRatio": 0.575,
   "weeklySeries": [
     {
       "weekStart": "2026-12-07",
@@ -15,191 +15,199 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 16
-    },
-    {
-      "label": "Physics",
-      "count": 12
-    },
-    {
-      "label": "Materials science",
       "count": 10
     },
     {
+      "label": "Physics",
+      "count": 9
+    },
+    {
+      "label": "Seismology",
+      "count": 8
+    },
+    {
+      "label": "Induced seismicity",
+      "count": 8
+    },
+    {
+      "label": "Geology",
+      "count": 8
+    },
+    {
       "label": "Psychology",
-      "count": 7
-    },
-    {
-      "label": "Political science",
-      "count": 7
-    },
-    {
-      "label": "Chemistry",
-      "count": 5
+      "count": 8
     },
     {
       "label": "Computer science",
-      "count": 4
+      "count": 7
     },
     {
-      "label": "Artificial intelligence",
+      "label": "Epicenter",
+      "count": 7
+    },
+    {
+      "label": "Materials science",
       "count": 3
     },
     {
-      "label": "Humanities",
-      "count": 3
-    },
-    {
-      "label": "Landslide",
+      "label": "Accreditation",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Hangzhou Dianzi University",
+      "label": "Geophysical Survey",
+      "count": 8
+    },
+    {
+      "label": "University of South Africa",
       "count": 3
     },
     {
-      "label": "University of Cambridge",
+      "label": "Hindustan Institute of Technology and Science",
       "count": 2
     },
     {
-      "label": "University of Mississippi Medical Center",
+      "label": "Bennett University",
       "count": 2
     },
     {
-      "label": "Riau University",
+      "label": "Newcastle University",
       "count": 2
     },
     {
-      "label": "Johns Hopkins University",
+      "label": "Tunis El Manar University",
       "count": 2
     },
     {
-      "label": "Wayne State University",
+      "label": "China University of Petroleum, East China",
       "count": 2
     },
     {
-      "label": "Utrecht University",
+      "label": "Changzhou University",
       "count": 2
     },
     {
-      "label": "National Chengchi University",
-      "count": 2
+      "label": "The University of Sydney",
+      "count": 1
     },
     {
-      "label": "Vignan's Foundation for Science, Technology & Research",
-      "count": 2
-    },
-    {
-      "label": "Fu Jen Catholic University",
-      "count": 2
+      "label": "National University of Singapore",
+      "count": 1
     }
   ],
   "topCountries": [
     {
       "label": "CN",
-      "count": 45
+      "count": 35
     },
     {
       "label": "US",
-      "count": 26
-    },
-    {
-      "label": "IN",
-      "count": 17
-    },
-    {
-      "label": "GB",
-      "count": 10
-    },
-    {
-      "label": "AU",
-      "count": 10
-    },
-    {
-      "label": "IT",
-      "count": 9
+      "count": 28
     },
     {
       "label": "ID",
+      "count": 15
+    },
+    {
+      "label": "GB",
+      "count": 12
+    },
+    {
+      "label": "IN",
+      "count": 9
+    },
+    {
+      "label": "RU",
+      "count": 8
+    },
+    {
+      "label": "AU",
       "count": 7
     },
     {
-      "label": "TW",
+      "label": "GH",
       "count": 7
-    },
-    {
-      "label": "TR",
-      "count": 6
     },
     {
       "label": "DE",
+      "count": 5
+    },
+    {
+      "label": "PT",
       "count": 5
     }
   ],
   "topResearchers": [
     {
-      "label": "R. Ciolfi",
-      "count": 88491
+      "label": "Andrés M. Lozano",
+      "count": 92461
     },
     {
-      "label": "Michela Mapelli",
-      "count": 56749
+      "label": "E. Lellouch",
+      "count": 29754
     },
     {
-      "label": "Ralf Stephan Klessen",
-      "count": 53398
+      "label": "Christoph Stampfer",
+      "count": 20221
     },
     {
-      "label": "Om Sharan Salafia",
-      "count": 51960
+      "label": "William D. Hutchison",
+      "count": 16548
     },
     {
-      "label": "Marta Volonteri",
-      "count": 46356
+      "label": "Thierry Fouchet",
+      "count": 12759
     },
     {
-      "label": "K. Azalee Bostroem",
-      "count": 34429
+      "label": "Mojgan Hodaie",
+      "count": 12714
     },
     {
-      "label": "Luc Dessart",
-      "count": 24421
+      "label": "Miloš R. Popović",
+      "count": 12659
     },
     {
-      "label": "A. Celotti",
-      "count": 22810
+      "label": "Suneil Kumar Kalia",
+      "count": 10838
     },
     {
-      "label": "Manuel Arca Sedda",
-      "count": 10835
+      "label": "R. Moreno",
+      "count": 10599
     },
     {
-      "label": "Jintong Tang",
-      "count": 7842
+      "label": "Ajay Jasra",
+      "count": 7833
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 164
+      "count": 157
     },
     {
       "label": "Hospital / healthcare",
-      "count": 25
-    },
-    {
-      "label": "Government",
-      "count": 7
+      "count": 18
     },
     {
       "label": "Research facility",
-      "count": 2
+      "count": 13
+    },
+    {
+      "label": "Government",
+      "count": 4
+    },
+    {
+      "label": "Organization",
+      "count": 1
+    },
+    {
+      "label": "Nonprofit / institute",
+      "count": 1
     },
     {
       "label": "Company",
-      "count": 2
+      "count": 1
     }
   ]
 }
