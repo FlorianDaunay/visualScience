@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-08T18:33:00.004Z",
+  "generatedAt": "2026-12-09T21:06:49.740Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 647,
-  "totalInstitutions": 180,
-  "totalCitations": 36,
-  "averageCitations": 0.2,
-  "openAccessRatio": 0.575,
+  "totalResearchers": 1094,
+  "totalInstitutions": 197,
+  "totalCitations": 67,
+  "averageCitations": 0.4,
+  "openAccessRatio": 0.78125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-07",
@@ -15,198 +15,202 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 10
+      "count": 27
     },
     {
       "label": "Physics",
-      "count": 9
-    },
-    {
-      "label": "Seismology",
-      "count": 8
-    },
-    {
-      "label": "Induced seismicity",
-      "count": 8
-    },
-    {
-      "label": "Geology",
-      "count": 8
-    },
-    {
-      "label": "Psychology",
-      "count": 8
-    },
-    {
-      "label": "Computer science",
-      "count": 7
-    },
-    {
-      "label": "Epicenter",
-      "count": 7
+      "count": 14
     },
     {
       "label": "Materials science",
+      "count": 9
+    },
+    {
+      "label": "Computer science",
+      "count": 6
+    },
+    {
+      "label": "Psychology",
+      "count": 4
+    },
+    {
+      "label": "Biology",
       "count": 3
     },
     {
-      "label": "Accreditation",
+      "label": "Process (computing)",
+      "count": 3
+    },
+    {
+      "label": "Solver",
+      "count": 2
+    },
+    {
+      "label": "Perception",
+      "count": 2
+    },
+    {
+      "label": "Chemistry",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Geophysical Survey",
-      "count": 8
+      "label": "University of the Basque Country",
+      "count": 4
     },
     {
-      "label": "University of South Africa",
-      "count": 3
-    },
-    {
-      "label": "Hindustan Institute of Technology and Science",
+      "label": "Chulalongkorn University",
       "count": 2
     },
     {
-      "label": "Bennett University",
+      "label": "Post Graduate Institute of Medical Education and Research",
       "count": 2
     },
     {
-      "label": "Newcastle University",
+      "label": "Sanjay Gandhi Post Graduate Institute of Medical Sciences",
       "count": 2
     },
     {
-      "label": "Tunis El Manar University",
+      "label": "Chinese Academy of Sciences",
       "count": 2
     },
     {
-      "label": "China University of Petroleum, East China",
+      "label": "Centre National de la Recherche Scientifique",
       "count": 2
     },
     {
-      "label": "Changzhou University",
+      "label": "Anna University, Chennai",
       "count": 2
     },
     {
-      "label": "The University of Sydney",
+      "label": "Institut Islam Mamba'ul 'Ulum Surakarta",
+      "count": 2
+    },
+    {
+      "label": "Sekolah Tinggi Agama Islam Al Jami Banjarmasin",
       "count": 1
     },
     {
-      "label": "National University of Singapore",
+      "label": "Universitas Islam Negeri Antasari Banjarmasin",
       "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 35
-    },
-    {
       "label": "US",
-      "count": 28
+      "count": 25
     },
     {
-      "label": "ID",
-      "count": 15
+      "label": "IT",
+      "count": 24
     },
     {
-      "label": "GB",
-      "count": 12
+      "label": "CN",
+      "count": 20
     },
     {
       "label": "IN",
-      "count": 9
+      "count": 17
     },
     {
-      "label": "RU",
-      "count": 8
+      "label": "ES",
+      "count": 16
     },
     {
-      "label": "AU",
-      "count": 7
+      "label": "FR",
+      "count": 14
     },
     {
-      "label": "GH",
+      "label": "ID",
+      "count": 11
+    },
+    {
+      "label": "GB",
+      "count": 10
+    },
+    {
+      "label": "TH",
       "count": 7
     },
     {
       "label": "DE",
-      "count": 5
-    },
-    {
-      "label": "PT",
-      "count": 5
+      "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Andrés M. Lozano",
-      "count": 92461
+      "label": "C. A. L. Bailer‐Jones",
+      "count": 65393
     },
     {
-      "label": "E. Lellouch",
-      "count": 29754
+      "label": "Antonella Vallenari",
+      "count": 52463
     },
     {
-      "label": "Christoph Stampfer",
-      "count": 20221
+      "label": "L. Eyer",
+      "count": 49622
     },
     {
-      "label": "William D. Hutchison",
-      "count": 16548
+      "label": "C. Babusiaux",
+      "count": 49282
     },
     {
-      "label": "Thierry Fouchet",
-      "count": 12759
+      "label": "F. Arenou",
+      "count": 48852
     },
     {
-      "label": "Mojgan Hodaie",
-      "count": 12714
+      "label": "R. Andrae",
+      "count": 48650
     },
     {
-      "label": "Miloš R. Popović",
-      "count": 12659
+      "label": "T. Prusti",
+      "count": 47597
     },
     {
-      "label": "Suneil Kumar Kalia",
-      "count": 10838
+      "label": "Jos H. J. de Bruijne",
+      "count": 47219
     },
     {
-      "label": "R. Moreno",
-      "count": 10599
+      "label": "X. Luri",
+      "count": 45581
     },
     {
-      "label": "Ajay Jasra",
-      "count": 7833
+      "label": "J. Sahlmann",
+      "count": 41208
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 157
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 18
+      "count": 150
     },
     {
       "label": "Research facility",
-      "count": 13
+      "count": 25
+    },
+    {
+      "label": "Hospital / healthcare",
+      "count": 12
     },
     {
       "label": "Government",
-      "count": 4
-    },
-    {
-      "label": "Organization",
-      "count": 1
+      "count": 11
     },
     {
       "label": "Nonprofit / institute",
-      "count": 1
+      "count": 3
+    },
+    {
+      "label": "Organization",
+      "count": 3
     },
     {
       "label": "Company",
+      "count": 2
+    },
+    {
+      "label": "Archive",
       "count": 1
     }
   ]
