@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-09T21:06:49.740Z",
+  "generatedAt": "2026-12-10T22:50:58.825Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 1094,
-  "totalInstitutions": 197,
-  "totalCitations": 67,
-  "averageCitations": 0.4,
-  "openAccessRatio": 0.78125,
+  "totalResearchers": 518,
+  "totalInstitutions": 113,
+  "totalCitations": 83,
+  "averageCitations": 0.5,
+  "openAccessRatio": 0.55625,
   "weeklySeries": [
     {
       "weekStart": "2026-12-07",
@@ -14,65 +14,69 @@
   ],
   "topConcepts": [
     {
+      "label": "Process (computing)",
+      "count": 19
+    },
+    {
+      "label": "Mathematics",
+      "count": 12
+    },
+    {
       "label": "Medicine",
-      "count": 27
+      "count": 12
     },
     {
       "label": "Physics",
-      "count": 14
-    },
-    {
-      "label": "Materials science",
       "count": 9
     },
     {
       "label": "Computer science",
-      "count": 6
+      "count": 8
     },
     {
-      "label": "Psychology",
+      "label": "Humanities",
+      "count": 5
+    },
+    {
+      "label": "Political science",
       "count": 4
     },
     {
-      "label": "Biology",
+      "label": "Context (archaeology)",
       "count": 3
     },
     {
-      "label": "Process (computing)",
-      "count": 3
-    },
-    {
-      "label": "Solver",
+      "label": "Business",
       "count": 2
     },
     {
-      "label": "Perception",
-      "count": 2
-    },
-    {
-      "label": "Chemistry",
+      "label": "Remuneration",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "University of the Basque Country",
+      "label": "Slovene Ethnographic Museum",
+      "count": 6
+    },
+    {
+      "label": "Kutafin Moscow State Law University",
+      "count": 5
+    },
+    {
+      "label": "University of Ljubljana",
       "count": 4
     },
     {
-      "label": "Chulalongkorn University",
+      "label": "Sekolah Tinggi Agama Islam Al Jami Banjarmasin",
       "count": 2
     },
     {
-      "label": "Post Graduate Institute of Medical Education and Research",
+      "label": "Universitas Islam Negeri Antasari Banjarmasin",
       "count": 2
     },
     {
-      "label": "Sanjay Gandhi Post Graduate Institute of Medical Sciences",
-      "count": 2
-    },
-    {
-      "label": "Chinese Academy of Sciences",
+      "label": "University of California San Diego",
       "count": 2
     },
     {
@@ -80,126 +84,122 @@
       "count": 2
     },
     {
-      "label": "Anna University, Chennai",
+      "label": "Saratov State Academy of Law",
       "count": 2
     },
     {
-      "label": "Institut Islam Mamba'ul 'Ulum Surakarta",
+      "label": "Research Centre of the Slovenian Academy of Sciences and Arts",
       "count": 2
     },
     {
-      "label": "Sekolah Tinggi Agama Islam Al Jami Banjarmasin",
-      "count": 1
-    },
-    {
-      "label": "Universitas Islam Negeri Antasari Banjarmasin",
+      "label": "Indian Institute of Technology Madras",
       "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "US",
-      "count": 25
-    },
-    {
-      "label": "IT",
+      "label": "RU",
       "count": 24
     },
     {
+      "label": "US",
+      "count": 23
+    },
+    {
+      "label": "SI",
+      "count": 13
+    },
+    {
       "label": "CN",
-      "count": 20
-    },
-    {
-      "label": "IN",
-      "count": 17
-    },
-    {
-      "label": "ES",
-      "count": 16
-    },
-    {
-      "label": "FR",
-      "count": 14
-    },
-    {
-      "label": "ID",
       "count": 11
     },
     {
-      "label": "GB",
-      "count": 10
+      "label": "ID",
+      "count": 8
     },
     {
-      "label": "TH",
+      "label": "GB",
       "count": 7
     },
     {
+      "label": "AU",
+      "count": 5
+    },
+    {
+      "label": "FR",
+      "count": 4
+    },
+    {
       "label": "DE",
-      "count": 6
+      "count": 4
+    },
+    {
+      "label": "VN",
+      "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "C. A. L. Bailer‐Jones",
-      "count": 65393
+      "label": "H. Brendan McMahan",
+      "count": 93134
     },
     {
-      "label": "Antonella Vallenari",
-      "count": 52463
+      "label": "Pascal A. Oesch",
+      "count": 61718
     },
     {
-      "label": "L. Eyer",
-      "count": 49622
+      "label": "Christopher A. Choquette-Choo",
+      "count": 51409
     },
     {
-      "label": "C. Babusiaux",
-      "count": 49282
+      "label": "Jenny E. Greene",
+      "count": 35867
     },
     {
-      "label": "F. Arenou",
-      "count": 48852
+      "label": "Christina C. Williams",
+      "count": 29330
     },
     {
-      "label": "R. Andrae",
-      "count": 48650
+      "label": "Joel Leja",
+      "count": 23826
     },
     {
-      "label": "T. Prusti",
-      "count": 47597
+      "label": "Jorryt Matthee",
+      "count": 18209
     },
     {
-      "label": "Jos H. J. de Bruijne",
-      "count": 47219
+      "label": "Anna de Graaff",
+      "count": 16580
     },
     {
-      "label": "X. Luri",
-      "count": 45581
+      "label": "Monika Rauch Henzinger",
+      "count": 14652
     },
     {
-      "label": "J. Sahlmann",
-      "count": 41208
+      "label": "Francesco M. Valentino",
+      "count": 10851
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 150
-    },
-    {
-      "label": "Research facility",
-      "count": 25
+      "count": 90
     },
     {
       "label": "Hospital / healthcare",
       "count": 12
     },
     {
-      "label": "Government",
-      "count": 11
+      "label": "Research facility",
+      "count": 10
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 3
+      "label": "Archive",
+      "count": 6
+    },
+    {
+      "label": "Government",
+      "count": 6
     },
     {
       "label": "Organization",
@@ -207,10 +207,10 @@
     },
     {
       "label": "Company",
-      "count": 2
+      "count": 3
     },
     {
-      "label": "Archive",
+      "label": "Nonprofit / institute",
       "count": 1
     }
   ]
