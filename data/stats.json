@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-10T22:50:58.825Z",
+  "generatedAt": "2026-12-12T22:15:21.907Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 518,
-  "totalInstitutions": 113,
-  "totalCitations": 83,
-  "averageCitations": 0.5,
+  "totalResearchers": 591,
+  "totalInstitutions": 87,
+  "totalCitations": 5,
+  "averageCitations": 0,
   "openAccessRatio": 0.55625,
   "weeklySeries": [
     {
@@ -14,203 +14,195 @@
   ],
   "topConcepts": [
     {
-      "label": "Process (computing)",
-      "count": 19
+      "label": "Computer science",
+      "count": 41
     },
     {
-      "label": "Mathematics",
-      "count": 12
+      "label": "Psychology",
+      "count": 13
+    },
+    {
+      "label": "Process (computing)",
+      "count": 10
     },
     {
       "label": "Medicine",
-      "count": 12
-    },
-    {
-      "label": "Physics",
       "count": 9
     },
     {
-      "label": "Computer science",
-      "count": 8
+      "label": "Biology",
+      "count": 6
     },
     {
-      "label": "Humanities",
-      "count": 5
-    },
-    {
-      "label": "Political science",
-      "count": 4
-    },
-    {
-      "label": "Context (archaeology)",
+      "label": "Materials science",
       "count": 3
     },
     {
-      "label": "Business",
+      "label": "Mathematics",
+      "count": 3
+    },
+    {
+      "label": "Saliva",
+      "count": 3
+    },
+    {
+      "label": "Physics",
       "count": 2
     },
     {
-      "label": "Remuneration",
+      "label": "Mathematics education",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Slovene Ethnographic Museum",
-      "count": 6
-    },
-    {
-      "label": "Kutafin Moscow State Law University",
-      "count": 5
-    },
-    {
-      "label": "University of Ljubljana",
+      "label": "University of Dhaka",
       "count": 4
     },
     {
-      "label": "Sekolah Tinggi Agama Islam Al Jami Banjarmasin",
+      "label": "Ursuline College",
       "count": 2
     },
     {
-      "label": "Universitas Islam Negeri Antasari Banjarmasin",
+      "label": "Pakistan Institute of Medical Sciences",
       "count": 2
     },
     {
-      "label": "University of California San Diego",
+      "label": "Case Western Reserve University",
       "count": 2
     },
     {
-      "label": "Centre National de la Recherche Scientifique",
+      "label": "Universitas Pamulang",
       "count": 2
     },
     {
-      "label": "Saratov State Academy of Law",
+      "label": "Indonesia University of Education",
       "count": 2
     },
     {
-      "label": "Research Centre of the Slovenian Academy of Sciences and Arts",
+      "label": "Universitas Negeri Surabaya",
       "count": 2
     },
     {
-      "label": "Indian Institute of Technology Madras",
+      "label": "Universidad San Pedro",
+      "count": 1
+    },
+    {
+      "label": "Curtin University",
+      "count": 1
+    },
+    {
+      "label": "Edge Hill University",
       "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "RU",
-      "count": 24
+      "label": "ID",
+      "count": 21
     },
     {
       "label": "US",
-      "count": 23
-    },
-    {
-      "label": "SI",
       "count": 13
     },
     {
-      "label": "CN",
-      "count": 11
-    },
-    {
-      "label": "ID",
+      "label": "BD",
       "count": 8
     },
     {
-      "label": "GB",
-      "count": 7
+      "label": "PK",
+      "count": 6
     },
     {
       "label": "AU",
       "count": 5
     },
     {
-      "label": "FR",
+      "label": "PH",
+      "count": 5
+    },
+    {
+      "label": "GB",
       "count": 4
     },
     {
-      "label": "DE",
-      "count": 4
+      "label": "JP",
+      "count": 3
     },
     {
-      "label": "VN",
-      "count": 4
+      "label": "IN",
+      "count": 3
+    },
+    {
+      "label": "TH",
+      "count": 3
     }
   ],
   "topResearchers": [
     {
-      "label": "H. Brendan McMahan",
-      "count": 93134
+      "label": "Dale R. Nyholt",
+      "count": 69147
     },
     {
-      "label": "Pascal A. Oesch",
-      "count": 61718
+      "label": "Gavin F Pereira",
+      "count": 21576
     },
     {
-      "label": "Christopher A. Choquette-Choo",
-      "count": 51409
+      "label": "Tafadzwanashe Mabhaudhi",
+      "count": 16507
     },
     {
-      "label": "Jenny E. Greene",
-      "count": 35867
+      "label": "Tomoo Ogi",
+      "count": 9604
     },
     {
-      "label": "Christina C. Williams",
-      "count": 29330
+      "label": "Claudio Zilio",
+      "count": 7694
     },
     {
-      "label": "Joel Leja",
-      "count": 23826
+      "label": "Santiago López‐Ridaura",
+      "count": 6920
     },
     {
-      "label": "Jorryt Matthee",
-      "count": 18209
+      "label": "Simone Mancin",
+      "count": 6735
     },
     {
-      "label": "Anna de Graaff",
-      "count": 16580
+      "label": "Y. Suzuki",
+      "count": 5464
     },
     {
-      "label": "Monika Rauch Henzinger",
-      "count": 14652
+      "label": "Kaja Kristine Selmer",
+      "count": 4361
     },
     {
-      "label": "Francesco M. Valentino",
-      "count": 10851
+      "label": "Clara D. Martin",
+      "count": 4326
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 90
+      "count": 83
     },
     {
       "label": "Hospital / healthcare",
-      "count": 12
-    },
-    {
-      "label": "Research facility",
-      "count": 10
-    },
-    {
-      "label": "Archive",
-      "count": 6
+      "count": 7
     },
     {
       "label": "Government",
-      "count": 6
+      "count": 2
     },
     {
       "label": "Organization",
-      "count": 3
-    },
-    {
-      "label": "Company",
-      "count": 3
+      "count": 2
     },
     {
       "label": "Nonprofit / institute",
+      "count": 1
+    },
+    {
+      "label": "Research facility",
       "count": 1
     }
   ]
