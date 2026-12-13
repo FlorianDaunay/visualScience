@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T22:15:21.907Z",
+  "generatedAt": "2026-12-13T21:42:48.205Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 591,
-  "totalInstitutions": 87,
-  "totalCitations": 5,
-  "averageCitations": 0,
-  "openAccessRatio": 0.55625,
+  "totalResearchers": 757,
+  "totalInstitutions": 191,
+  "totalCitations": 109,
+  "averageCitations": 0.7,
+  "openAccessRatio": 0.93125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-07",
@@ -14,195 +14,203 @@
   ],
   "topConcepts": [
     {
-      "label": "Computer science",
-      "count": 41
-    },
-    {
-      "label": "Psychology",
+      "label": "Medicine",
       "count": 13
     },
     {
-      "label": "Process (computing)",
-      "count": 10
+      "label": "Psychology",
+      "count": 8
     },
     {
-      "label": "Medicine",
-      "count": 9
+      "label": "Computer science",
+      "count": 6
     },
     {
       "label": "Biology",
-      "count": 6
+      "count": 5
+    },
+    {
+      "label": "Mathematics",
+      "count": 5
+    },
+    {
+      "label": "Political science",
+      "count": 3
     },
     {
       "label": "Materials science",
       "count": 3
     },
     {
-      "label": "Mathematics",
-      "count": 3
-    },
-    {
-      "label": "Saliva",
-      "count": 3
-    },
-    {
-      "label": "Physics",
+      "label": "Mathematics education",
       "count": 2
     },
     {
-      "label": "Mathematics education",
+      "label": "Humanities",
+      "count": 2
+    },
+    {
+      "label": "Business administration",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "University of Dhaka",
-      "count": 4
+      "label": "University of Oxford",
+      "count": 3
     },
     {
-      "label": "Ursuline College",
+      "label": "Centre National de la Recherche Scientifique",
+      "count": 3
+    },
+    {
+      "label": "Cebu Technological University",
+      "count": 3
+    },
+    {
+      "label": "University of the Witwatersrand",
       "count": 2
     },
     {
-      "label": "Pakistan Institute of Medical Sciences",
+      "label": "Nanyang Technological University",
       "count": 2
     },
     {
-      "label": "Case Western Reserve University",
+      "label": "Emory University",
       "count": 2
     },
     {
-      "label": "Universitas Pamulang",
+      "label": "Maastricht University",
       "count": 2
     },
     {
-      "label": "Indonesia University of Education",
+      "label": "Mayo Clinic",
       "count": 2
     },
     {
-      "label": "Universitas Negeri Surabaya",
+      "label": "Children's Hospital of Philadelphia",
       "count": 2
     },
     {
-      "label": "Universidad San Pedro",
-      "count": 1
-    },
-    {
-      "label": "Curtin University",
-      "count": 1
-    },
-    {
-      "label": "Edge Hill University",
-      "count": 1
+      "label": "Van Yüzüncü Yıl Üniversitesi",
+      "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "ID",
-      "count": 21
-    },
-    {
       "label": "US",
-      "count": 13
+      "count": 40
     },
     {
-      "label": "BD",
-      "count": 8
+      "label": "TR",
+      "count": 17
     },
     {
-      "label": "PK",
-      "count": 6
-    },
-    {
-      "label": "AU",
-      "count": 5
-    },
-    {
-      "label": "PH",
-      "count": 5
+      "label": "CN",
+      "count": 17
     },
     {
       "label": "GB",
-      "count": 4
+      "count": 16
     },
     {
-      "label": "JP",
-      "count": 3
+      "label": "DE",
+      "count": 14
+    },
+    {
+      "label": "ES",
+      "count": 13
+    },
+    {
+      "label": "PH",
+      "count": 11
+    },
+    {
+      "label": "ID",
+      "count": 10
     },
     {
       "label": "IN",
-      "count": 3
+      "count": 9
     },
     {
-      "label": "TH",
-      "count": 3
+      "label": "CA",
+      "count": 5
     }
   ],
   "topResearchers": [
     {
-      "label": "Dale R. Nyholt",
-      "count": 69147
+      "label": "Thomas Wolfers",
+      "count": 9764
     },
     {
-      "label": "Gavin F Pereira",
-      "count": 21576
+      "label": "Christian Frederik Baumgartner",
+      "count": 7464
     },
     {
-      "label": "Tafadzwanashe Mabhaudhi",
-      "count": 16507
+      "label": "Peter Leek",
+      "count": 6116
     },
     {
-      "label": "Tomoo Ogi",
-      "count": 9604
+      "label": "Shuxiang Cao",
+      "count": 3625
     },
     {
-      "label": "Claudio Zilio",
-      "count": 7694
+      "label": "Luís Eduardo Garrido",
+      "count": 3271
     },
     {
-      "label": "Santiago López‐Ridaura",
-      "count": 6920
+      "label": "John Georgiou",
+      "count": 3167
     },
     {
-      "label": "Simone Mancin",
-      "count": 6735
+      "label": "Wenjuan Chen",
+      "count": 2925
     },
     {
-      "label": "Y. Suzuki",
-      "count": 5464
+      "label": "Nelly H. Y. Ng",
+      "count": 1856
     },
     {
-      "label": "Kaja Kristine Selmer",
-      "count": 4361
+      "label": "Seth M. Rudman",
+      "count": 1553
     },
     {
-      "label": "Clara D. Martin",
-      "count": 4326
+      "label": "Marek Gluza",
+      "count": 1134
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 83
+      "count": 161
     },
     {
       "label": "Hospital / healthcare",
-      "count": 7
+      "count": 21
     },
     {
       "label": "Government",
-      "count": 2
-    },
-    {
-      "label": "Organization",
-      "count": 2
-    },
-    {
-      "label": "Nonprofit / institute",
-      "count": 1
+      "count": 10
     },
     {
       "label": "Research facility",
+      "count": 9
+    },
+    {
+      "label": "Company",
+      "count": 4
+    },
+    {
+      "label": "Nonprofit / institute",
+      "count": 3
+    },
+    {
+      "label": "Organization",
+      "count": 1
+    },
+    {
+      "label": "Archive",
       "count": 1
     }
   ]
