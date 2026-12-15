@@ -1,217 +1,201 @@
 {
-  "generatedAt": "2026-12-13T21:42:48.205Z",
+  "generatedAt": "2026-12-15T01:51:59.365Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 757,
-  "totalInstitutions": 191,
-  "totalCitations": 109,
-  "averageCitations": 0.7,
-  "openAccessRatio": 0.93125,
+  "totalResearchers": 440,
+  "totalInstitutions": 111,
+  "totalCitations": 54,
+  "averageCitations": 0.3,
+  "openAccessRatio": 1,
   "weeklySeries": [
     {
-      "weekStart": "2026-12-07",
+      "weekStart": "2026-12-14",
       "count": 160
     }
   ],
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 13
-    },
-    {
-      "label": "Psychology",
-      "count": 8
-    },
-    {
-      "label": "Computer science",
-      "count": 6
-    },
-    {
-      "label": "Biology",
-      "count": 5
+      "count": 25
     },
     {
       "label": "Mathematics",
+      "count": 7
+    },
+    {
+      "label": "Psychology",
       "count": 5
     },
     {
-      "label": "Political science",
+      "label": "Context (archaeology)",
+      "count": 5
+    },
+    {
+      "label": "Computer science",
       "count": 3
     },
     {
-      "label": "Materials science",
-      "count": 3
-    },
-    {
-      "label": "Mathematics education",
+      "label": "Medical care",
       "count": 2
     },
     {
-      "label": "Humanities",
+      "label": "Normative",
       "count": 2
     },
     {
-      "label": "Business administration",
+      "label": "Crew",
+      "count": 2
+    },
+    {
+      "label": "Restructuring",
+      "count": 2
+    },
+    {
+      "label": "Burnout",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "University of Oxford",
-      "count": 3
+      "label": "National Research Institute of Public Health named after N.A. Semashko",
+      "count": 21
     },
     {
-      "label": "Centre National de la Recherche Scientifique",
-      "count": 3
+      "label": "Peoples' Friendship University of Russia",
+      "count": 13
     },
     {
-      "label": "Cebu Technological University",
-      "count": 3
+      "label": "Sechenov University",
+      "count": 10
     },
     {
-      "label": "University of the Witwatersrand",
-      "count": 2
+      "label": "Scientific Research Institute of Healthcare Organization and Medical Management",
+      "count": 7
     },
     {
-      "label": "Nanyang Technological University",
-      "count": 2
+      "label": "Financial University",
+      "count": 5
     },
     {
-      "label": "Emory University",
-      "count": 2
+      "label": "National Research University Higher School of Economics",
+      "count": 5
     },
     {
-      "label": "Maastricht University",
-      "count": 2
+      "label": "Admiral Ushakov State Maritime University",
+      "count": 5
     },
     {
-      "label": "Mayo Clinic",
-      "count": 2
+      "label": "Kazan State Medical University",
+      "count": 4
     },
     {
-      "label": "Children's Hospital of Philadelphia",
-      "count": 2
+      "label": "Kyrgyz-Russian Slavic University named after B.N. Yeltsin",
+      "count": 4
     },
     {
-      "label": "Van Yüzüncü Yıl Üniversitesi",
-      "count": 2
+      "label": "Lomonosov Moscow State University",
+      "count": 4
     }
   ],
   "topCountries": [
     {
-      "label": "US",
-      "count": 40
-    },
-    {
-      "label": "TR",
-      "count": 17
+      "label": "RU",
+      "count": 142
     },
     {
       "label": "CN",
-      "count": 17
-    },
-    {
-      "label": "GB",
-      "count": 16
-    },
-    {
-      "label": "DE",
-      "count": 14
-    },
-    {
-      "label": "ES",
-      "count": 13
-    },
-    {
-      "label": "PH",
-      "count": 11
-    },
-    {
-      "label": "ID",
-      "count": 10
-    },
-    {
-      "label": "IN",
       "count": 9
     },
     {
-      "label": "CA",
+      "label": "KG",
+      "count": 7
+    },
+    {
+      "label": "UZ",
       "count": 5
+    },
+    {
+      "label": "IN",
+      "count": 4
+    },
+    {
+      "label": "GB",
+      "count": 3
+    },
+    {
+      "label": "TJ",
+      "count": 2
+    },
+    {
+      "label": "CL",
+      "count": 2
+    },
+    {
+      "label": "RS",
+      "count": 1
+    },
+    {
+      "label": "JO",
+      "count": 1
     }
   ],
   "topResearchers": [
     {
-      "label": "Thomas Wolfers",
-      "count": 9764
+      "label": "Stefano Bianchini",
+      "count": 2191
     },
     {
-      "label": "Christian Frederik Baumgartner",
-      "count": 7464
+      "label": "Peter Andrew Mantello",
+      "count": 1484
     },
     {
-      "label": "Peter Leek",
-      "count": 6116
+      "label": "Tatiana Viktorovna Larina",
+      "count": 1312
     },
     {
-      "label": "Shuxiang Cao",
-      "count": 3625
+      "label": "Abdel Rahman Mitib Altakhaineh",
+      "count": 1312
     },
     {
-      "label": "Luís Eduardo Garrido",
-      "count": 3271
+      "label": "Lazar V. Stošić",
+      "count": 1288
     },
     {
-      "label": "John Georgiou",
-      "count": 3167
+      "label": "Aseel Simak Zibin",
+      "count": 1011
     },
     {
-      "label": "Wenjuan Chen",
-      "count": 2925
+      "label": "Radoslav Baltezarević",
+      "count": 622
     },
     {
-      "label": "Nelly H. Y. Ng",
-      "count": 1856
+      "label": "Douglas Mark Ponton",
+      "count": 602
     },
     {
-      "label": "Seth M. Rudman",
-      "count": 1553
+      "label": "Эльмира Нурисламовна Мингазова",
+      "count": 467
     },
     {
-      "label": "Marek Gluza",
-      "count": 1134
+      "label": "Namrata Paul",
+      "count": 240
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 161
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 21
-    },
-    {
-      "label": "Government",
-      "count": 10
+      "count": 129
     },
     {
       "label": "Research facility",
-      "count": 9
+      "count": 37
     },
     {
-      "label": "Company",
-      "count": 4
+      "label": "Hospital / healthcare",
+      "count": 18
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 3
-    },
-    {
-      "label": "Organization",
-      "count": 1
-    },
-    {
-      "label": "Archive",
-      "count": 1
+      "label": "Government",
+      "count": 11
     }
   ]
 }

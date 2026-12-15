@@ -1,3222 +1,2020 @@
 [
   {
-    "id": "I40120149",
-    "name": "University of Oxford",
-    "type": "education",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I40120149",
-    "researcherIds": [
-      "A5012021687",
-      "A5076073691",
-      "A5014762170",
-      "A5047075247",
-      "A5058682992",
-      "A5083986526",
-      "A5025436044",
-      "A5065826113",
-      "A5044773437",
-      "A5011441527",
-      "A5028770088"
-    ],
-    "discoveryIds": [
-      "W4414805776",
-      "W4403365254",
-      "W7128693642"
-    ]
-  },
-  {
-    "id": "I1294671590",
-    "name": "Centre National de la Recherche Scientifique",
-    "type": "government",
-    "countryCode": "FR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1294671590",
-    "researcherIds": [
-      "A5001034207",
-      "A5164149425",
-      "A5032196380",
-      "A5114248418"
-    ],
-    "discoveryIds": [
-      "W4411387963",
-      "W7239425458",
-      "W4407569280"
-    ]
-  },
-  {
-    "id": "I3133213403",
-    "name": "Cebu Technological University",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I3133213403",
-    "researcherIds": [
-      "A5168778030",
-      "A5168702384",
-      "A5168666967"
-    ],
-    "discoveryIds": [
-      "W7250715988",
-      "W7250719482",
-      "W7250743495"
-    ]
-  },
-  {
-    "id": "I192619145",
-    "name": "University of the Witwatersrand",
-    "type": "education",
-    "countryCode": "ZA",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I192619145",
-    "researcherIds": [
-      "A5069999864",
-      "A5119722422",
-      "A5139109643",
-      "A5088591630",
-      "A5037252651",
-      "A5066010886"
-    ],
-    "discoveryIds": [
-      "W4414486223",
-      "W7128693642"
-    ]
-  },
-  {
-    "id": "I172675005",
-    "name": "Nanyang Technological University",
-    "type": "education",
-    "countryCode": "SG",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I172675005",
-    "researcherIds": [
-      "A5114482959",
-      "A5016124993",
-      "A5060508527"
-    ],
-    "discoveryIds": [
-      "W4414805776",
-      "W4415378264"
-    ]
-  },
-  {
-    "id": "I150468666",
-    "name": "Emory University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I150468666",
-    "researcherIds": [
-      "A5083018217",
-      "A5100634094",
-      "A5063786628",
-      "A5041161550",
-      "A5091825209",
-      "A5113175376",
-      "A5031417789"
-    ],
-    "discoveryIds": [
-      "W4401790437",
-      "W4413324886"
-    ]
-  },
-  {
-    "id": "I34352273",
-    "name": "Maastricht University",
-    "type": "education",
-    "countryCode": "NL",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I34352273",
-    "researcherIds": [
-      "A5117512063",
-      "A5133442418",
-      "A5048183787",
-      "A5084302919"
-    ],
-    "discoveryIds": [
-      "W4414570275",
-      "W7125460047"
-    ]
-  },
-  {
-    "id": "I1330342723",
-    "name": "Mayo Clinic",
-    "type": "healthcare",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1330342723",
-    "researcherIds": [
-      "A5088637676",
-      "A5115989141",
-      "A5014936048",
-      "A5005361210",
-      "A5036665919",
-      "A5024832606",
-      "A5078579476",
-      "A5168628204",
-      "A5029205656",
-      "A5077007979",
-      "A5071326978",
-      "A5068014315",
-      "A5060950565",
-      "A5048951491",
-      "A5000946768",
-      "A5070511138",
-      "A5022734146",
-      "A5014502372",
-      "A5057286132",
-      "A5081264767"
-    ],
-    "discoveryIds": [
-      "W4312119010",
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I1335321130",
-    "name": "Children's Hospital of Philadelphia",
-    "type": "healthcare",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1335321130",
-    "researcherIds": [
-      "A5031159776",
-      "A5114355231",
-      "A5078738461",
-      "A5011037532",
-      "A5067826872",
-      "A5042730970",
-      "A5047085656",
-      "A5167753623"
-    ],
-    "discoveryIds": [
-      "W7125600200",
-      "W7249739727"
-    ]
-  },
-  {
-    "id": "I118567650",
-    "name": "Van Yüzüncü Yıl Üniversitesi",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I118567650",
-    "researcherIds": [
-      "A5079006301",
-      "A5016676423",
-      "A5090189621"
-    ],
-    "discoveryIds": [
-      "W4410426953",
-      "W7250727377"
-    ]
-  },
-  {
-    "id": "I166337079",
-    "name": "Queen Mary University of London",
-    "type": "education",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I166337079",
-    "researcherIds": [
-      "A5100668308",
-      "A5056089886",
-      "A5025294277",
-      "A5119516196",
-      "A5057283827",
-      "A5081470647",
-      "A5012553649",
-      "A5027350828"
-    ],
-    "discoveryIds": [
-      "W4415782656",
-      "W4411313484"
-    ]
-  },
-  {
-    "id": "I4405257424",
-    "name": "Universitas Muhammadiyah Bandung",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405257424",
-    "researcherIds": [
-      "A5168836703",
-      "A5120649494",
-      "A5122360092",
-      "A5168855984",
-      "A5168792963",
-      "A5062852698",
-      "A5168688928",
-      "A5168740644"
-    ],
-    "discoveryIds": [
-      "W7250711746",
-      "W7250739619"
-    ]
-  },
-  {
-    "id": "I4210109760",
-    "name": "Universitas Teuku Umar",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210109760",
-    "researcherIds": [
-      "A5168374437",
-      "A5014094948",
-      "A5168449061",
-      "A5168321719",
-      "A5116660936"
-    ],
-    "discoveryIds": [
-      "W7250363165",
-      "W7250387773"
-    ]
-  },
-  {
-    "id": "I26347476",
-    "name": "Loma Linda University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I26347476",
-    "researcherIds": [
-      "A5063324459",
-      "A5168830430",
-      "A5032825306",
-      "A5090089063",
-      "A5008924238",
-      "A5005236759",
-      "A5084075868",
-      "A5051098100"
-    ],
-    "discoveryIds": [
-      "W7250717198",
-      "W4414157920"
-    ]
-  },
-  {
-    "id": "I2890559060",
-    "name": "Shri Dharmasthala Manjunatheswara College of Ayurveda and Hospital",
-    "type": "education",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2890559060",
-    "researcherIds": [
-      "A5168821725",
-      "A5168741686",
-      "A5168798636",
-      "A5044505358",
-      "A5168685898",
-      "A5080717163"
-    ],
-    "discoveryIds": [
-      "W7250728230",
-      "W7250745879"
-    ]
-  },
-  {
-    "id": "I74656192",
-    "name": "University of Göttingen",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I74656192",
-    "researcherIds": [
-      "A5083489589",
-      "A5063966050",
-      "A5086065976",
-      "A5115911723",
-      "A5065015547",
-      "A5008207833",
-      "A5085515135",
-      "A5052565547",
-      "A5110184174",
-      "A5004276854",
-      "A5074077589"
-    ],
-    "discoveryIds": [
-      "W4414587336",
-      "W4416134569"
-    ]
-  },
-  {
-    "id": "I4210139716",
-    "name": "Max Planck Institute for Plasma Physics",
+    "id": "I4210158073",
+    "name": "National Research Institute of Public Health named after N.A. Semashko",
     "type": "facility",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210139716",
-    "researcherIds": [
-      "A5029955413"
-    ],
-    "discoveryIds": [
-      "W4378718294"
-    ]
-  },
-  {
-    "id": "I115455960",
-    "name": "Centre for Quantum Technologies",
-    "type": "facility",
-    "countryCode": "SG",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I115455960",
-    "researcherIds": [
-      "A5058881791"
-    ],
-    "discoveryIds": [
-      "W4414805776"
-    ]
-  },
-  {
-    "id": "I99065089",
-    "name": "Tsinghua University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I99065089",
-    "researcherIds": [
-      "A5022002000",
-      "A5049774090",
-      "A5161877148"
-    ],
-    "discoveryIds": [
-      "W4416097723"
-    ]
-  },
-  {
-    "id": "I2250955327",
-    "name": "Huawei Technologies (China)",
-    "type": "company",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2250955327",
-    "researcherIds": [
-      "A5161955354"
-    ],
-    "discoveryIds": [
-      "W4416097723"
-    ]
-  },
-  {
-    "id": "I159110448",
-    "name": "Pontificia Universidad Católica Madre y Maestra",
-    "type": "education",
-    "countryCode": "DO",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I159110448",
-    "researcherIds": [
-      "A5028636802",
-      "A5038965299"
-    ],
-    "discoveryIds": [
-      "W7117751668"
-    ]
-  },
-  {
-    "id": "I51556381",
-    "name": "University of Virginia",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I51556381",
-    "researcherIds": [
-      "A5107156631",
-      "A5130126918"
-    ],
-    "discoveryIds": [
-      "W7117751668"
-    ]
-  },
-  {
-    "id": "I137317281",
-    "name": "Washington State University Vancouver",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I137317281",
-    "researcherIds": [
-      "A5060223102",
-      "A5092928190",
-      "A5108150925",
-      "A5081103143"
-    ],
-    "discoveryIds": [
-      "W4411948011"
-    ]
-  },
-  {
-    "id": "I4210094118",
-    "name": "Universitätsklinikum Tübingen",
-    "type": "healthcare",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210094118",
-    "researcherIds": [
-      "A5166036466",
-      "A5004304018"
-    ],
-    "discoveryIds": [
-      "W4416964995"
-    ]
-  },
-  {
-    "id": "I161941770",
-    "name": "University of Lucerne",
-    "type": "education",
-    "countryCode": "CH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I161941770",
-    "researcherIds": [
-      "A5006688931"
-    ],
-    "discoveryIds": [
-      "W4416964995"
-    ]
-  },
-  {
-    "id": "I185261750",
-    "name": "University of Toronto",
-    "type": "education",
-    "countryCode": "CA",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I185261750",
-    "researcherIds": [
-      "A5091499565",
-      "A5056216139",
-      "A5034741408",
-      "A5012427245",
-      "A5061847069",
-      "A5000228852",
-      "A5047531759",
-      "A5017386621",
-      "A5055763731"
-    ],
-    "discoveryIds": [
-      "W4401790437"
-    ]
-  },
-  {
-    "id": "I1291836623",
-    "name": "Mount Sinai Hospital",
-    "type": "healthcare",
-    "countryCode": "CA",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1291836623",
-    "researcherIds": [
-      "A5088370048",
-      "A5076606994",
-      "A5011841451"
-    ],
-    "discoveryIds": [
-      "W4401790437"
-    ]
-  },
-  {
-    "id": "I90871651",
-    "name": "University of Toledo",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I90871651",
-    "researcherIds": [
-      "A5048739282"
-    ],
-    "discoveryIds": [
-      "W4401790437"
-    ]
-  },
-  {
-    "id": "I157485424",
-    "name": "Korea Advanced Institute of Science and Technology",
-    "type": "education",
-    "countryCode": "KR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I157485424",
-    "researcherIds": [
-      "A5078925783",
-      "A5134187852",
-      "A5100317774",
-      "A5048072583"
-    ],
-    "discoveryIds": [
-      "W4405384339"
-    ]
-  },
-  {
-    "id": "I100417612",
-    "name": "CJ CheilJedang (South Korea)",
-    "type": "company",
-    "countryCode": "KR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I100417612",
-    "researcherIds": [
-      "A5112472727",
-      "A5109894488",
-      "A5168793839",
-      "A5025332408"
-    ],
-    "discoveryIds": [
-      "W4405384339"
-    ]
-  },
-  {
-    "id": "I4405258537",
-    "name": "Korea National College of Agriculture and Fisheries",
-    "type": "education",
-    "countryCode": "KR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405258537",
-    "researcherIds": [
-      "A5167358530",
-      "A5041583040"
-    ],
-    "discoveryIds": [
-      "W4405384339"
-    ]
-  },
-  {
-    "id": "I87216513",
-    "name": "Michigan State University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I87216513",
-    "researcherIds": [
-      "A5168769315"
-    ],
-    "discoveryIds": [
-      "W4405384339"
-    ]
-  },
-  {
-    "id": "I96679780",
-    "name": "Chuo University",
-    "type": "education",
-    "countryCode": "JP",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I96679780",
-    "researcherIds": [
-      "A5133569658"
-    ],
-    "discoveryIds": [
-      "W4319653827"
-    ]
-  },
-  {
-    "id": "I201448701",
-    "name": "University of Washington",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I201448701",
-    "researcherIds": [
-      "A5069634574",
-      "A5021334101",
-      "A5067873130",
-      "A5017524939",
-      "A5117301895",
-      "A5119348949",
-      "A5050091196",
-      "A5053638422",
-      "A5033961544",
-      "A5071772079",
-      "A5025149994",
-      "A5048356362"
-    ],
-    "discoveryIds": [
-      "W4413324886"
-    ]
-  },
-  {
-    "id": "I204465549",
-    "name": "Washington University in St. Louis",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I204465549",
-    "researcherIds": [
-      "A5120218364",
-      "A5032085086"
-    ],
-    "discoveryIds": [
-      "W4413324886"
-    ]
-  },
-  {
-    "id": "I170897317",
-    "name": "Duke University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I170897317",
-    "researcherIds": [
-      "A5022239908"
-    ],
-    "discoveryIds": [
-      "W4413324886"
-    ]
-  },
-  {
-    "id": "I2802742124",
-    "name": "John Radcliffe Hospital",
-    "type": "healthcare",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2802742124",
-    "researcherIds": [
-      "A5008701517",
-      "A5103007694",
-      "A5085784247",
-      "A5091072272",
-      "A5056978078",
-      "A5089039225",
-      "A5064309344"
-    ],
-    "discoveryIds": [
-      "W4414005659"
-    ]
-  },
-  {
-    "id": "I241749",
-    "name": "University of Cambridge",
-    "type": "education",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I241749",
-    "researcherIds": [
-      "A5106905661",
-      "A5016163707",
-      "A5100442601",
-      "A5004800597",
-      "A5028218464",
-      "A5009882529",
-      "A5100451201",
-      "A5061407972",
-      "A5042822683"
-    ],
-    "discoveryIds": [
-      "W4414005659"
-    ]
-  },
-  {
-    "id": "I4210138560",
-    "name": "European Molecular Biology Laboratory",
-    "type": "government",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210138560",
-    "researcherIds": [
-      "A5017093402"
-    ],
-    "discoveryIds": [
-      "W4414005659"
-    ]
-  },
-  {
-    "id": "I4210104024",
-    "name": "Immunocore (United Kingdom)",
-    "type": "company",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210104024",
-    "researcherIds": [
-      "A5071548337",
-      "A5022694581",
-      "A5043390399"
-    ],
-    "discoveryIds": [
-      "W4414005659"
-    ]
-  },
-  {
-    "id": "I1303153112",
-    "name": "European Bioinformatics Institute",
-    "type": "facility",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1303153112",
-    "researcherIds": [
-      "A5083422709",
-      "A5067492324"
-    ],
-    "discoveryIds": [
-      "W4414005659"
-    ]
-  },
-  {
-    "id": "I45129253",
-    "name": "University College London",
-    "type": "education",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I45129253",
-    "researcherIds": [
-      "A5094020412",
-      "A5068289205"
-    ],
-    "discoveryIds": [
-      "W4414005659"
-    ]
-  },
-  {
-    "id": "I162608824",
-    "name": "University of Sussex",
-    "type": "education",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I162608824",
-    "researcherIds": [
-      "A5088917185"
-    ],
-    "discoveryIds": [
-      "W4414570275"
-    ]
-  },
-  {
-    "id": "I2800006345",
-    "name": "Leiden University Medical Center",
-    "type": "healthcare",
-    "countryCode": "NL",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2800006345",
-    "researcherIds": [
-      "A5105424443",
-      "A5041588930",
-      "A5024589162",
-      "A5111074918",
-      "A5023498056",
-      "A5110774389",
-      "A5028257499",
-      "A5014860636",
-      "A5002221485",
-      "A5026554824",
-      "A5060457244",
-      "A5014742343"
-    ],
-    "discoveryIds": [
-      "W7125819136"
-    ]
-  },
-  {
-    "id": "I61893789",
-    "name": "TU Bergakademie Freiberg",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I61893789",
-    "researcherIds": [
-      "A5011996853",
-      "A5053368603"
-    ],
-    "discoveryIds": [
-      "W4407371094"
-    ]
-  },
-  {
-    "id": "I137479271",
-    "name": "Helmholtz Centre for Environmental Research",
-    "type": "facility",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I137479271",
-    "researcherIds": [
-      "A5089725053",
-      "A5079275693"
-    ],
-    "discoveryIds": [
-      "W4407371094"
-    ]
-  },
-  {
-    "id": "I167360494",
-    "name": "University of Wuppertal",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I167360494",
-    "researcherIds": [
-      "A5059041681"
-    ],
-    "discoveryIds": [
-      "W4407371094"
-    ]
-  },
-  {
-    "id": "I5124864",
-    "name": "École Polytechnique Fédérale de Lausanne",
-    "type": "education",
-    "countryCode": "CH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I5124864",
-    "researcherIds": [
-      "A5019501349",
-      "A5041720518"
-    ],
-    "discoveryIds": [
-      "W4407371094"
-    ]
-  },
-  {
-    "id": "I126520041",
-    "name": "University of Science and Technology of China",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I126520041",
-    "researcherIds": [
-      "A5101778812"
-    ],
-    "discoveryIds": [
-      "W4414011513"
-    ]
-  },
-  {
-    "id": "I173759888",
-    "name": "Hunan Normal University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I173759888",
-    "researcherIds": [
-      "A5020359914",
-      "A5101425690"
-    ],
-    "discoveryIds": [
-      "W4414011513"
-    ]
-  },
-  {
-    "id": "I19820366",
-    "name": "Chinese Academy of Sciences",
-    "type": "government",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I19820366",
-    "researcherIds": [
-      "A5100637356"
-    ],
-    "discoveryIds": [
-      "W4414011513"
-    ]
-  },
-  {
-    "id": "I24943067",
-    "name": "Fudan University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I24943067",
-    "researcherIds": [
-      "A5041043218",
-      "A5027157675",
-      "A5080019095"
-    ],
-    "discoveryIds": [
-      "W4414011513"
-    ]
-  },
-  {
-    "id": "I133599470",
-    "name": "Universidad del Desarrollo",
-    "type": "education",
-    "countryCode": "CL",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I133599470",
-    "researcherIds": [
-      "A5124306592",
-      "A5107835130",
-      "A5011833613",
-      "A5010314323",
-      "A5124388196",
-      "A5003568231",
-      "A5031206678",
-      "A5052399625",
-      "A5045577875",
-      "A5010585119",
-      "A5084498510",
-      "A5080310317",
-      "A5050039587",
-      "A5089854537"
-    ],
-    "discoveryIds": [
-      "W7126194607"
-    ]
-  },
-  {
-    "id": "I111979921",
-    "name": "Northwestern University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I111979921",
-    "researcherIds": [
-      "A5048485464"
-    ],
-    "discoveryIds": [
-      "W7126194607"
-    ]
-  },
-  {
-    "id": "I181547552",
-    "name": "Baylor College of Medicine",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I181547552",
-    "researcherIds": [
-      "A5002411386",
-      "A5000612576"
-    ],
-    "discoveryIds": [
-      "W7126194607"
-    ]
-  },
-  {
-    "id": "I48843708",
-    "name": "Pamukkale University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I48843708",
-    "researcherIds": [
-      "A5090099506"
-    ],
-    "discoveryIds": [
-      "W7117745991"
-    ]
-  },
-  {
-    "id": "I188760350",
-    "name": "Ollscoil na Gaillimhe – University of Galway",
-    "type": "education",
-    "countryCode": "IE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I188760350",
-    "researcherIds": [
-      "A5003008782",
-      "A5072692199",
-      "A5026851409",
-      "A5007435119",
-      "A5081048345",
-      "A5000083069",
-      "A5031989999"
-    ],
-    "discoveryIds": [
-      "W4409257293"
-    ]
-  },
-  {
-    "id": "I2802635630",
-    "name": "University Hospital Galway",
-    "type": "healthcare",
-    "countryCode": "IE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2802635630",
-    "researcherIds": [
-      "A5057928798"
-    ],
-    "discoveryIds": [
-      "W4409257293"
-    ]
-  },
-  {
-    "id": "I17974374",
-    "name": "Universidade de São Paulo",
-    "type": "education",
-    "countryCode": "BR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I17974374",
-    "researcherIds": [
-      "A5068418767",
-      "A5055365855"
-    ],
-    "discoveryIds": [
-      "W4411387963"
-    ]
-  },
-  {
-    "id": "I82497590",
-    "name": "Auburn University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I82497590",
-    "researcherIds": [
-      "A5054387266",
-      "A5029773109",
-      "A5015238599"
-    ],
-    "discoveryIds": [
-      "W4414810624"
-    ]
-  },
-  {
-    "id": "I183935753",
-    "name": "King's College London",
-    "type": "education",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I183935753",
-    "researcherIds": [
-      "A5003040516",
-      "A5047197191",
-      "A5010532057",
-      "A5045907715"
-    ],
-    "discoveryIds": [
-      "W4415782656"
-    ]
-  },
-  {
-    "id": "I2801112325",
-    "name": "Sahlgrenska University Hospital",
-    "type": "healthcare",
-    "countryCode": "SE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2801112325",
-    "researcherIds": [
-      "A5079766290"
-    ],
-    "discoveryIds": [
-      "W4415782656"
-    ]
-  },
-  {
-    "id": "I162827531",
-    "name": "Indian Institute of Technology Bombay",
-    "type": "education",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I162827531",
-    "researcherIds": [
-      "A5133911335",
-      "A5065054102"
-    ],
-    "discoveryIds": [
-      "W4417278998"
-    ]
-  },
-  {
-    "id": "I123044942",
-    "name": "Universitat Autònoma de Barcelona",
-    "type": "education",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I123044942",
-    "researcherIds": [
-      "A5106015555",
-      "A5014240973",
-      "A5009776702"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210102407",
-    "name": "Vall d'Hebron Institut de Recerca",
-    "type": "facility",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210102407",
-    "researcherIds": [
-      "A5092525868",
-      "A5021572588"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I2801357902",
-    "name": "Instituto de Salud Carlos III",
-    "type": "nonprofit",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2801357902",
-    "researcherIds": [
-      "A5036808635",
-      "A5037252693",
-      "A5088213752",
-      "A5070965619",
-      "A5032217545",
-      "A5019281486",
-      "A5037680820"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210087520",
-    "name": "British Heart Foundation Centre for Cardiovascular Science",
-    "type": "facility",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210087520",
-    "researcherIds": [
-      "A5114223339",
-      "A5065833063"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210149100",
-    "name": "Hospital Universitari Sant Joan de Reus",
-    "type": "healthcare",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210149100",
-    "researcherIds": [
-      "A5080734609"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I121748325",
-    "name": "Universidad Complutense de Madrid",
-    "type": "education",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I121748325",
-    "researcherIds": [
-      "A5109915150"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210153460",
-    "name": "Hospital Universitari Germans Trias i Pujol",
-    "type": "healthcare",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210153460",
-    "researcherIds": [
-      "A5021177824"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210090436",
-    "name": "Hospital Universitario Virgen Macarena",
-    "type": "healthcare",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210090436",
-    "researcherIds": [
-      "A5058542854"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210157481",
-    "name": "Hospital Clínico Universitario Virgen de la Victoria",
-    "type": "healthcare",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210157481",
-    "researcherIds": [
-      "A5057813704"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210146619",
-    "name": "Instituto Murciano de Investigación Biosanitaria",
-    "type": "facility",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210146619",
-    "researcherIds": [
-      "A5071237849"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I4210091801",
-    "name": "Hospital Quirón Teknon",
-    "type": "healthcare",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210091801",
-    "researcherIds": [
-      "A5046551757"
-    ],
-    "discoveryIds": [
-      "W7117878198"
-    ]
-  },
-  {
-    "id": "I138898306",
-    "name": "Reichman University",
-    "type": "education",
-    "countryCode": "IL",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I138898306",
-    "researcherIds": [
-      "A5084411441"
-    ],
-    "discoveryIds": [
-      "W7125460047"
-    ]
-  },
-  {
-    "id": "I115600380",
-    "name": "Balıkesir University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I115600380",
-    "researcherIds": [
-      "A5124592249"
-    ],
-    "discoveryIds": [
-      "W7148627636"
-    ]
-  },
-  {
-    "id": "I148202161",
-    "name": "Giresun University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I148202161",
-    "researcherIds": [
-      "A5070585582",
-      "A5051640070"
-    ],
-    "discoveryIds": [
-      "W7169546986"
-    ]
-  },
-  {
-    "id": "I59738393",
-    "name": "Gaziantep University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I59738393",
-    "researcherIds": [
-      "A5047437568"
-    ],
-    "discoveryIds": [
-      "W7169578442"
-    ]
-  },
-  {
-    "id": "I79576946",
-    "name": "University of Pennsylvania",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I79576946",
-    "researcherIds": [
-      "A5088355904",
-      "A5044141236",
-      "A5049594622"
-    ],
-    "discoveryIds": [
-      "W7249739727"
-    ]
-  },
-  {
-    "id": "I4210142892",
-    "name": "Kite (United States)",
-    "type": "company",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210142892",
-    "researcherIds": [
-      "A5043113298",
-      "A5045538190",
-      "A5059425045",
-      "A5024123563",
-      "A5101588535",
-      "A5064789111",
-      "A5079791833",
-      "A5052209523",
-      "A5071591293"
-    ],
-    "discoveryIds": [
-      "W7249739727"
-    ]
-  },
-  {
-    "id": "I4390039297",
-    "name": "Abramson Cancer Center",
-    "type": "healthcare",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4390039297",
-    "researcherIds": [
-      "A5080630441"
-    ],
-    "discoveryIds": [
-      "W7249739727"
-    ]
-  },
-  {
-    "id": "I118292597",
-    "name": "National Taipei University of Technology",
-    "type": "education",
-    "countryCode": "TW",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I118292597",
-    "researcherIds": [
-      "A5106748461",
-      "A5010915460",
-      "A5113197093",
-      "A5006135814"
-    ],
-    "discoveryIds": [
-      "W7250227005"
-    ]
-  },
-  {
-    "id": "I182078086",
-    "name": "University of Dar es Salaam",
-    "type": "education",
-    "countryCode": "TZ",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I182078086",
-    "researcherIds": [
-      "A5086596952"
-    ],
-    "discoveryIds": [
-      "W7250227005"
-    ]
-  },
-  {
-    "id": "I33849332",
-    "name": "University of Malaya",
-    "type": "education",
-    "countryCode": "MY",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I33849332",
-    "researcherIds": [
-      "A5168098275"
-    ],
-    "discoveryIds": [
-      "W7250227005"
-    ]
-  },
-  {
-    "id": "I12213908",
-    "name": "Ming Chi University of Technology",
-    "type": "education",
-    "countryCode": "TW",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I12213908",
-    "researcherIds": [
-      "A5091339140"
-    ],
-    "discoveryIds": [
-      "W7250227005"
-    ]
-  },
-  {
-    "id": "I4210155859",
-    "name": "İskenderun Technical University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210155859",
-    "researcherIds": [
-      "A5120341760",
-      "A5048581999",
-      "A5000420846"
-    ],
-    "discoveryIds": [
-      "W7250248292"
-    ]
-  },
-  {
-    "id": "I87673952",
-    "name": "Erciyes University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I87673952",
-    "researcherIds": [
-      "A5089509732"
-    ],
-    "discoveryIds": [
-      "W7250248292"
-    ]
-  },
-  {
-    "id": "I4405254860",
-    "name": "Universitas Islam Negeri Mahmud Yunus Batusangkar",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405254860",
-    "researcherIds": [
-      "A5130705190",
-      "A5130701206",
-      "A5130687819",
-      "A5084423704",
-      "A5006614719"
-    ],
-    "discoveryIds": [
-      "W7250345769"
-    ]
-  },
-  {
-    "id": "I158333966",
-    "name": "Technical University of Cluj-Napoca",
-    "type": "education",
-    "countryCode": "RO",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I158333966",
-    "researcherIds": [
-      "A5056394507"
-    ],
-    "discoveryIds": [
-      "W7250349941"
-    ]
-  },
-  {
-    "id": "I47689905",
-    "name": "Mulawarman University",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I47689905",
-    "researcherIds": [
-      "A5158136470",
-      "A5011797957"
-    ],
-    "discoveryIds": [
-      "W7250385250"
-    ]
-  },
-  {
-    "id": "I187494767",
-    "name": "Universitas Syiah Kuala",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I187494767",
-    "researcherIds": [
-      "A5168330915",
-      "A5156804362",
-      "A5156385489",
-      "A5076572502",
-      "A5038506631",
-      "A5015276076"
-    ],
-    "discoveryIds": [
-      "W7250407601"
-    ]
-  },
-  {
-    "id": "I2799614505",
-    "name": "University of Perpetual Help System DALTA",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2799614505",
-    "researcherIds": [
-      "A5168717000"
-    ],
-    "discoveryIds": [
-      "W7250711531"
-    ]
-  },
-  {
-    "id": "I162720556",
-    "name": "Karadeniz Technical University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I162720556",
-    "researcherIds": [
-      "A5168710004"
-    ],
-    "discoveryIds": [
-      "W7250715028"
-    ]
-  },
-  {
-    "id": "I178254495",
-    "name": "Dayalbagh Educational Institute",
-    "type": "education",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I178254495",
-    "researcherIds": [
-      "A5100890136",
-      "A5060598393"
-    ],
-    "discoveryIds": [
-      "W7250715137"
-    ]
-  },
-  {
-    "id": "I4210090221",
-    "name": "Konya Numune Hastanesi",
-    "type": "healthcare",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210090221",
-    "researcherIds": [
-      "A5001093339"
-    ],
-    "discoveryIds": [
-      "W7250716600"
-    ]
-  },
-  {
-    "id": "I4405260573",
-    "name": "Ağrı Eğitim ve Araştırma Hastanesi",
-    "type": "healthcare",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405260573",
-    "researcherIds": [
-      "A5069942221"
-    ],
-    "discoveryIds": [
-      "W7250716600"
-    ]
-  },
-  {
-    "id": "I197907453",
-    "name": "Akdeniz University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I197907453",
-    "researcherIds": [
-      "A5002984103"
-    ],
-    "discoveryIds": [
-      "W7250716600"
-    ]
-  },
-  {
-    "id": "I4405281899",
-    "name": "Eulogio \"Amang\" Rodriguez Institute of Science and Technology",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405281899",
-    "researcherIds": [
-      "A5168665781"
-    ],
-    "discoveryIds": [
-      "W7250719092"
-    ]
-  },
-  {
-    "id": "I102669525",
-    "name": "Pelita Harapan University",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I102669525",
-    "researcherIds": [
-      "A5168695679",
-      "A5168768341"
-    ],
-    "discoveryIds": [
-      "W7250719164"
-    ]
-  },
-  {
-    "id": "I169248724",
-    "name": "Royal Free London NHS Foundation Trust",
-    "type": "healthcare",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I169248724",
-    "researcherIds": [
-      "A5139518824",
-      "A5083337776",
-      "A5065263612",
-      "A5168708699",
-      "A5159296567"
-    ],
-    "discoveryIds": [
-      "W7250720160"
-    ]
-  },
-  {
-    "id": "I55892964",
-    "name": "Andalas University",
-    "type": "education",
-    "countryCode": "ID",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I55892964",
-    "researcherIds": [
-      "A5011101779",
-      "A5051507255",
-      "A5080380127"
-    ],
-    "discoveryIds": [
-      "W7250724591"
-    ]
-  },
-  {
-    "id": "I138925566",
-    "name": "Ewha Womans University",
-    "type": "education",
-    "countryCode": "KR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I138925566",
-    "researcherIds": [
-      "A5062410580"
-    ],
-    "discoveryIds": [
-      "W7250724591"
-    ]
-  },
-  {
-    "id": "I4405281568",
-    "name": "Our Lady of the Pillar College-Cauayan",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405281568",
-    "researcherIds": [
-      "A5168694623"
-    ],
-    "discoveryIds": [
-      "W7250724888"
-    ]
-  },
-  {
-    "id": "I4210119019",
-    "name": "Vaidyaratnam P.S. Varier Ayurveda College",
-    "type": "education",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210119019",
-    "researcherIds": [
-      "A5168747527",
-      "A5168633728"
-    ],
-    "discoveryIds": [
-      "W7250725284"
-    ]
-  },
-  {
-    "id": "I16748637",
-    "name": "Manisa Celal Bayar University",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I16748637",
-    "researcherIds": [
-      "A5114533038"
-    ],
-    "discoveryIds": [
-      "W7250727377"
-    ]
-  },
-  {
-    "id": "I2800605627",
-    "name": "Gujarat Ayurved University",
-    "type": "education",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2800605627",
-    "researcherIds": [
-      "A5138894995",
-      "A5029609253",
-      "A5080902027",
-      "A5158279633"
-    ],
-    "discoveryIds": [
-      "W7250728047"
-    ]
-  },
-  {
-    "id": "I4405256176",
-    "name": "Government Ayurvedic College & Hospital, Balangir",
-    "type": "government",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405256176",
-    "researcherIds": [
-      "A5034393373",
-      "A5113119094",
-      "A5168725608"
-    ],
-    "discoveryIds": [
-      "W7250728149"
-    ]
-  },
-  {
-    "id": "I253829411",
-    "name": "Davao Oriental State University",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I253829411",
-    "researcherIds": [
-      "A5168805252",
-      "A5168828354",
-      "A5168717607",
-      "A5168781085",
-      "A5168629182"
-    ],
-    "discoveryIds": [
-      "W7250732100"
-    ]
-  },
-  {
-    "id": "I190734841",
-    "name": "Maejo University",
-    "type": "education",
-    "countryCode": "TH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I190734841",
-    "researcherIds": [
-      "A5121368576",
-      "A5126983942",
-      "A5168812832",
-      "A5168575046",
-      "A5168731431",
-      "A5127236482",
-      "A5153928691",
-      "A5168678740",
-      "A5127311108",
-      "A5154153122"
-    ],
-    "discoveryIds": [
-      "W7250732192"
-    ]
-  },
-  {
-    "id": "I3142908523",
-    "name": "Department of National Parks Wildlife and Plant Conservation",
-    "type": "government",
-    "countryCode": "TH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I3142908523",
-    "researcherIds": [
-      "A5168625262"
-    ],
-    "discoveryIds": [
-      "W7250732192"
-    ]
-  },
-  {
-    "id": "I70546738",
-    "name": "Universidad Autónoma Agraria Antonio Narro",
-    "type": "education",
-    "countryCode": "MX",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I70546738",
-    "researcherIds": [
-      "A5139513252",
-      "A5010618467",
-      "A5012213238",
-      "A5078457273"
-    ],
-    "discoveryIds": [
-      "W7250738528"
-    ]
-  },
-  {
-    "id": "I4405269410",
-    "name": "Centro de Investigación en Química Aplicada",
-    "type": "facility",
-    "countryCode": "MX",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405269410",
-    "researcherIds": [
-      "A5094066296",
-      "A5056948294"
-    ],
-    "discoveryIds": [
-      "W7250738528"
-    ]
-  },
-  {
-    "id": "I4405280110",
-    "name": "Mindoro State University",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405280110",
-    "researcherIds": [
-      "A5168805722"
-    ],
-    "discoveryIds": [
-      "W7250740031"
-    ]
-  },
-  {
-    "id": "I4210112471",
-    "name": "Istanbul University-Cerrahpaşa",
-    "type": "education",
-    "countryCode": "TR",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210112471",
-    "researcherIds": [
-      "A5071486012"
-    ],
-    "discoveryIds": [
-      "W7250740768"
-    ]
-  },
-  {
-    "id": "I4210095778",
-    "name": "University of Santo Tomas–Legazpi",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210095778",
-    "researcherIds": [
-      "A5168814926"
-    ],
-    "discoveryIds": [
-      "W7250741169"
-    ]
-  },
-  {
-    "id": "I260054107",
-    "name": "University of the Immaculate Conception",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I260054107",
-    "researcherIds": [
-      "A5168785417",
-      "A5157596235"
-    ],
-    "discoveryIds": [
-      "W7250742623"
-    ]
-  },
-  {
-    "id": "I3131163126",
-    "name": "Negros Oriental State University",
-    "type": "education",
-    "countryCode": "PH",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I3131163126",
-    "researcherIds": [
-      "A5168848384",
-      "A5168726805",
-      "A5168833358",
-      "A5168609801",
-      "A5168857998"
-    ],
-    "discoveryIds": [
-      "W7250742670"
-    ]
-  },
-  {
-    "id": "I57570584",
-    "name": "Udmurt State University",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210158073",
+    "researcherIds": [
+      "A5005156295",
+      "A5120052958",
+      "A5109534033",
+      "A5041469415",
+      "A5079140465",
+      "A5071586107",
+      "A5042388263",
+      "A5051043467",
+      "A5109517862",
+      "A5121057791",
+      "A5084982769",
+      "A5019096361",
+      "A5043088281",
+      "A5028801665",
+      "A5126779985",
+      "A5054292425",
+      "A5126566257",
+      "A5087186536",
+      "A5000644806",
+      "A5063320677",
+      "A5022015489",
+      "A5115055495",
+      "A5047576760",
+      "A5121064836",
+      "A5078760760",
+      "A5112951651",
+      "A5032764763",
+      "A5102168736"
+    ],
+    "discoveryIds": [
+      "W7167735639",
+      "W7130923251",
+      "W7167691044",
+      "W7130924191",
+      "W7155405708",
+      "W7130946647",
+      "W7155393105",
+      "W7155353519",
+      "W7167664441",
+      "W7155407162",
+      "W7167663422",
+      "W7130954856",
+      "W7130966605",
+      "W7140287435",
+      "W7140295518",
+      "W7155389717",
+      "W7155397857",
+      "W7167687481",
+      "W7167688375",
+      "W7167710738",
+      "W7167732993"
+    ]
+  },
+  {
+    "id": "I126527374",
+    "name": "Peoples' Friendship University of Russia",
     "type": "education",
     "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I57570584",
+    "openAlexUrl": "https://openalex.org/I126527374",
     "researcherIds": [
-      "A5120741328"
+      "A5003923229",
+      "A5065183017",
+      "A5126950784",
+      "A5134440276",
+      "A5130562886",
+      "A5083420243",
+      "A5012428453",
+      "A5122873681",
+      "A5117783287",
+      "A5048292935",
+      "A5120124820",
+      "A5124956312",
+      "A5123281390",
+      "A5000492556",
+      "A5120124765",
+      "A5133544910",
+      "A5009318327",
+      "A5006013164",
+      "A5133484811",
+      "A5028352011",
+      "A5010085008",
+      "A5133530984",
+      "A5133492640",
+      "A5119592842",
+      "A5102811889"
     ],
     "discoveryIds": [
-      "W7250744509"
+      "W7160258767",
+      "W7160307244",
+      "W7155354735",
+      "W7155371532",
+      "W7140282478",
+      "W7151107197",
+      "W7154005547",
+      "W7154050133",
+      "W7154066763",
+      "W7154154155",
+      "W7154180065",
+      "W7167285471",
+      "W7167606430"
     ]
   },
   {
-    "id": "I4405260600",
-    "name": "Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan",
+    "id": "I17877952",
+    "name": "Sechenov University",
     "type": "education",
-    "countryCode": "ID",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405260600",
+    "openAlexUrl": "https://openalex.org/I17877952",
     "researcherIds": [
-      "A5017080004",
-      "A5121478311",
-      "A5019582851"
+      "A5130587593",
+      "A5140201326",
+      "A5112508794",
+      "A5054954028",
+      "A5109538428",
+      "A5121112328",
+      "A5038173677",
+      "A5056771011",
+      "A5053856200",
+      "A5130555694",
+      "A5012241045",
+      "A5120401211",
+      "A5113883559",
+      "A5053091708",
+      "A5140107096",
+      "A5089006774",
+      "A5140164187",
+      "A5052657295",
+      "A5060266416",
+      "A5016762705",
+      "A5026369547",
+      "A5140280210"
     ],
     "discoveryIds": [
-      "W7250744572"
+      "W7140307525",
+      "W7167579851",
+      "W7140310328",
+      "W7167644073",
+      "W7155351614",
+      "W7167744105",
+      "W7130986747",
+      "W7140285894",
+      "W7167613018",
+      "W7167725532"
     ]
   },
   {
-    "id": "I1334819555",
-    "name": "Memorial Sloan Kettering Cancer Center",
-    "type": "healthcare",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1334819555",
-    "researcherIds": [
-      "A5038180626"
-    ],
-    "discoveryIds": [
-      "W4368341387"
-    ]
-  },
-  {
-    "id": "I179420787",
-    "name": "Indian Council of Agricultural Research",
-    "type": "government",
-    "countryCode": "IN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I179420787",
-    "researcherIds": [
-      "A5104024268",
-      "A5070208292",
-      "A5100888394"
-    ],
-    "discoveryIds": [
-      "W4393929984"
-    ]
-  },
-  {
-    "id": "I150314799",
-    "name": "International Food Policy Research Institute",
-    "type": "nonprofit",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I150314799",
-    "researcherIds": [
-      "A5032703407"
-    ],
-    "discoveryIds": [
-      "W4393929984"
-    ]
-  },
-  {
-    "id": "I4210165845",
-    "name": "Southwestern Institute of Physics",
+    "id": "I4210128476",
+    "name": "Scientific Research Institute of Healthcare Organization and Medical Management",
     "type": "facility",
-    "countryCode": "CN",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210165845",
+    "openAlexUrl": "https://openalex.org/I4210128476",
     "researcherIds": [
-      "A5039507583",
-      "A5042316272",
-      "A5107912016",
-      "A5102655625",
-      "A5062167024",
-      "A5168688818",
-      "A5074734767",
-      "A5143507147",
-      "A5023457430",
-      "A5168813086",
-      "A5168662740"
+      "A5140135985",
+      "A5117776332",
+      "A5106991853",
+      "A5025054859",
+      "A5042136562",
+      "A5120814396",
+      "A5118682512",
+      "A5116766781",
+      "A5140208827",
+      "A5002066820",
+      "A5120814405",
+      "A5120052837",
+      "A5140201290",
+      "A5119273565"
     ],
     "discoveryIds": [
-      "W4405889199"
+      "W7167613105",
+      "W7140326256",
+      "W7155351781",
+      "W7140329608",
+      "W7167573527",
+      "W7167597298",
+      "W7167642242"
     ]
   },
   {
-    "id": "I24185976",
-    "name": "Sichuan University",
+    "id": "I211738395",
+    "name": "Financial University",
     "type": "education",
-    "countryCode": "CN",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I24185976",
+    "openAlexUrl": "https://openalex.org/I211738395",
     "researcherIds": [
-      "A5133827444"
+      "A5000175784",
+      "A5069378009",
+      "A5053405027",
+      "A5126578991",
+      "A5081511847",
+      "A5021797096",
+      "A5140226388",
+      "A5110677305",
+      "A5089300449",
+      "A5140292524",
+      "A5009958116",
+      "A5053315680",
+      "A5057481356"
     ],
     "discoveryIds": [
-      "W4405889199"
+      "W7130929708",
+      "W7155371532",
+      "W7167689754",
+      "W7167722098",
+      "W7167730235"
     ]
   },
   {
-    "id": "I4800084",
-    "name": "Southwest Jiaotong University",
+    "id": "I118501908",
+    "name": "National Research University Higher School of Economics",
     "type": "education",
-    "countryCode": "CN",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4800084",
+    "openAlexUrl": "https://openalex.org/I118501908",
     "researcherIds": [
-      "A5080657777"
+      "A5140024521",
+      "A5135323606",
+      "A5079992660",
+      "A5139975708",
+      "A5039451699",
+      "A5032432142"
     ],
     "discoveryIds": [
-      "W4405889199"
+      "W7167235786",
+      "W7160256796",
+      "W7167226816",
+      "W7167232076",
+      "W7171680493"
     ]
   },
   {
-    "id": "I204337017",
-    "name": "Aarhus University",
+    "id": "I4210128959",
+    "name": "Admiral Ushakov State Maritime University",
     "type": "education",
-    "countryCode": "DK",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I204337017",
+    "openAlexUrl": "https://openalex.org/I4210128959",
     "researcherIds": [
-      "A5050804243"
+      "A5021501854",
+      "A5140290358",
+      "A5116441363",
+      "A5067380688",
+      "A5045863932"
     ],
     "discoveryIds": [
-      "W4406490308"
+      "W7130946042",
+      "W7167684483",
+      "W7167675229",
+      "W7167690794",
+      "W7167704230"
     ]
   },
   {
-    "id": "I140172145",
-    "name": "University of Connecticut",
+    "id": "I186356647",
+    "name": "Kazan State Medical University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I140172145",
+    "openAlexUrl": "https://openalex.org/I186356647",
     "researcherIds": [
-      "A5072225223"
+      "A5089022027"
     ],
     "discoveryIds": [
-      "W4406490308"
+      "W7130924330",
+      "W7140314800",
+      "W7155353519",
+      "W7167664441"
     ]
   },
   {
-    "id": "I184693016",
-    "name": "China Medical University",
+    "id": "I4210114215",
+    "name": "Kyrgyz-Russian Slavic University named after B.N. Yeltsin",
     "type": "education",
-    "countryCode": "TW",
+    "countryCode": "KG",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I184693016",
+    "openAlexUrl": "https://openalex.org/I4210114215",
     "researcherIds": [
-      "A5101924131",
-      "A5100744941",
-      "A5090609214",
-      "A5100719968",
-      "A5104077059"
+      "A5111507997",
+      "A5117607741",
+      "A5041876342",
+      "A5121051256",
+      "A5044915889"
     ],
     "discoveryIds": [
-      "W4406890283"
+      "W7130970943",
+      "W7167667559",
+      "W7167710738",
+      "W7171714681"
     ]
   },
   {
-    "id": "I129902397",
-    "name": "Dalhousie University",
+    "id": "I19880235",
+    "name": "Lomonosov Moscow State University",
     "type": "education",
-    "countryCode": "CA",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I129902397",
+    "openAlexUrl": "https://openalex.org/I19880235",
     "researcherIds": [
-      "A5115008926",
-      "A5008462534",
-      "A5003699164"
+      "A5130595204",
+      "A5130570039",
+      "A5159955837",
+      "A5139691059"
     ],
     "discoveryIds": [
-      "W4408878183"
+      "W7140282478",
+      "W7140329608",
+      "W7167273932",
+      "W7167606430"
     ]
   },
   {
-    "id": "I92688161",
-    "name": "Acadia University",
+    "id": "I4210099638",
+    "name": "Kabardino-Balkarian State University",
     "type": "education",
-    "countryCode": "CA",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I92688161",
+    "openAlexUrl": "https://openalex.org/I4210099638",
     "researcherIds": [
-      "A5010066142"
+      "A5082352856",
+      "A5126577061",
+      "A5126572297",
+      "A5055622738",
+      "A5126572043",
+      "A5126579701",
+      "A5126567481",
+      "A5140270652",
+      "A5140231992",
+      "A5140276995",
+      "A5140278005",
+      "A5057571081",
+      "A5140227301"
     ],
     "discoveryIds": [
-      "W4408878183"
+      "W7130958453",
+      "W7155354735",
+      "W7167676343"
     ]
   },
   {
-    "id": "I91935597",
-    "name": "University of South China",
+    "id": "I4210114508",
+    "name": "Federal Research Institute for Health Organization and Informatics",
+    "type": "government",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210114508",
+    "researcherIds": [
+      "A5110957487",
+      "A5010837553",
+      "A5121849042"
+    ],
+    "discoveryIds": [
+      "W7155354735",
+      "W7167676343",
+      "W7167737913"
+    ]
+  },
+  {
+    "id": "I4210111294",
+    "name": "Dagestan State Medical University",
+    "type": "healthcare",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210111294",
+    "researcherIds": [
+      "A5000586452",
+      "A5107663798",
+      "A5085177715",
+      "A5125145200",
+      "A5140260610",
+      "A5051453236",
+      "A5009247756",
+      "A5134364322",
+      "A5119883565",
+      "A5134438090",
+      "A5134435824",
+      "A5134379876",
+      "A5134464500"
+    ],
+    "discoveryIds": [
+      "W7167696721",
+      "W7155406356",
+      "W7155421480"
+    ]
+  },
+  {
+    "id": "I4210166198",
+    "name": "Irkutsk State Medical University",
     "type": "education",
-    "countryCode": "CN",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I91935597",
+    "openAlexUrl": "https://openalex.org/I4210166198",
     "researcherIds": [
-      "A5101601506",
-      "A5053119850"
+      "A5010935613",
+      "A5069583661",
+      "A5058898454",
+      "A5037141871",
+      "A5051345184",
+      "A5042344483",
+      "A5018338441",
+      "A5086455871",
+      "A5028382271",
+      "A5105014287"
     ],
     "discoveryIds": [
-      "W4410066474"
+      "W7130953157",
+      "W7167699017",
+      "W7155387016"
     ]
   },
   {
-    "id": "I139660479",
-    "name": "Central South University",
+    "id": "I169729158",
+    "name": "Syktyvkar State University",
     "type": "education",
-    "countryCode": "CN",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I139660479",
+    "openAlexUrl": "https://openalex.org/I169729158",
     "researcherIds": [
-      "A5008216775"
+      "A5134682250",
+      "A5023134701"
     ],
     "discoveryIds": [
-      "W4410066474"
+      "W7130923912",
+      "W7167688976"
     ]
   },
   {
-    "id": "I102254642",
-    "name": "University of Kirkuk",
+    "id": "I4210098011",
+    "name": "Bukhara State Medical Institute named after Abu Ali ibn Sino",
+    "type": "healthcare",
+    "countryCode": "UZ",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210098011",
+    "researcherIds": [
+      "A5003628721",
+      "A5016554664",
+      "A5046637916",
+      "A5117508517"
+    ],
+    "discoveryIds": [
+      "W7130928840",
+      "W7167725946"
+    ]
+  },
+  {
+    "id": "I4210129079",
+    "name": "Academy of the State Fire Service EMERCOM of Russia",
     "type": "education",
-    "countryCode": "IQ",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I102254642",
+    "openAlexUrl": "https://openalex.org/I4210129079",
     "researcherIds": [
-      "A5083195950"
+      "A5080604463",
+      "A5133540536",
+      "A5037526317"
     ],
     "discoveryIds": [
-      "W4410355589"
+      "W7153971868",
+      "W7154154155"
     ]
   },
   {
-    "id": "I147699246",
-    "name": "Bingöl University",
+    "id": "I74756048",
+    "name": "Saint Petersburg State Pediatric Medical University",
     "type": "education",
-    "countryCode": "TR",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I147699246",
+    "openAlexUrl": "https://openalex.org/I74756048",
     "researcherIds": [
-      "A5117539319",
-      "A5042354008"
+      "A5110005993",
+      "A5134458011",
+      "A5134382248",
+      "A5076655641",
+      "A5003538025",
+      "A5023463624",
+      "A5055086105",
+      "A5103747416",
+      "A5050385738",
+      "A5116265603"
     ],
     "discoveryIds": [
-      "W4410355589"
+      "W7155356763",
+      "W7155397111"
     ]
   },
   {
-    "id": "I198587356",
-    "name": "Adıyaman University",
+    "id": "I172901346",
+    "name": "St Petersburg University",
     "type": "education",
-    "countryCode": "TR",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I198587356",
+    "openAlexUrl": "https://openalex.org/I172901346",
     "researcherIds": [
-      "A5079298876"
+      "A5074535507",
+      "A5140237243"
     ],
     "discoveryIds": [
-      "W4410355589"
+      "W7155357132",
+      "W7167736669"
     ]
   },
   {
-    "id": "I4210115931",
-    "name": "Samsun University",
+    "id": "I103031861",
+    "name": "Plekhanov Russian University of Economics",
     "type": "education",
-    "countryCode": "TR",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210115931",
+    "openAlexUrl": "https://openalex.org/I103031861",
     "researcherIds": [
-      "A5077647596"
+      "A5134399846",
+      "A5014703162",
+      "A5040706490"
     ],
     "discoveryIds": [
-      "W4410355589"
+      "W7155418595",
+      "W7171646952"
     ]
   },
   {
-    "id": "I177802217",
-    "name": "University of Mannheim",
+    "id": "I16736912",
+    "name": "Russian-Tajik Slavonic University",
     "type": "education",
-    "countryCode": "DE",
+    "countryCode": "TJ",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I177802217",
+    "openAlexUrl": "https://openalex.org/I16736912",
     "researcherIds": [
-      "A5073391273"
+      "A5049911162",
+      "A5092271687"
     ],
     "discoveryIds": [
-      "W4410476716"
+      "W7167576662",
+      "W7167710738"
     ]
   },
   {
-    "id": "I9360294",
-    "name": "University of Bologna",
+    "id": "I3123069486",
+    "name": "Perm National Research Polytechnic University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I3123069486",
+    "researcherIds": [
+      "A5083799320",
+      "A5021450861"
+    ],
+    "discoveryIds": [
+      "W7171634839",
+      "W7171709493"
+    ]
+  },
+  {
+    "id": "I4210126573",
+    "name": "Institute of International Politics and Economics",
+    "type": "facility",
+    "countryCode": "RS",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210126573",
+    "researcherIds": [
+      "A5071892992"
+    ],
+    "discoveryIds": [
+      "W7160258767"
+    ]
+  },
+  {
+    "id": "I4210097717",
+    "name": "Don State Technical University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210097717",
+    "researcherIds": [
+      "A5090065748"
+    ],
+    "discoveryIds": [
+      "W7160258767"
+    ]
+  },
+  {
+    "id": "I114972647",
+    "name": "University of Jordan",
+    "type": "education",
+    "countryCode": "JO",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I114972647",
+    "researcherIds": [
+      "A5042598719",
+      "A5047719584",
+      "A5044981075"
+    ],
+    "discoveryIds": [
+      "W7160250648"
+    ]
+  },
+  {
+    "id": "I11385950",
+    "name": "Conselho Nacional de Desenvolvimento Científico e Tecnológico",
+    "type": "government",
+    "countryCode": "BR",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I11385950",
+    "researcherIds": [
+      "A5050713441"
+    ],
+    "discoveryIds": [
+      "W7160272226"
+    ]
+  },
+  {
+    "id": "I100051649",
+    "name": "Privolzhsky Research Medical University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I100051649",
+    "researcherIds": [
+      "A5117216387",
+      "A5068883244"
+    ],
+    "discoveryIds": [
+      "W7140307010"
+    ]
+  },
+  {
+    "id": "I39063666",
+    "name": "University of Catania",
     "type": "education",
     "countryCode": "IT",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I9360294",
+    "openAlexUrl": "https://openalex.org/I39063666",
     "researcherIds": [
-      "A5040628413"
+      "A5056628042"
     ],
     "discoveryIds": [
-      "W4410476716"
+      "W7160271936"
     ]
   },
   {
-    "id": "I180437899",
-    "name": "University of Bremen",
+    "id": "I141595442",
+    "name": "University of Bucharest",
     "type": "education",
-    "countryCode": "DE",
+    "countryCode": "RO",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I180437899",
+    "openAlexUrl": "https://openalex.org/I141595442",
     "researcherIds": [
-      "A5072870150"
+      "A5008651420"
     ],
     "discoveryIds": [
-      "W4410476716"
+      "W7160271936"
     ]
   },
   {
-    "id": "I4405278283",
-    "name": "University of Toronto Scarborough",
+    "id": "I63718949",
+    "name": "Orel State University named after I.S. Turgenev",
     "type": "education",
-    "countryCode": "CA",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405278283",
+    "openAlexUrl": "https://openalex.org/I63718949",
     "researcherIds": [
-      "A5086578049",
-      "A5039858546"
+      "A5114058766",
+      "A5121229422",
+      "A5119666463"
     ],
     "discoveryIds": [
-      "W4411313484"
+      "W7130923251"
     ]
   },
   {
-    "id": "I31746571",
-    "name": "UNSW Sydney",
+    "id": "I4210108300",
+    "name": "Russian Medical Academy of Continuous Professional Education",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210108300",
+    "researcherIds": [
+      "A5052922513"
+    ],
+    "discoveryIds": [
+      "W7130923251"
+    ]
+  },
+  {
+    "id": "I4210125904",
+    "name": "Perm State Pharmaceutical Academy",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210125904",
+    "researcherIds": [
+      "A5121928057"
+    ],
+    "discoveryIds": [
+      "W7140320367"
+    ]
+  },
+  {
+    "id": "I4210143363",
+    "name": "Diplomatic Academy of MGIMO of the Russian Ministry of Foreign Affairs",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210143363",
+    "researcherIds": [
+      "A5098306652"
+    ],
+    "discoveryIds": [
+      "W7150775478"
+    ]
+  },
+  {
+    "id": "I4210093831",
+    "name": "The Ministry of Education and Science of the Russian Federation",
+    "type": "government",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210093831",
+    "researcherIds": [
+      "A5134364666"
+    ],
+    "discoveryIds": [
+      "W7155354735"
+    ]
+  },
+  {
+    "id": "I11954620",
+    "name": "Russian State Agrarian University - Moscow Timiryazev Agricultural Academy",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I11954620",
+    "researcherIds": [
+      "A5124134105"
+    ],
+    "discoveryIds": [
+      "W7155371532"
+    ]
+  },
+  {
+    "id": "I3129502783",
+    "name": "Russian State University of Cinematography named after SA Gerasimov",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I3129502783",
+    "researcherIds": [
+      "A5033613595"
+    ],
+    "discoveryIds": [
+      "W7167268979"
+    ]
+  },
+  {
+    "id": "I51094848",
+    "name": "Kaluga State University named after K.E.Tsiolkovski",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I51094848",
+    "researcherIds": [
+      "A5159936301"
+    ],
+    "discoveryIds": [
+      "W7167691044"
+    ]
+  },
+  {
+    "id": "I114650741",
+    "name": "Chechen State University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I114650741",
+    "researcherIds": [
+      "A5069355344",
+      "A5072358404"
+    ],
+    "discoveryIds": [
+      "W7171650802"
+    ]
+  },
+  {
+    "id": "I129604602",
+    "name": "The University of Sydney",
     "type": "education",
     "countryCode": "AU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I31746571",
+    "openAlexUrl": "https://openalex.org/I129604602",
     "researcherIds": [
-      "A5081928515"
+      "A5116937445",
+      "A5021170162",
+      "A5003048307",
+      "A5074262265"
     ],
     "discoveryIds": [
-      "W4411313484"
+      "W4409188049"
     ]
   },
   {
-    "id": "I106165777",
-    "name": "University of Central Florida",
+    "id": "I4210167075",
+    "name": "Northern State Medical University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I106165777",
+    "openAlexUrl": "https://openalex.org/I4210167075",
     "researcherIds": [
-      "A5046931167"
+      "A5013324687",
+      "A5054959991",
+      "A5110293772"
     ],
     "discoveryIds": [
-      "W4413210993"
+      "W7130923912"
     ]
   },
   {
-    "id": "I4210119109",
-    "name": "Indiana University Bloomington",
+    "id": "I116191961",
+    "name": "Northern (Arctic) Federal University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210119109",
+    "openAlexUrl": "https://openalex.org/I116191961",
     "researcherIds": [
-      "A5063193788",
-      "A5055369967"
+      "A5001458729"
     ],
     "discoveryIds": [
-      "W4413210993"
+      "W7130923912"
     ]
   },
   {
-    "id": "I184565670",
-    "name": "Georgetown University",
+    "id": "I4210162035",
+    "name": "Stavropol State Medical University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I184565670",
+    "openAlexUrl": "https://openalex.org/I4210162035",
     "researcherIds": [
-      "A5043732707"
+      "A5073159796",
+      "A5114191321",
+      "A5126577002"
     ],
     "discoveryIds": [
-      "W4413210993"
+      "W7130928840"
     ]
   },
   {
-    "id": "I91045830",
-    "name": "Texas A&M University",
+    "id": "I4210107108",
+    "name": "Federal State University of Education",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I91045830",
+    "openAlexUrl": "https://openalex.org/I4210107108",
     "researcherIds": [
-      "A5028392704"
+      "A5122876901",
+      "A5056744327",
+      "A5126567441",
+      "A5121848070",
+      "A5126564257",
+      "A5121855741",
+      "A5126565417"
     ],
     "discoveryIds": [
-      "W4413210993"
+      "W7130935104"
     ]
   },
   {
-    "id": "I52357470",
-    "name": "The Ohio State University",
+    "id": "I4210145467",
+    "name": "International University of Kyrgyzstan",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "KG",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I52357470",
+    "openAlexUrl": "https://openalex.org/I4210145467",
     "researcherIds": [
-      "A5081705885"
+      "A5084622994",
+      "A5104578589",
+      "A5025992747"
     ],
     "discoveryIds": [
-      "W4413210993"
+      "W7130970943"
     ]
   },
   {
-    "id": "I166722992",
-    "name": "University of Massachusetts Chan Medical School",
+    "id": "I4210132691",
+    "name": "Grodno State Medical University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "BY",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I166722992",
+    "openAlexUrl": "https://openalex.org/I4210132691",
     "researcherIds": [
-      "A5110663745",
-      "A5043544129",
-      "A5113198020",
-      "A5092974933",
-      "A5018089654",
-      "A5027817603",
-      "A5005213567"
+      "A5025449895",
+      "A5121040596"
     ],
     "discoveryIds": [
-      "W4413768772"
+      "W7130986747"
     ]
   },
   {
-    "id": "I31595395",
-    "name": "Chengdu University of Technology",
+    "id": "I4210108994",
+    "name": "Central Research Institute of Epidemiology",
+    "type": "facility",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210108994",
+    "researcherIds": [
+      "A5146806397"
+    ],
+    "discoveryIds": [
+      "W7140285894"
+    ]
+  },
+  {
+    "id": "I136268261",
+    "name": "Russian University of Medicine",
     "type": "education",
-    "countryCode": "CN",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I31595395",
+    "openAlexUrl": "https://openalex.org/I136268261",
     "researcherIds": [
-      "A5101402576",
-      "A5088413477",
-      "A5048011866"
+      "A5054513849",
+      "A5130569945",
+      "A5121608485",
+      "A5018584968"
     ],
     "discoveryIds": [
-      "W4414015339"
+      "W7140287435"
     ]
   },
   {
-    "id": "I103635307",
-    "name": "University of California, Riverside",
+    "id": "I4210160647",
+    "name": "Russian University of Cooperation",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I103635307",
+    "openAlexUrl": "https://openalex.org/I4210160647",
     "researcherIds": [
-      "A5025213394",
-      "A5060268298"
+      "A5041205338"
     ],
     "discoveryIds": [
-      "W4414157920"
+      "W7140289579"
     ]
   },
   {
-    "id": "I2800717037",
-    "name": "University of Florida Health",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2800717037",
-    "researcherIds": [
-      "A5035670410"
-    ],
-    "discoveryIds": [
-      "W4414157920"
-    ]
-  },
-  {
-    "id": "I11932220",
-    "name": "Institució Catalana de Recerca i Estudis Avançats",
-    "type": "nonprofit",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I11932220",
-    "researcherIds": [
-      "A5039045159"
-    ],
-    "discoveryIds": [
-      "W4414157920"
-    ]
-  },
-  {
-    "id": "I87445476",
-    "name": "Xi'an Jiaotong University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I87445476",
-    "researcherIds": [
-      "A5053057000",
-      "A5010041502",
-      "A5125996759",
-      "A5070590431"
-    ],
-    "discoveryIds": [
-      "W4414213304"
-    ]
-  },
-  {
-    "id": "I84340266",
-    "name": "WHU – Otto Beisheim School of Management",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I84340266",
-    "researcherIds": [
-      "A5083459216",
-      "A5119635601"
-    ],
-    "discoveryIds": [
-      "W4414246103"
-    ]
-  },
-  {
-    "id": "I128956969",
-    "name": "Texas Christian University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I128956969",
-    "researcherIds": [
-      "A5006070515"
-    ],
-    "discoveryIds": [
-      "W4414246103"
-    ]
-  },
-  {
-    "id": "I189238007",
-    "name": "Taras Shevchenko National University of Kyiv",
-    "type": "education",
-    "countryCode": "UA",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I189238007",
-    "researcherIds": [
-      "A5119728939",
-      "A5119728940",
-      "A5119728941",
-      "A5119728942",
-      "A5168583589",
-      "A5065091727",
-      "A5061015480"
-    ],
-    "discoveryIds": [
-      "W4414508567"
-    ]
-  },
-  {
-    "id": "I102335020",
-    "name": "Karlsruhe Institute of Technology",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I102335020",
-    "researcherIds": [
-      "A5168813835"
-    ],
-    "discoveryIds": [
-      "W4414508567"
-    ]
-  },
-  {
-    "id": "I66867065",
-    "name": "East China Normal University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I66867065",
-    "researcherIds": [
-      "A5001066940",
-      "A5101530474",
-      "A5001618297",
-      "A5113172041"
-    ],
-    "discoveryIds": [
-      "W4414763568"
-    ]
-  },
-  {
-    "id": "I191208505",
-    "name": "Xiamen University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I191208505",
-    "researcherIds": [
-      "A5028849469"
-    ],
-    "discoveryIds": [
-      "W4414763568"
-    ]
-  },
-  {
-    "id": "I30809798",
-    "name": "ShanghaiTech University",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I30809798",
-    "researcherIds": [
-      "A5101615008"
-    ],
-    "discoveryIds": [
-      "W4414763568"
-    ]
-  },
-  {
-    "id": "I170201317",
-    "name": "University of Pittsburgh",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I170201317",
-    "researcherIds": [
-      "A5026996875"
-    ],
-    "discoveryIds": [
-      "W4414763568"
-    ]
-  },
-  {
-    "id": "I4405279436",
-    "name": "Shanghai Innovation Institute",
-    "type": "education",
-    "countryCode": "CN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4405279436",
-    "researcherIds": [
-      "A5073520075"
-    ],
-    "discoveryIds": [
-      "W4414763568"
-    ]
-  },
-  {
-    "id": "I8692664",
-    "name": "University of Oklahoma",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I8692664",
-    "researcherIds": [
-      "A5011744738"
-    ],
-    "discoveryIds": [
-      "W4415378264"
-    ]
-  },
-  {
-    "id": "I4210164827",
-    "name": "Gunma University Hospital",
-    "type": "healthcare",
-    "countryCode": "JP",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210164827",
-    "researcherIds": [
-      "A5062755674",
-      "A5101760322",
-      "A5109053892",
-      "A5024634950",
-      "A5010917201",
-      "A5045255578",
-      "A5012550681"
-    ],
-    "discoveryIds": [
-      "W4415675793"
-    ]
-  },
-  {
-    "id": "I165735259",
-    "name": "Gunma University",
-    "type": "education",
-    "countryCode": "JP",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I165735259",
-    "researcherIds": [
-      "A5043219078",
-      "A5089649588",
-      "A5015327594"
-    ],
-    "discoveryIds": [
-      "W4415675793"
-    ]
-  },
-  {
-    "id": "I2801380234",
-    "name": "University of South-Eastern Norway",
-    "type": "education",
-    "countryCode": "NO",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I2801380234",
-    "researcherIds": [
-      "A5044108625"
-    ],
-    "discoveryIds": [
-      "W4416952686"
-    ]
-  },
-  {
-    "id": "I101466613",
-    "name": "Swedish Defence University",
-    "type": "education",
-    "countryCode": "SE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I101466613",
-    "researcherIds": [
-      "A5009959798"
-    ],
-    "discoveryIds": [
-      "W4416952686"
-    ]
-  },
-  {
-    "id": "I4210161337",
-    "name": "Swedish National Road and Transport Research Institute",
+    "id": "I64264942",
+    "name": "Federal Medical-Biological Agency",
     "type": "government",
-    "countryCode": "SE",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210161337",
+    "openAlexUrl": "https://openalex.org/I64264942",
     "researcherIds": [
-      "A5012043522"
+      "A5020441381",
+      "A5130627904"
     ],
     "discoveryIds": [
-      "W4417070699"
+      "W7140290169"
     ]
   },
   {
-    "id": "I140744787",
-    "name": "University of Pardubice",
+    "id": "I168528297",
+    "name": "Kuban State Medical University",
     "type": "education",
-    "countryCode": "CZ",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I140744787",
+    "openAlexUrl": "https://openalex.org/I168528297",
     "researcherIds": [
-      "A5088143198"
+      "A5130581831",
+      "A5117508420",
+      "A5130588369",
+      "A5130583949"
     ],
     "discoveryIds": [
-      "W4417070699"
+      "W7140297757"
     ]
   },
   {
-    "id": "I119241673",
-    "name": "Indian Institute of Technology Ropar",
+    "id": "I4210144247",
+    "name": "Ministry of Healthcare",
+    "type": "government",
+    "countryCode": "AZ",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210144247",
+    "researcherIds": [
+      "A5130593334"
+    ],
+    "discoveryIds": [
+      "W7140310328"
+    ]
+  },
+  {
+    "id": "I501048437",
+    "name": "Al-Muthanna University",
+    "type": "education",
+    "countryCode": "IQ",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I501048437",
+    "researcherIds": [
+      "A5133020634"
+    ],
+    "discoveryIds": [
+      "W7150778026"
+    ]
+  },
+  {
+    "id": "I78826914",
+    "name": "Moscow State Linguistic University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I78826914",
+    "researcherIds": [
+      "A5019439447"
+    ],
+    "discoveryIds": [
+      "W7150788810"
+    ]
+  },
+  {
+    "id": "I137534880",
+    "name": "Southern Federal University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I137534880",
+    "researcherIds": [
+      "A5031077429"
+    ],
+    "discoveryIds": [
+      "W7150788810"
+    ]
+  },
+  {
+    "id": "I12859529",
+    "name": "University of Nairobi",
+    "type": "education",
+    "countryCode": "KE",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I12859529",
+    "researcherIds": [
+      "A5047818658"
+    ],
+    "discoveryIds": [
+      "W7151107197"
+    ]
+  },
+  {
+    "id": "I177537411",
+    "name": "Bauman Moscow State Technical University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I177537411",
+    "researcherIds": [
+      "A5071005068"
+    ],
+    "discoveryIds": [
+      "W7153971440"
+    ]
+  },
+  {
+    "id": "I130823665",
+    "name": "Ural Federal University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I130823665",
+    "researcherIds": [
+      "A5032972895"
+    ],
+    "discoveryIds": [
+      "W7154001245"
+    ]
+  },
+  {
+    "id": "I4210107576",
+    "name": "All-Russian Scientific Research Institute of Hydraulic Engineering and Melioration named after A.N. Kostyakov",
+    "type": "facility",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210107576",
+    "researcherIds": [
+      "A5017893020"
+    ],
+    "discoveryIds": [
+      "W7154079014"
+    ]
+  },
+  {
+    "id": "I4210147226",
+    "name": "Volgograd State Agricultural University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210147226",
+    "researcherIds": [
+      "A5046676730"
+    ],
+    "discoveryIds": [
+      "W7154079014"
+    ]
+  },
+  {
+    "id": "I4210131217",
+    "name": "A.E. Arbuzov Institute of Organic and Physical Chemistry",
+    "type": "facility",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210131217",
+    "researcherIds": [
+      "A5064287819",
+      "A5065793069",
+      "A5060713248"
+    ],
+    "discoveryIds": [
+      "W7154095731"
+    ]
+  },
+  {
+    "id": "I4210086057",
+    "name": "Moscow State University of Civil Engineering",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210086057",
+    "researcherIds": [
+      "A5048379089"
+    ],
+    "discoveryIds": [
+      "W7154095731"
+    ]
+  },
+  {
+    "id": "I182526193",
+    "name": "Thuyloi University",
+    "type": "education",
+    "countryCode": "VN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I182526193",
+    "researcherIds": [
+      "A5014528101"
+    ],
+    "discoveryIds": [
+      "W7154112600"
+    ]
+  },
+  {
+    "id": "I107640659",
+    "name": "South Ural State University",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I107640659",
+    "researcherIds": [
+      "A5133480286"
+    ],
+    "discoveryIds": [
+      "W7154154155"
+    ]
+  },
+  {
+    "id": "I4210139132",
+    "name": "Russian State University of Tourism and Service",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210139132",
+    "researcherIds": [
+      "A5133480161"
+    ],
+    "discoveryIds": [
+      "W7154180065"
+    ]
+  },
+  {
+    "id": "I125528314",
+    "name": "Kyrgyz State Medical Academy",
+    "type": "healthcare",
+    "countryCode": "KG",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I125528314",
+    "researcherIds": [
+      "A5024659548",
+      "A5134421179"
+    ],
+    "discoveryIds": [
+      "W7155366851"
+    ]
+  },
+  {
+    "id": "I184139950",
+    "name": "Moscow State Institute of International Relations",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I184139950",
+    "researcherIds": [
+      "A5134378231"
+    ],
+    "discoveryIds": [
+      "W7155367759"
+    ]
+  },
+  {
+    "id": "I8204097",
+    "name": "Ludwig-Maximilians-Universität München",
+    "type": "education",
+    "countryCode": "DE",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I8204097",
+    "researcherIds": [
+      "A5126580361"
+    ],
+    "discoveryIds": [
+      "W7155389717"
+    ]
+  },
+  {
+    "id": "I4210112802",
+    "name": "National Research Center for Preventive Medicine",
+    "type": "facility",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210112802",
+    "researcherIds": [
+      "A5036495988"
+    ],
+    "discoveryIds": [
+      "W7155421480"
+    ]
+  },
+  {
+    "id": "I161296585",
+    "name": "Tokyo University of Science",
+    "type": "education",
+    "countryCode": "JP",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I161296585",
+    "researcherIds": [
+      "A5074918471",
+      "A5079740567"
+    ],
+    "discoveryIds": [
+      "W7156262719"
+    ]
+  },
+  {
+    "id": "I4210134784",
+    "name": "Countess of Chester Hospital",
+    "type": "healthcare",
+    "countryCode": "GB",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210134784",
+    "researcherIds": [
+      "A5065511023"
+    ],
+    "discoveryIds": [
+      "W7166108817"
+    ]
+  },
+  {
+    "id": "I2801111716",
+    "name": "Pilgrim Hospital",
+    "type": "healthcare",
+    "countryCode": "GB",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I2801111716",
+    "researcherIds": [
+      "A5068773075"
+    ],
+    "discoveryIds": [
+      "W7166108817"
+    ]
+  },
+  {
+    "id": "I75447333",
+    "name": "Mymensingh Medical College Hospital",
+    "type": "healthcare",
+    "countryCode": "BD",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I75447333",
+    "researcherIds": [
+      "A5114226873"
+    ],
+    "discoveryIds": [
+      "W7166108817"
+    ]
+  },
+  {
+    "id": "I11983389",
+    "name": "Manchester Metropolitan University",
+    "type": "education",
+    "countryCode": "GB",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I11983389",
+    "researcherIds": [
+      "A5086652497"
+    ],
+    "discoveryIds": [
+      "W7166108817"
+    ]
+  },
+  {
+    "id": "I23236222",
+    "name": "Yaroslavl State Medical Academy",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I23236222",
+    "researcherIds": [
+      "A5080290731",
+      "A5080574383",
+      "A5098657374",
+      "A5092724429",
+      "A5099178560",
+      "A5159848681"
+    ],
+    "discoveryIds": [
+      "W7167612744"
+    ]
+  },
+  {
+    "id": "I4210145664",
+    "name": "Federal Medical Research Centre for Psychiatry and Narcology",
+    "type": "facility",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210145664",
+    "researcherIds": [
+      "A5073259138",
+      "A5109510779"
+    ],
+    "discoveryIds": [
+      "W7167642242"
+    ]
+  },
+  {
+    "id": "I4210103400",
+    "name": "Saint - Petersburg State Chemical Pharmaceutical Academy",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210103400",
+    "researcherIds": [
+      "A5079621797",
+      "A5140206217"
+    ],
+    "discoveryIds": [
+      "W7167644691"
+    ]
+  },
+  {
+    "id": "I2801546011",
+    "name": "S. M. Kirov Military Medical Academy",
+    "type": "education",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I2801546011",
+    "researcherIds": [
+      "A5037921404",
+      "A5000714316",
+      "A5140154320"
+    ],
+    "discoveryIds": [
+      "W7167644691"
+    ]
+  },
+  {
+    "id": "I191378831",
+    "name": "Kazakh National Medical University",
+    "type": "education",
+    "countryCode": "KZ",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I191378831",
+    "researcherIds": [
+      "A5092476452"
+    ],
+    "discoveryIds": [
+      "W7167667559"
+    ]
+  },
+  {
+    "id": "I4210126652",
+    "name": "Ivanovo State Medical Academy",
+    "type": "healthcare",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210126652",
+    "researcherIds": [
+      "A5079645721",
+      "A5121054744"
+    ],
+    "discoveryIds": [
+      "W7167709576"
+    ]
+  },
+  {
+    "id": "I4210097036",
+    "name": "International Islamic Academy of Uzbekistan",
+    "type": "education",
+    "countryCode": "UZ",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210097036",
+    "researcherIds": [
+      "A5093192446"
+    ],
+    "discoveryIds": [
+      "W7167710738"
+    ]
+  },
+  {
+    "id": "I1313323035",
+    "name": "Russian Academy of Sciences",
+    "type": "government",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I1313323035",
+    "researcherIds": [
+      "A5101742842",
+      "A5054120704"
+    ],
+    "discoveryIds": [
+      "W7167719706"
+    ]
+  },
+  {
+    "id": "I4210139998",
+    "name": "Federal Scientific Center for Medical and Preventive Health Risk Management Technologies",
+    "type": "facility",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210139998",
+    "researcherIds": [
+      "A5069168660",
+      "A5109420360"
+    ],
+    "discoveryIds": [
+      "W7167729730"
+    ]
+  },
+  {
+    "id": "I263417816",
+    "name": "The Russian Presidential Academy of National Economy and Public Administration",
+    "type": "government",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I263417816",
+    "researcherIds": [
+      "A5067717966",
+      "A5121072618"
+    ],
+    "discoveryIds": [
+      "W7167730235"
+    ]
+  },
+  {
+    "id": "I4210117042",
+    "name": "Ministry of Health of the Russian Federation",
+    "type": "government",
+    "countryCode": "RU",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210117042",
+    "researcherIds": [
+      "A5008628183",
+      "A5104113620"
+    ],
+    "discoveryIds": [
+      "W7167737913"
+    ]
+  },
+  {
+    "id": "I4210167078",
+    "name": "Universitas Widyatama",
+    "type": "education",
+    "countryCode": "ID",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210167078",
+    "researcherIds": [
+      "A5141076630",
+      "A5061336164"
+    ],
+    "discoveryIds": [
+      "W7169532624"
+    ]
+  },
+  {
+    "id": "I4210128419",
+    "name": "Hospital la Serena",
+    "type": "healthcare",
+    "countryCode": "CL",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210128419",
+    "researcherIds": [
+      "A5023522220"
+    ],
+    "discoveryIds": [
+      "W7170238745"
+    ]
+  },
+  {
+    "id": "I2801797538",
+    "name": "Clínica Alemana",
+    "type": "healthcare",
+    "countryCode": "CL",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I2801797538",
+    "researcherIds": [
+      "A5135387862"
+    ],
+    "discoveryIds": [
+      "W7170238745"
+    ]
+  },
+  {
+    "id": "I4210111183",
+    "name": "Clínica Somer",
+    "type": "healthcare",
+    "countryCode": "CO",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210111183",
+    "researcherIds": [
+      "A5167964051"
+    ],
+    "discoveryIds": [
+      "W7170238745"
+    ]
+  },
+  {
+    "id": "I154099455",
+    "name": "Shandong University",
+    "type": "education",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I154099455",
+    "researcherIds": [
+      "A5143797109",
+      "A5143852753",
+      "A5100772954",
+      "A5143861306",
+      "A5100393746",
+      "A5143865497",
+      "A5100441085"
+    ],
+    "discoveryIds": [
+      "W7171517162"
+    ]
+  },
+  {
+    "id": "I296362101",
+    "name": "Indira Gandhi National Tribal University",
     "type": "education",
     "countryCode": "IN",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I119241673",
+    "openAlexUrl": "https://openalex.org/I296362101",
     "researcherIds": [
-      "A5048419584"
+      "A5080407399"
     ],
     "discoveryIds": [
-      "W7108325961"
+      "W7171628606"
     ]
   },
   {
-    "id": "I71578702",
-    "name": "University of Portland",
+    "id": "I101659749",
+    "name": "Bryansk State University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I71578702",
+    "openAlexUrl": "https://openalex.org/I101659749",
     "researcherIds": [
-      "A5095876623"
+      "A5065234137",
+      "A5042129879"
     ],
     "discoveryIds": [
-      "W7119119750"
+      "W7171628704"
     ]
   },
   {
-    "id": "I118353179",
-    "name": "DePaul University",
+    "id": "I177657909",
+    "name": "Université de Mostaganem",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "DZ",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I118353179",
+    "openAlexUrl": "https://openalex.org/I177657909",
     "researcherIds": [
-      "A5014251975"
+      "A5073085375"
     ],
     "discoveryIds": [
-      "W7119119750"
+      "W7171639103"
     ]
   },
   {
-    "id": "I12315562",
-    "name": "Texas Tech University",
-    "type": "education",
-    "countryCode": "US",
+    "id": "I4210105350",
+    "name": "N.N. Krasovskii Institute of Mathematics and Mechanics of the Ural Branch of the Russian Academy of Sciences",
+    "type": "facility",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I12315562",
+    "openAlexUrl": "https://openalex.org/I4210105350",
     "researcherIds": [
-      "A5108318774"
+      "A5090700703"
     ],
     "discoveryIds": [
-      "W7119119750"
+      "W7171688546"
     ]
   },
   {
-    "id": "I4210104442",
-    "name": "Ho Chi Minh City University of Education",
-    "type": "education",
-    "countryCode": "VN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210104442",
-    "researcherIds": [
-      "A5050012100"
-    ],
-    "discoveryIds": [
-      "W7124421351"
-    ]
-  },
-  {
-    "id": "I177721651",
-    "name": "Oakland University",
-    "type": "education",
-    "countryCode": "US",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I177721651",
-    "researcherIds": [
-      "A5122932827"
-    ],
-    "discoveryIds": [
-      "W7124421351"
-    ]
-  },
-  {
-    "id": "I4210096063",
-    "name": "Ho Chi Minh City Open University",
-    "type": "education",
-    "countryCode": "VN",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210096063",
-    "researcherIds": [
-      "A5112461253"
-    ],
-    "discoveryIds": [
-      "W7124421351"
-    ]
-  },
-  {
-    "id": "I169108374",
-    "name": "University of the Basque Country",
-    "type": "education",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I169108374",
-    "researcherIds": [
-      "A5123804780"
-    ],
-    "discoveryIds": [
-      "W7126196788"
-    ]
-  },
-  {
-    "id": "I110594554",
-    "name": "Ikerbasque",
-    "type": "other",
-    "countryCode": "ES",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I110594554",
-    "researcherIds": [
-      "A5123807930",
-      "A5011600689"
-    ],
-    "discoveryIds": [
-      "W7126196788"
-    ]
-  },
-  {
-    "id": "I141596103",
-    "name": "University of Lisbon",
-    "type": "education",
-    "countryCode": "PT",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I141596103",
-    "researcherIds": [
-      "A5124377846"
-    ],
-    "discoveryIds": [
-      "W7126196788"
-    ]
-  },
-  {
-    "id": "I4654613",
-    "name": "University of Warsaw",
-    "type": "education",
-    "countryCode": "PL",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4654613",
-    "researcherIds": [
-      "A5044774288",
-      "A5006850152"
-    ],
-    "discoveryIds": [
-      "W7128451616"
-    ]
-  },
-  {
-    "id": "I4403386464",
-    "name": "Akwa Ibom State Polytechnic",
-    "type": "education",
-    "countryCode": "NG",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I4403386464",
-    "researcherIds": [
-      "A5145313571",
-      "A5125542981",
-      "A5119320778"
-    ],
-    "discoveryIds": [
-      "W7128526441"
-    ]
-  },
-  {
-    "id": "I62916508",
-    "name": "Technical University of Munich",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I62916508",
-    "researcherIds": [
-      "A5006618382",
-      "A5102907351",
-      "A5065177519"
-    ],
-    "discoveryIds": [
-      "W7128585886"
-    ]
-  },
-  {
-    "id": "I78650965",
-    "name": "Technische Universität Dresden",
-    "type": "education",
-    "countryCode": "DE",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I78650965",
-    "researcherIds": [
-      "A5050840412"
-    ],
-    "discoveryIds": [
-      "W7128585886"
-    ]
-  },
-  {
-    "id": "I3129482412",
-    "name": "Kabale University",
-    "type": "education",
-    "countryCode": "UG",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I3129482412",
-    "researcherIds": [
-      "A5041826164",
-      "A5065898938",
-      "A5062027229"
-    ],
-    "discoveryIds": [
-      "W7128598522"
-    ]
-  },
-  {
-    "id": "I4210092895",
-    "name": "Ministry of Health",
+    "id": "I1302269238",
+    "name": "Academy of Sciences Republic of Uzbekistan",
     "type": "government",
-    "countryCode": "UG",
+    "countryCode": "UZ",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I4210092895",
+    "openAlexUrl": "https://openalex.org/I1302269238",
     "researcherIds": [
-      "A5015136296",
-      "A5089791947"
+      "A5019054539"
     ],
     "discoveryIds": [
-      "W7128598522"
+      "W7171711189"
     ]
   },
   {
-    "id": "I79510175",
-    "name": "Cardiff University",
+    "id": "I4405260308",
+    "name": "Namangan davlat texnika universiteti",
     "type": "education",
-    "countryCode": "GB",
+    "countryCode": "UZ",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I79510175",
+    "openAlexUrl": "https://openalex.org/I4405260308",
     "researcherIds": [
-      "A5083891747",
-      "A5043843591"
+      "A5159842199"
     ],
     "discoveryIds": [
-      "W7128693642"
+      "W7171711189"
     ]
   },
   {
-    "id": "I16465266",
-    "name": "Universidad Austral de Chile",
+    "id": "I49439280",
+    "name": "Kyrgyz National University",
     "type": "education",
-    "countryCode": "CL",
+    "countryCode": "KG",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I16465266",
+    "openAlexUrl": "https://openalex.org/I49439280",
     "researcherIds": [
-      "A5005182161"
+      "A5023673983",
+      "A5048206084"
     ],
     "discoveryIds": [
-      "W7128693642"
+      "W7171712854"
     ]
   },
   {
-    "id": "I182534213",
-    "name": "Universidade do Porto",
+    "id": "I153845743",
+    "name": "Moscow Institute of Physics and Technology",
     "type": "education",
-    "countryCode": "PT",
+    "countryCode": "RU",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I182534213",
+    "openAlexUrl": "https://openalex.org/I153845743",
     "researcherIds": [
-      "A5070714242",
-      "A5009828109"
+      "A5067890441",
+      "A5038864483"
     ],
     "discoveryIds": [
-      "W7128693642"
+      "W7171714438"
     ]
   },
   {
-    "id": "I124601658",
-    "name": "University of Parma",
+    "id": "I139322472",
+    "name": "Universiti Sains Malaysia",
     "type": "education",
-    "countryCode": "IT",
+    "countryCode": "MY",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I124601658",
+    "openAlexUrl": "https://openalex.org/I139322472",
     "researcherIds": [
-      "A5094112813",
-      "A5063744073"
+      "A5020964360"
     ],
     "discoveryIds": [
-      "W7128693642"
+      "W7172515385"
     ]
   },
   {
-    "id": "I1336856363",
-    "name": "Natural History Museum",
-    "type": "archive",
-    "countryCode": "GB",
-    "homepage": null,
-    "ror": null,
-    "openAlexUrl": "https://openalex.org/I1336856363",
-    "researcherIds": [
-      "A5036400704"
-    ],
-    "discoveryIds": [
-      "W7128693642"
-    ]
-  },
-  {
-    "id": "I5388228",
-    "name": "University of Rochester",
+    "id": "I4405270480",
+    "name": "Mohan Babu University",
     "type": "education",
-    "countryCode": "US",
+    "countryCode": "IN",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I5388228",
+    "openAlexUrl": "https://openalex.org/I4405270480",
     "researcherIds": [
-      "A5042923032"
+      "A5106059569",
+      "A5015064015"
     ],
     "discoveryIds": [
-      "W7128693642"
+      "W7203572161"
     ]
   },
   {
-    "id": "I162148367",
-    "name": "Pontificia Universidad Católica de Chile",
-    "type": "education",
-    "countryCode": "CL",
+    "id": "I4210141333",
+    "name": "Unit for Research and Development of Information Products",
+    "type": "facility",
+    "countryCode": "IN",
     "homepage": null,
     "ror": null,
-    "openAlexUrl": "https://openalex.org/I162148367",
+    "openAlexUrl": "https://openalex.org/I4210141333",
     "researcherIds": [
-      "A5078587809"
+      "A5121762459"
     ],
     "discoveryIds": [
-      "W7128693642"
+      "W7203582853"
+    ]
+  },
+  {
+    "id": "I196608512",
+    "name": "PES University",
+    "type": "education",
+    "countryCode": "IN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I196608512",
+    "researcherIds": [
+      "A5094005986"
+    ],
+    "discoveryIds": [
+      "W7203582853"
+    ]
+  },
+  {
+    "id": "I152743029",
+    "name": "Kaohsiung Medical University",
+    "type": "education",
+    "countryCode": "TW",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I152743029",
+    "researcherIds": [
+      "A5147367628",
+      "A5147335639",
+      "A5147322812",
+      "A5102600149",
+      "A5074484179",
+      "A5047472928",
+      "A5022368844",
+      "A5108132779",
+      "A5053604127"
+    ],
+    "discoveryIds": [
+      "W7203620110"
+    ]
+  },
+  {
+    "id": "I253932293",
+    "name": "Anhui University of Traditional Chinese Medicine",
+    "type": "education",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I253932293",
+    "researcherIds": [
+      "A5140216942",
+      "A5130624841",
+      "A5149995889",
+      "A5100415060",
+      "A5149992282",
+      "A5130584643",
+      "A5058506322",
+      "A5150047020",
+      "A5150026342",
+      "A5030388381"
+    ],
+    "discoveryIds": [
+      "W7208756771"
+    ]
+  },
+  {
+    "id": "I168913471",
+    "name": "University of Balamand",
+    "type": "education",
+    "countryCode": "LB",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I168913471",
+    "researcherIds": [
+      "A5094031802",
+      "A5150027280",
+      "A5021242771",
+      "A5149987047",
+      "A5140149305",
+      "A5146156808",
+      "A5148335262",
+      "A5149996088",
+      "A5139232249",
+      "A5150024039",
+      "A5121217377",
+      "A5121926550"
+    ],
+    "discoveryIds": [
+      "W7208789033"
+    ]
+  },
+  {
+    "id": "I4210098580",
+    "name": "Nanjing Traditional Chinese Medicine Hospital",
+    "type": "healthcare",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210098580",
+    "researcherIds": [
+      "A5117387359",
+      "A5100384541",
+      "A5150736772",
+      "A5150744931",
+      "A5150819682",
+      "A5004217588",
+      "A5150756639"
+    ],
+    "discoveryIds": [
+      "W7211955479"
+    ]
+  },
+  {
+    "id": "I4210121586",
+    "name": "Dongzhimen Hospital Affiliated to Beijing University of Chinese Medicine",
+    "type": "healthcare",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210121586",
+    "researcherIds": [
+      "A5150774101",
+      "A5150752132",
+      "A5108899587"
+    ],
+    "discoveryIds": [
+      "W7211958331"
+    ]
+  },
+  {
+    "id": "I17747738",
+    "name": "Beijing University of Chinese Medicine",
+    "type": "education",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I17747738",
+    "researcherIds": [
+      "A5150813716",
+      "A5043530308",
+      "A5012549501"
+    ],
+    "discoveryIds": [
+      "W7211958331"
+    ]
+  },
+  {
+    "id": "I4210093964",
+    "name": "Peking University Cancer Hospital",
+    "type": "healthcare",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210093964",
+    "researcherIds": [
+      "A5100643572"
+    ],
+    "discoveryIds": [
+      "W7211958331"
+    ]
+  },
+  {
+    "id": "I4392738115",
+    "name": "The Fourth Affiliated Hospital of Soochow University (Suzhou Dushu Lake Hospital)",
+    "type": "healthcare",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4392738115",
+    "researcherIds": [
+      "A5151058480",
+      "A5151033286",
+      "A5150913628",
+      "A5150912924",
+      "A5111976860"
+    ],
+    "discoveryIds": [
+      "W7212033949"
+    ]
+  },
+  {
+    "id": "I3923682",
+    "name": "Soochow University",
+    "type": "education",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I3923682",
+    "researcherIds": [
+      "A5159873582",
+      "A5151088884"
+    ],
+    "discoveryIds": [
+      "W7212033949"
+    ]
+  },
+  {
+    "id": "I4210153519",
+    "name": "First Affiliated Hospital of Soochow University",
+    "type": "healthcare",
+    "countryCode": "CN",
+    "homepage": null,
+    "ror": null,
+    "openAlexUrl": "https://openalex.org/I4210153519",
+    "researcherIds": [
+      "A5136074346"
+    ],
+    "discoveryIds": [
+      "W7212033949"
     ]
   }
 ]
