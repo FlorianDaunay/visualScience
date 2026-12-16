@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-15T01:51:59.365Z",
+  "generatedAt": "2026-12-16T02:22:47.058Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 440,
-  "totalInstitutions": 111,
-  "totalCitations": 54,
-  "averageCitations": 0.3,
-  "openAccessRatio": 1,
+  "totalResearchers": 510,
+  "totalInstitutions": 184,
+  "totalCitations": 58,
+  "averageCitations": 0.4,
+  "openAccessRatio": 0.83125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-14",
@@ -15,149 +15,161 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 25
-    },
-    {
-      "label": "Mathematics",
-      "count": 7
+      "count": 11
     },
     {
       "label": "Psychology",
-      "count": 5
-    },
-    {
-      "label": "Context (archaeology)",
-      "count": 5
+      "count": 10
     },
     {
       "label": "Computer science",
+      "count": 7
+    },
+    {
+      "label": "Process (computing)",
+      "count": 5
+    },
+    {
+      "label": "Humanities",
+      "count": 4
+    },
+    {
+      "label": "Perspective (graphical)",
       "count": 3
     },
     {
-      "label": "Medical care",
+      "label": "Sociology",
       "count": 2
     },
     {
-      "label": "Normative",
+      "label": "Employee engagement",
       "count": 2
     },
     {
-      "label": "Crew",
+      "label": "Mathematics",
       "count": 2
     },
     {
-      "label": "Restructuring",
-      "count": 2
-    },
-    {
-      "label": "Burnout",
+      "label": "Competence (human resources)",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
       "label": "National Research Institute of Public Health named after N.A. Semashko",
-      "count": 21
-    },
-    {
-      "label": "Peoples' Friendship University of Russia",
       "count": 13
     },
     {
-      "label": "Sechenov University",
+      "label": "Peoples' Friendship University of Russia",
       "count": 10
     },
     {
-      "label": "Scientific Research Institute of Healthcare Organization and Medical Management",
-      "count": 7
-    },
-    {
-      "label": "Financial University",
-      "count": 5
-    },
-    {
-      "label": "National Research University Higher School of Economics",
-      "count": 5
-    },
-    {
-      "label": "Admiral Ushakov State Maritime University",
+      "label": "Sechenov University",
       "count": 5
     },
     {
       "label": "Kazan State Medical University",
-      "count": 4
+      "count": 3
     },
     {
-      "label": "Kyrgyz-Russian Slavic University named after B.N. Yeltsin",
-      "count": 4
+      "label": "Scientific Research Institute of Healthcare Organization and Medical Management",
+      "count": 3
     },
     {
-      "label": "Lomonosov Moscow State University",
-      "count": 4
+      "label": "Kabardino-Balkarian State University",
+      "count": 2
+    },
+    {
+      "label": "University of Pennsylvania",
+      "count": 2
+    },
+    {
+      "label": "Financial University",
+      "count": 2
+    },
+    {
+      "label": "Institut Agama Islam Negeri Parepare",
+      "count": 2
+    },
+    {
+      "label": "Shenzhen University",
+      "count": 2
     }
   ],
   "topCountries": [
     {
       "label": "RU",
-      "count": 142
+      "count": 83
+    },
+    {
+      "label": "US",
+      "count": 29
     },
     {
       "label": "CN",
-      "count": 9
+      "count": 19
     },
     {
-      "label": "KG",
-      "count": 7
+      "label": "ID",
+      "count": 12
     },
     {
-      "label": "UZ",
-      "count": 5
+      "label": "TR",
+      "count": 6
     },
     {
-      "label": "IN",
+      "label": "DE",
+      "count": 6
+    },
+    {
+      "label": "JP",
+      "count": 6
+    },
+    {
+      "label": "BR",
       "count": 4
     },
     {
       "label": "GB",
-      "count": 3
+      "count": 4
     },
     {
-      "label": "TJ",
-      "count": 2
-    },
-    {
-      "label": "CL",
-      "count": 2
-    },
-    {
-      "label": "RS",
-      "count": 1
-    },
-    {
-      "label": "JO",
-      "count": 1
+      "label": "IN",
+      "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "Stefano Bianchini",
-      "count": 2191
+      "label": "Enrique Pérez-Montero",
+      "count": 19552
     },
     {
-      "label": "Peter Andrew Mantello",
-      "count": 1484
+      "label": "J. M. Vílchez",
+      "count": 18353
     },
     {
-      "label": "Tatiana Viktorovna Larina",
-      "count": 1312
+      "label": "Paola Goatin",
+      "count": 4113
+    },
+    {
+      "label": "Mario Llerena",
+      "count": 2725
+    },
+    {
+      "label": "J. A. Fernández-Ontiveros",
+      "count": 2221
+    },
+    {
+      "label": "Simone Göttlich",
+      "count": 2100
     },
     {
       "label": "Abdel Rahman Mitib Altakhaineh",
-      "count": 1312
+      "count": 1316
     },
     {
       "label": "Lazar V. Stošić",
-      "count": 1288
+      "count": 1290
     },
     {
       "label": "Aseel Simak Zibin",
@@ -165,37 +177,33 @@
     },
     {
       "label": "Radoslav Baltezarević",
-      "count": 622
-    },
-    {
-      "label": "Douglas Mark Ponton",
-      "count": 602
-    },
-    {
-      "label": "Эльмира Нурисламовна Мингазова",
-      "count": 467
-    },
-    {
-      "label": "Namrata Paul",
-      "count": 240
+      "count": 625
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 129
+      "count": 168
     },
     {
       "label": "Research facility",
-      "count": 37
+      "count": 29
     },
     {
       "label": "Hospital / healthcare",
-      "count": 18
+      "count": 15
     },
     {
       "label": "Government",
-      "count": 11
+      "count": 7
+    },
+    {
+      "label": "Company",
+      "count": 4
+    },
+    {
+      "label": "Organization",
+      "count": 1
     }
   ]
 }
