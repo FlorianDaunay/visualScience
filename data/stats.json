@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T02:22:47.058Z",
+  "generatedAt": "2026-12-16T17:17:08.575Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 510,
-  "totalInstitutions": 184,
-  "totalCitations": 58,
+  "totalResearchers": 738,
+  "totalInstitutions": 170,
+  "totalCitations": 60,
   "averageCitations": 0.4,
-  "openAccessRatio": 0.83125,
+  "openAccessRatio": 0.65625,
   "weeklySeries": [
     {
       "weekStart": "2026-12-14",
@@ -15,15 +15,27 @@
   "topConcepts": [
     {
       "label": "Medicine",
+      "count": 24
+    },
+    {
+      "label": "Physics",
       "count": 11
     },
     {
-      "label": "Psychology",
-      "count": 10
+      "label": "Computer science",
+      "count": 8
     },
     {
-      "label": "Computer science",
+      "label": "Biology",
       "count": 7
+    },
+    {
+      "label": "Psychology",
+      "count": 5
+    },
+    {
+      "label": "Materials science",
+      "count": 5
     },
     {
       "label": "Process (computing)",
@@ -34,175 +46,159 @@
       "count": 4
     },
     {
-      "label": "Perspective (graphical)",
+      "label": "Immune system",
       "count": 3
     },
     {
-      "label": "Sociology",
-      "count": 2
-    },
-    {
-      "label": "Employee engagement",
-      "count": 2
-    },
-    {
       "label": "Mathematics",
-      "count": 2
-    },
-    {
-      "label": "Competence (human resources)",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "National Research Institute of Public Health named after N.A. Semashko",
-      "count": 13
-    },
-    {
-      "label": "Peoples' Friendship University of Russia",
-      "count": 10
-    },
-    {
-      "label": "Sechenov University",
-      "count": 5
-    },
-    {
-      "label": "Kazan State Medical University",
-      "count": 3
-    },
-    {
-      "label": "Scientific Research Institute of Healthcare Organization and Medical Management",
-      "count": 3
-    },
-    {
-      "label": "Kabardino-Balkarian State University",
-      "count": 2
-    },
-    {
-      "label": "University of Pennsylvania",
-      "count": 2
-    },
-    {
-      "label": "Financial University",
-      "count": 2
-    },
-    {
       "label": "Institut Agama Islam Negeri Parepare",
+      "count": 2
+    },
+    {
+      "label": "Tsinghua University",
+      "count": 2
+    },
+    {
+      "label": "Universidade Federal de Goiás",
+      "count": 2
+    },
+    {
+      "label": "Hunan Normal University",
       "count": 2
     },
     {
       "label": "Shenzhen University",
       "count": 2
+    },
+    {
+      "label": "Universidade Federal da Bahia",
+      "count": 2
+    },
+    {
+      "label": "Ordu University",
+      "count": 1
+    },
+    {
+      "label": "National Centre for Nuclear Research",
+      "count": 1
+    },
+    {
+      "label": "University of Freiburg",
+      "count": 1
+    },
+    {
+      "label": "Universidad de Zaragoza",
+      "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "RU",
-      "count": 83
+      "label": "CN",
+      "count": 34
     },
     {
       "label": "US",
-      "count": 29
-    },
-    {
-      "label": "CN",
-      "count": 19
+      "count": 27
     },
     {
       "label": "ID",
-      "count": 12
+      "count": 13
+    },
+    {
+      "label": "BR",
+      "count": 7
+    },
+    {
+      "label": "FR",
+      "count": 7
+    },
+    {
+      "label": "IN",
+      "count": 7
     },
     {
       "label": "TR",
       "count": 6
     },
     {
-      "label": "DE",
-      "count": 6
-    },
-    {
-      "label": "JP",
-      "count": 6
-    },
-    {
-      "label": "BR",
-      "count": 4
-    },
-    {
       "label": "GB",
-      "count": 4
+      "count": 6
     },
     {
-      "label": "IN",
-      "count": 4
+      "label": "DE",
+      "count": 5
+    },
+    {
+      "label": "CH",
+      "count": 5
     }
   ],
   "topResearchers": [
     {
-      "label": "Enrique Pérez-Montero",
-      "count": 19552
+      "label": "Pablo G. Pérez‐González",
+      "count": 43830
     },
     {
-      "label": "J. M. Vílchez",
-      "count": 18353
+      "label": "M. Castellano",
+      "count": 42191
     },
     {
-      "label": "Paola Goatin",
-      "count": 4113
+      "label": "Paola Santini",
+      "count": 29107
     },
     {
-      "label": "Mario Llerena",
-      "count": 2725
+      "label": "Akio K. Inoue",
+      "count": 17907
     },
     {
-      "label": "J. A. Fernández-Ontiveros",
-      "count": 2221
+      "label": "Luis Colina",
+      "count": 17561
     },
     {
-      "label": "Simone Göttlich",
-      "count": 2100
+      "label": "Bruno Rodríguez Del Pino",
+      "count": 11938
     },
     {
-      "label": "Abdel Rahman Mitib Altakhaineh",
-      "count": 1316
+      "label": "Daniel Kitzmann",
+      "count": 7335
     },
     {
-      "label": "Lazar V. Stošić",
-      "count": 1290
+      "label": "Javier Álvarez-Márquez",
+      "count": 6233
     },
     {
-      "label": "Aseel Simak Zibin",
-      "count": 1011
+      "label": "Yuma Sugahara",
+      "count": 5509
     },
     {
-      "label": "Radoslav Baltezarević",
-      "count": 625
+      "label": "Danial Langeroodi",
+      "count": 2866
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 168
-    },
-    {
-      "label": "Research facility",
-      "count": 29
+      "count": 142
     },
     {
       "label": "Hospital / healthcare",
-      "count": 15
+      "count": 16
+    },
+    {
+      "label": "Research facility",
+      "count": 9
     },
     {
       "label": "Government",
-      "count": 7
+      "count": 8
     },
     {
-      "label": "Company",
-      "count": 4
-    },
-    {
-      "label": "Organization",
+      "label": "Archive",
       "count": 1
     }
   ]
