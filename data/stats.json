@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-16T17:17:08.575Z",
+  "generatedAt": "2026-12-17T13:10:29.043Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 738,
-  "totalInstitutions": 170,
-  "totalCitations": 60,
-  "averageCitations": 0.4,
-  "openAccessRatio": 0.65625,
+  "totalResearchers": 708,
+  "totalInstitutions": 163,
+  "totalCitations": 13,
+  "averageCitations": 0.1,
+  "openAccessRatio": 0.5375,
   "weeklySeries": [
     {
       "weekStart": "2026-12-14",
@@ -15,39 +15,39 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 24
-    },
-    {
-      "label": "Physics",
-      "count": 11
-    },
-    {
-      "label": "Computer science",
-      "count": 8
-    },
-    {
-      "label": "Biology",
-      "count": 7
+      "count": 21
     },
     {
       "label": "Psychology",
-      "count": 5
-    },
-    {
-      "label": "Materials science",
-      "count": 5
-    },
-    {
-      "label": "Process (computing)",
-      "count": 5
-    },
-    {
-      "label": "Humanities",
       "count": 4
     },
     {
-      "label": "Immune system",
+      "label": "Biology",
+      "count": 4
+    },
+    {
+      "label": "Physics",
       "count": 3
+    },
+    {
+      "label": "Materials science",
+      "count": 3
+    },
+    {
+      "label": "Process (computing)",
+      "count": 3
+    },
+    {
+      "label": "Humanities",
+      "count": 3
+    },
+    {
+      "label": "Computer science",
+      "count": 3
+    },
+    {
+      "label": "Neuroscience",
+      "count": 2
     },
     {
       "label": "Mathematics",
@@ -56,146 +56,154 @@
   ],
   "topInstitutions": [
     {
-      "label": "Institut Agama Islam Negeri Parepare",
+      "label": "Makerere University",
       "count": 2
     },
     {
-      "label": "Tsinghua University",
+      "label": "University of Hong Kong",
       "count": 2
     },
     {
-      "label": "Universidade Federal de Goiás",
+      "label": "Ulyanovsk State University",
       "count": 2
     },
     {
-      "label": "Hunan Normal University",
+      "label": "Shanghai Jiao Tong University",
       "count": 2
     },
     {
-      "label": "Shenzhen University",
+      "label": "Libyan Academy",
       "count": 2
     },
     {
-      "label": "Universidade Federal da Bahia",
-      "count": 2
-    },
-    {
-      "label": "Ordu University",
+      "label": "Arthur Rylah Institute for Environmental Research",
       "count": 1
     },
     {
-      "label": "National Centre for Nuclear Research",
+      "label": "The University of Melbourne",
       "count": 1
     },
     {
-      "label": "University of Freiburg",
+      "label": "RMIT University",
       "count": 1
     },
     {
-      "label": "Universidad de Zaragoza",
+      "label": "Isa Kaita College of Education",
+      "count": 1
+    },
+    {
+      "label": "Bayero University Kano",
       "count": 1
     }
   ],
   "topCountries": [
     {
       "label": "CN",
-      "count": 34
+      "count": 28
+    },
+    {
+      "label": "RU",
+      "count": 14
     },
     {
       "label": "US",
-      "count": 27
+      "count": 12
     },
     {
-      "label": "ID",
-      "count": 13
-    },
-    {
-      "label": "BR",
-      "count": 7
-    },
-    {
-      "label": "FR",
-      "count": 7
-    },
-    {
-      "label": "IN",
-      "count": 7
-    },
-    {
-      "label": "TR",
-      "count": 6
+      "label": "AU",
+      "count": 9
     },
     {
       "label": "GB",
-      "count": 6
+      "count": 9
     },
     {
-      "label": "DE",
-      "count": 5
+      "label": "ID",
+      "count": 8
     },
     {
       "label": "CH",
-      "count": 5
+      "count": 7
+    },
+    {
+      "label": "DE",
+      "count": 6
+    },
+    {
+      "label": "JP",
+      "count": 6
+    },
+    {
+      "label": "IN",
+      "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Pablo G. Pérez‐González",
-      "count": 43830
+      "label": "Jens C. Pruessner",
+      "count": 45150
     },
     {
-      "label": "M. Castellano",
-      "count": 42191
+      "label": "Carole Clair",
+      "count": 5628
     },
     {
-      "label": "Paola Santini",
-      "count": 29107
+      "label": "Fumihiro Kano",
+      "count": 4033
     },
     {
-      "label": "Akio K. Inoue",
-      "count": 17907
+      "label": "Andrea Michelle Burden",
+      "count": 3736
     },
     {
-      "label": "Luis Colina",
-      "count": 17561
+      "label": "Sebastiaan Y. Haffert",
+      "count": 3596
     },
     {
-      "label": "Bruno Rodríguez Del Pino",
-      "count": 11938
+      "label": "Yoichiro Mori",
+      "count": 2759
     },
     {
-      "label": "Daniel Kitzmann",
-      "count": 7335
+      "label": "Sven Streit",
+      "count": 2596
     },
     {
-      "label": "Javier Álvarez-Márquez",
-      "count": 6233
+      "label": "Jian D. L. Yen",
+      "count": 2152
     },
     {
-      "label": "Yuma Sugahara",
-      "count": 5509
+      "label": "Jérôme Berger",
+      "count": 1758
     },
     {
-      "label": "Danial Langeroodi",
-      "count": 2866
+      "label": "Jonathan Lin",
+      "count": 1420
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 142
+      "count": 136
     },
     {
       "label": "Hospital / healthcare",
-      "count": 16
-    },
-    {
-      "label": "Research facility",
-      "count": 9
+      "count": 12
     },
     {
       "label": "Government",
-      "count": 8
+      "count": 6
+    },
+    {
+      "label": "Research facility",
+      "count": 6
+    },
+    {
+      "label": "Company",
+      "count": 4
+    },
+    {
+      "label": "Nonprofit / institute",
+      "count": 3
     },
     {
       "label": "Archive",
