@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-18T12:50:56.265Z",
+  "generatedAt": "2026-12-19T12:15:31.282Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 720,
-  "totalInstitutions": 148,
-  "totalCitations": 192,
-  "averageCitations": 1.2,
-  "openAccessRatio": 0.99375,
+  "totalResearchers": 665,
+  "totalInstitutions": 129,
+  "totalCitations": 28,
+  "averageCitations": 0.2,
+  "openAccessRatio": 0.8625,
   "weeklySeries": [
     {
       "weekStart": "2026-12-14",
@@ -15,118 +15,114 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 29
-    },
-    {
-      "label": "Physics",
-      "count": 10
-    },
-    {
-      "label": "Computer science",
-      "count": 9
-    },
-    {
-      "label": "Mathematics",
-      "count": 6
-    },
-    {
-      "label": "Psychology",
-      "count": 6
-    },
-    {
-      "label": "Astrophysics",
-      "count": 4
-    },
-    {
-      "label": "Artificial intelligence",
-      "count": 3
-    },
-    {
-      "label": "Biology",
-      "count": 2
+      "count": 31
     },
     {
       "label": "Process (computing)",
+      "count": 17
+    },
+    {
+      "label": "Psychology",
+      "count": 15
+    },
+    {
+      "label": "Computer science",
+      "count": 15
+    },
+    {
+      "label": "Humanities",
+      "count": 14
+    },
+    {
+      "label": "Mathematics education",
+      "count": 7
+    },
+    {
+      "label": "Political science",
+      "count": 5
+    },
+    {
+      "label": "Business administration",
       "count": 2
     },
     {
-      "label": "Materials science",
+      "label": "Economics",
+      "count": 2
+    },
+    {
+      "label": "Competence (human resources)",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Universitas Bina Sarana Informatika",
-      "count": 7
+      "label": "Ankara Hacı Bayram Veli University",
+      "count": 3
     },
     {
-      "label": "Centre National de la Recherche Scientifique",
-      "count": 4
+      "label": "Gansu Agricultural University",
+      "count": 3
     },
     {
-      "label": "University of Birmingham",
+      "label": "Istanbul Arel University",
       "count": 2
     },
     {
-      "label": "Jagiellonian University",
+      "label": "Akdeniz University",
       "count": 2
     },
     {
-      "label": "Institute of Transplantation Sciences",
+      "label": "Alanya Alaaddin Keykubat Üniversitesi",
       "count": 2
     },
     {
-      "label": "Universidade Federal de São Paulo",
+      "label": "Jiangnan University",
       "count": 2
     },
     {
-      "label": "Inserm",
+      "label": "Henan Medical University",
       "count": 2
     },
     {
-      "label": "Gauhati University",
+      "label": "Capital Medical University",
       "count": 2
     },
     {
-      "label": "Nanjing University",
+      "label": "Riau University",
       "count": 2
     },
     {
-      "label": "Universitas Bani Saleh",
+      "label": "Universitas PGRI Palembang",
       "count": 2
     }
   ],
   "topCountries": [
     {
       "label": "CN",
-      "count": 23
+      "count": 58
+    },
+    {
+      "label": "TR",
+      "count": 26
     },
     {
       "label": "ID",
-      "count": 21
-    },
-    {
-      "label": "US",
-      "count": 20
+      "count": 16
     },
     {
       "label": "FR",
-      "count": 12
-    },
-    {
-      "label": "GB",
-      "count": 12
-    },
-    {
-      "label": "IN",
-      "count": 11
-    },
-    {
-      "label": "IT",
       "count": 5
     },
     {
-      "label": "PL",
+      "label": "NL",
+      "count": 4
+    },
+    {
+      "label": "ZA",
+      "count": 4
+    },
+    {
+      "label": "KR",
       "count": 4
     },
     {
@@ -134,76 +130,76 @@
       "count": 4
     },
     {
-      "label": "ES",
-      "count": 4
+      "label": "IN",
+      "count": 3
+    },
+    {
+      "label": "UA",
+      "count": 2
     }
   ],
   "topResearchers": [
     {
-      "label": "Andrew Rambaut",
-      "count": 158918
+      "label": "Rik Crutzen",
+      "count": 12675
     },
     {
-      "label": "Gael P. Varoquaux",
-      "count": 105059
+      "label": "Mohammad Hossein Rohban",
+      "count": 6194
     },
     {
-      "label": "Nicholas James Loman",
-      "count": 46331
+      "label": "Aura Timen",
+      "count": 4387
     },
     {
-      "label": "Jenny E. Greene",
-      "count": 37312
+      "label": "Gholamreza Vossoughi",
+      "count": 3769
     },
     {
-      "label": "Ian Goodfellow",
-      "count": 20779
+      "label": "Solomon Olum",
+      "count": 1632
     },
     {
-      "label": "Jorryt Matthee",
-      "count": 18409
+      "label": "Duncan Ongeng",
+      "count": 1626
     },
     {
-      "label": "Joshua Quick",
-      "count": 18178
+      "label": "Umut Avcı",
+      "count": 1497
     },
     {
-      "label": "Áine O’Toole",
-      "count": 17946
+      "label": "Mart L. Stein",
+      "count": 956
     },
     {
-      "label": "Rohan P. Naidu",
-      "count": 17530
+      "label": "Harun Demirkaya",
+      "count": 800
     },
     {
-      "label": "Andrew D. Smith",
-      "count": 15039
+      "label": "Gülşah Karavardar",
+      "count": 488
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 110
-    },
-    {
-      "label": "Research facility",
-      "count": 20
-    },
-    {
-      "label": "Government",
-      "count": 15
+      "count": 116
     },
     {
       "label": "Hospital / healthcare",
-      "count": 14
+      "count": 18
+    },
+    {
+      "label": "Research facility",
+      "count": 7
+    },
+    {
+      "label": "Government",
+      "count": 1
     },
     {
       "label": "Nonprofit / institute",
-      "count": 5
-    },
-    {
-      "label": "Archive",
-      "count": 2
+      "count": 1
     }
   ]
 }
