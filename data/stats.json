@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-19T12:15:31.282Z",
+  "generatedAt": "2026-12-20T12:23:11.400Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 665,
-  "totalInstitutions": 129,
-  "totalCitations": 28,
-  "averageCitations": 0.2,
-  "openAccessRatio": 0.8625,
+  "totalResearchers": 622,
+  "totalInstitutions": 160,
+  "totalCitations": 9,
+  "averageCitations": 0.1,
+  "openAccessRatio": 0.85625,
   "weeklySeries": [
     {
       "weekStart": "2026-12-14",
@@ -15,175 +15,175 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 31
-    },
-    {
-      "label": "Process (computing)",
-      "count": 17
+      "count": 26
     },
     {
       "label": "Psychology",
-      "count": 15
-    },
-    {
-      "label": "Computer science",
-      "count": 15
+      "count": 11
     },
     {
       "label": "Humanities",
-      "count": 14
+      "count": 9
     },
     {
-      "label": "Mathematics education",
-      "count": 7
+      "label": "Computer science",
+      "count": 6
     },
     {
-      "label": "Political science",
-      "count": 5
+      "label": "Chemistry",
+      "count": 4
     },
     {
-      "label": "Business administration",
-      "count": 2
+      "label": "Physics",
+      "count": 4
     },
     {
-      "label": "Economics",
-      "count": 2
+      "label": "Terminology",
+      "count": 4
     },
     {
-      "label": "Competence (human resources)",
+      "label": "Vocabulary",
+      "count": 3
+    },
+    {
+      "label": "Forestry",
+      "count": 3
+    },
+    {
+      "label": "Stars",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Ankara Hacı Bayram Veli University",
+      "label": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+      "count": 4
+    },
+    {
+      "label": "Universitas Negeri Padang",
       "count": 3
     },
     {
-      "label": "Gansu Agricultural University",
+      "label": "Prince Sattam Bin Abdulaziz University",
       "count": 3
     },
     {
-      "label": "Istanbul Arel University",
+      "label": "Universidade de São Paulo",
       "count": 2
     },
     {
-      "label": "Akdeniz University",
+      "label": "Jawaharlal Institute of Post Graduate Medical Education and Research",
       "count": 2
     },
     {
-      "label": "Alanya Alaaddin Keykubat Üniversitesi",
+      "label": "University of Applied Arts Vienna",
       "count": 2
     },
     {
-      "label": "Jiangnan University",
+      "label": "King Abdulaziz University",
       "count": 2
     },
     {
-      "label": "Henan Medical University",
+      "label": "Samarkand State University named after Sharof Rashidov",
       "count": 2
     },
     {
-      "label": "Capital Medical University",
+      "label": "Tadulako University",
       "count": 2
     },
     {
-      "label": "Riau University",
-      "count": 2
-    },
-    {
-      "label": "Universitas PGRI Palembang",
+      "label": "Fiona Stanley Hospital",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 58
-    },
-    {
-      "label": "TR",
-      "count": 26
-    },
-    {
       "label": "ID",
-      "count": 16
-    },
-    {
-      "label": "FR",
-      "count": 5
-    },
-    {
-      "label": "NL",
-      "count": 4
-    },
-    {
-      "label": "ZA",
-      "count": 4
-    },
-    {
-      "label": "KR",
-      "count": 4
-    },
-    {
-      "label": "DE",
-      "count": 4
+      "count": 18
     },
     {
       "label": "IN",
-      "count": 3
+      "count": 16
+    },
+    {
+      "label": "TR",
+      "count": 14
+    },
+    {
+      "label": "FR",
+      "count": 10
+    },
+    {
+      "label": "SA",
+      "count": 10
     },
     {
       "label": "UA",
-      "count": 2
+      "count": 7
+    },
+    {
+      "label": "US",
+      "count": 7
+    },
+    {
+      "label": "AU",
+      "count": 5
+    },
+    {
+      "label": "CN",
+      "count": 5
+    },
+    {
+      "label": "IQ",
+      "count": 5
     }
   ],
   "topResearchers": [
     {
-      "label": "Rik Crutzen",
-      "count": 12675
+      "label": "Karl Glazebrook",
+      "count": 95004
     },
     {
-      "label": "Mohammad Hossein Rohban",
-      "count": 6194
+      "label": "N. M. Förster Schreiber",
+      "count": 57083
     },
     {
-      "label": "Aura Timen",
-      "count": 4387
+      "label": "Themiya Nanayakkara",
+      "count": 18274
     },
     {
-      "label": "Gholamreza Vossoughi",
-      "count": 3769
+      "label": "Kyle B. Westfall",
+      "count": 15591
     },
     {
-      "label": "Solomon Olum",
-      "count": 1632
+      "label": "Bo Reipurth",
+      "count": 14408
     },
     {
-      "label": "Duncan Ongeng",
-      "count": 1626
+      "label": "Alice Zurlo",
+      "count": 13106
     },
     {
-      "label": "Umut Avcı",
-      "count": 1497
+      "label": "Alaina L. Henry",
+      "count": 11023
     },
     {
-      "label": "Mart L. Stein",
-      "count": 956
+      "label": "Danail Obreschkow",
+      "count": 10875
     },
     {
-      "label": "Harun Demirkaya",
-      "count": 800
+      "label": "Ryan L. Sanders",
+      "count": 9567
     },
     {
-      "label": "Gülşah Karavardar",
-      "count": 488
+      "label": "Michael S. Connelley",
+      "count": 2642
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 116
+      "count": 140
     },
     {
       "label": "Hospital / healthcare",
@@ -191,14 +191,18 @@
     },
     {
       "label": "Research facility",
-      "count": 7
+      "count": 9
     },
     {
       "label": "Government",
-      "count": 1
+      "count": 8
     },
     {
       "label": "Nonprofit / institute",
+      "count": 2
+    },
+    {
+      "label": "Organization",
       "count": 1
     }
   ]
