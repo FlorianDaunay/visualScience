@@ -1,208 +1,216 @@
 {
-  "generatedAt": "2026-12-20T12:23:11.400Z",
+  "generatedAt": "2026-12-21T15:29:21.878Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 622,
-  "totalInstitutions": 160,
-  "totalCitations": 9,
+  "totalResearchers": 699,
+  "totalInstitutions": 184,
+  "totalCitations": 15,
   "averageCitations": 0.1,
-  "openAccessRatio": 0.85625,
+  "openAccessRatio": 0.6625,
   "weeklySeries": [
     {
-      "weekStart": "2026-12-14",
+      "weekStart": "2026-12-21",
       "count": 160
     }
   ],
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 26
-    },
-    {
-      "label": "Psychology",
-      "count": 11
-    },
-    {
-      "label": "Humanities",
-      "count": 9
-    },
-    {
-      "label": "Computer science",
-      "count": 6
+      "count": 20
     },
     {
       "label": "Chemistry",
-      "count": 4
+      "count": 8
+    },
+    {
+      "label": "Psychology",
+      "count": 8
     },
     {
       "label": "Physics",
-      "count": 4
+      "count": 8
     },
     {
-      "label": "Terminology",
-      "count": 4
+      "label": "Computer science",
+      "count": 7
     },
     {
-      "label": "Vocabulary",
-      "count": 3
+      "label": "Ellipsis (linguistics)",
+      "count": 2
     },
     {
-      "label": "Forestry",
-      "count": 3
+      "label": "Ethnography",
+      "count": 2
     },
     {
-      "label": "Stars",
+      "label": "History",
+      "count": 2
+    },
+    {
+      "label": "Pectin",
+      "count": 2
+    },
+    {
+      "label": "Vietnamese",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Centre de Coopération Internationale en Recherche Agronomique pour le Développement",
+      "label": "Islamic Azad University",
+      "count": 7
+    },
+    {
+      "label": "Centre National de la Recherche Scientifique",
       "count": 4
     },
     {
-      "label": "Universitas Negeri Padang",
+      "label": "University of West London",
+      "count": 4
+    },
+    {
+      "label": "Leiden University",
       "count": 3
     },
     {
-      "label": "Prince Sattam Bin Abdulaziz University",
-      "count": 3
-    },
-    {
-      "label": "Universidade de São Paulo",
+      "label": "Universität Innsbruck",
       "count": 2
     },
     {
-      "label": "Jawaharlal Institute of Post Graduate Medical Education and Research",
+      "label": "Lyon 1 Université",
       "count": 2
     },
     {
-      "label": "University of Applied Arts Vienna",
+      "label": "University College London",
       "count": 2
     },
     {
-      "label": "King Abdulaziz University",
+      "label": "University of Oslo",
       "count": 2
     },
     {
-      "label": "Samarkand State University named after Sharof Rashidov",
+      "label": "University of Rochester Medicine",
       "count": 2
     },
     {
-      "label": "Tadulako University",
-      "count": 2
-    },
-    {
-      "label": "Fiona Stanley Hospital",
+      "label": "Affiliated Hospital of Hebei University",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "ID",
-      "count": 18
+      "label": "CN",
+      "count": 39
     },
     {
-      "label": "IN",
-      "count": 16
-    },
-    {
-      "label": "TR",
-      "count": 14
-    },
-    {
-      "label": "FR",
-      "count": 10
-    },
-    {
-      "label": "SA",
-      "count": 10
-    },
-    {
-      "label": "UA",
-      "count": 7
+      "label": "GB",
+      "count": 23
     },
     {
       "label": "US",
-      "count": 7
+      "count": 18
     },
     {
-      "label": "AU",
-      "count": 5
+      "label": "IR",
+      "count": 15
     },
     {
-      "label": "CN",
-      "count": 5
+      "label": "FR",
+      "count": 13
     },
     {
-      "label": "IQ",
-      "count": 5
+      "label": "IT",
+      "count": 13
+    },
+    {
+      "label": "DE",
+      "count": 11
+    },
+    {
+      "label": "ES",
+      "count": 11
+    },
+    {
+      "label": "TR",
+      "count": 9
+    },
+    {
+      "label": "JP",
+      "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Karl Glazebrook",
-      "count": 95004
+      "label": "Jorge Carretero",
+      "count": 59381
     },
     {
-      "label": "N. M. Förster Schreiber",
-      "count": 57083
+      "label": "Henk Hoekstra",
+      "count": 57952
     },
     {
-      "label": "Themiya Nanayakkara",
-      "count": 18274
+      "label": "Sandro Bardelli",
+      "count": 49852
     },
     {
-      "label": "Kyle B. Westfall",
-      "count": 15591
+      "label": "Bruno Altieri",
+      "count": 36688
     },
     {
-      "label": "Bo Reipurth",
-      "count": 14408
+      "label": "Yannick Copin",
+      "count": 35778
     },
     {
-      "label": "Alice Zurlo",
-      "count": 13106
+      "label": "E. Branchini",
+      "count": 28399
     },
     {
-      "label": "Alaina L. Henry",
-      "count": 11023
+      "label": "Andrea Biviano",
+      "count": 27799
     },
     {
-      "label": "Danail Obreschkow",
-      "count": 10875
+      "label": "Marco Baldi",
+      "count": 21047
     },
     {
-      "label": "Ryan L. Sanders",
-      "count": 9567
+      "label": "Stefano Camera",
+      "count": 20323
     },
     {
-      "label": "Michael S. Connelley",
-      "count": 2642
+      "label": "Luca Conversi",
+      "count": 20103
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 140
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 18
+      "count": 150
     },
     {
       "label": "Research facility",
-      "count": 9
+      "count": 25
+    },
+    {
+      "label": "Hospital / healthcare",
+      "count": 16
     },
     {
       "label": "Government",
-      "count": 8
+      "count": 6
     },
     {
       "label": "Nonprofit / institute",
-      "count": 2
+      "count": 4
+    },
+    {
+      "label": "Company",
+      "count": 3
     },
     {
       "label": "Organization",
+      "count": 2
+    },
+    {
+      "label": "Archive",
       "count": 1
     }
   ]
