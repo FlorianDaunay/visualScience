@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-21T15:29:21.878Z",
+  "generatedAt": "2026-12-22T14:06:38.207Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 699,
-  "totalInstitutions": 184,
-  "totalCitations": 15,
-  "averageCitations": 0.1,
-  "openAccessRatio": 0.6625,
+  "totalResearchers": 706,
+  "totalInstitutions": 189,
+  "totalCitations": 83,
+  "averageCitations": 0.5,
+  "openAccessRatio": 0.78125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-21",
@@ -15,203 +15,195 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 20
-    },
-    {
-      "label": "Chemistry",
-      "count": 8
-    },
-    {
-      "label": "Psychology",
-      "count": 8
+      "count": 22
     },
     {
       "label": "Physics",
-      "count": 8
+      "count": 14
+    },
+    {
+      "label": "Psychology",
+      "count": 9
     },
     {
       "label": "Computer science",
-      "count": 7
+      "count": 8
     },
     {
-      "label": "Ellipsis (linguistics)",
+      "label": "Process (computing)",
+      "count": 5
+    },
+    {
+      "label": "Cultivar",
+      "count": 4
+    },
+    {
+      "label": "Materials science",
+      "count": 3
+    },
+    {
+      "label": "Humanities",
+      "count": 3
+    },
+    {
+      "label": "Order (exchange)",
       "count": 2
     },
     {
-      "label": "Ethnography",
-      "count": 2
-    },
-    {
-      "label": "History",
-      "count": 2
-    },
-    {
-      "label": "Pectin",
-      "count": 2
-    },
-    {
-      "label": "Vietnamese",
+      "label": "Astrophysics",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Islamic Azad University",
-      "count": 7
+      "label": "Atomic Energy Organization of Iran",
+      "count": 5
     },
     {
-      "label": "Centre National de la Recherche Scientifique",
+      "label": "Chinese Academy of Sciences",
       "count": 4
     },
     {
-      "label": "University of West London",
+      "label": "Stațiunea de Cercetare - Dezvoltare pentru Pomicultură Băneasa - București",
       "count": 4
     },
     {
-      "label": "Leiden University",
-      "count": 3
+      "label": "University of Agronomic Sciences and Veterinary Medicine of Bucharest",
+      "count": 4
     },
     {
-      "label": "Universität Innsbruck",
+      "label": "New York University Abu Dhabi",
       "count": 2
     },
     {
-      "label": "Lyon 1 Université",
+      "label": "Shanghai Normal University",
       "count": 2
     },
     {
-      "label": "University College London",
+      "label": "Renmin University of China",
       "count": 2
     },
     {
-      "label": "University of Oslo",
+      "label": "King George's Medical University",
       "count": 2
     },
     {
-      "label": "University of Rochester Medicine",
+      "label": "National University of Life and Environmental Sciences of Ukraine",
       "count": 2
     },
     {
-      "label": "Affiliated Hospital of Hebei University",
+      "label": "National Scientific Center Institute of Agriculture of the National Academy of Agrarian Sciences of Ukraine",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 39
-    },
-    {
-      "label": "GB",
-      "count": 23
-    },
-    {
       "label": "US",
-      "count": 18
+      "count": 35
+    },
+    {
+      "label": "CN",
+      "count": 26
+    },
+    {
+      "label": "IN",
+      "count": 17
     },
     {
       "label": "IR",
-      "count": 15
+      "count": 16
     },
     {
-      "label": "FR",
+      "label": "ID",
       "count": 13
     },
     {
-      "label": "IT",
-      "count": 13
-    },
-    {
-      "label": "DE",
+      "label": "UA",
       "count": 11
     },
     {
-      "label": "ES",
-      "count": 11
-    },
-    {
-      "label": "TR",
-      "count": 9
+      "label": "RO",
+      "count": 10
     },
     {
       "label": "JP",
+      "count": 9
+    },
+    {
+      "label": "IT",
+      "count": 7
+    },
+    {
+      "label": "AU",
       "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Jorge Carretero",
-      "count": 59381
+      "label": "Doina Precup",
+      "count": 43198
     },
     {
-      "label": "Henk Hoekstra",
-      "count": 57952
+      "label": "Yuanchao Wang",
+      "count": 14123
     },
     {
-      "label": "Sandro Bardelli",
-      "count": 49852
+      "label": "Zhifu Han",
+      "count": 11633
     },
     {
-      "label": "Bruno Altieri",
-      "count": 36688
+      "label": "George D. Konidaris",
+      "count": 10002
     },
     {
-      "label": "Yannick Copin",
-      "count": 35778
+      "label": "Xiaoquan Wang",
+      "count": 9949
     },
     {
-      "label": "E. Branchini",
-      "count": 28399
+      "label": "Ganji Purnachandra Nagaraju",
+      "count": 9708
     },
     {
-      "label": "Andrea Biviano",
-      "count": 27799
+      "label": "Feng Chen",
+      "count": 7159
     },
     {
-      "label": "Marco Baldi",
-      "count": 21047
+      "label": "Kentaro Nomura",
+      "count": 5659
     },
     {
-      "label": "Stefano Camera",
-      "count": 20323
+      "label": "Wei Pei",
+      "count": 5390
     },
     {
-      "label": "Luca Conversi",
-      "count": 20103
+      "label": "Mehmet Akce",
+      "count": 5027
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 150
-    },
-    {
-      "label": "Research facility",
-      "count": 25
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 16
+      "count": 167
     },
     {
       "label": "Government",
-      "count": 6
+      "count": 27
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 4
+      "label": "Hospital / healthcare",
+      "count": 9
+    },
+    {
+      "label": "Research facility",
+      "count": 8
     },
     {
       "label": "Company",
-      "count": 3
-    },
-    {
-      "label": "Organization",
       "count": 2
     },
     {
-      "label": "Archive",
-      "count": 1
+      "label": "Nonprofit / institute",
+      "count": 2
     }
   ]
 }
