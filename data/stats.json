@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-22T14:06:38.207Z",
+  "generatedAt": "2026-12-23T13:53:09.208Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 706,
-  "totalInstitutions": 189,
-  "totalCitations": 83,
-  "averageCitations": 0.5,
-  "openAccessRatio": 0.78125,
+  "totalResearchers": 649,
+  "totalInstitutions": 181,
+  "totalCitations": 131,
+  "averageCitations": 0.8,
+  "openAccessRatio": 0.68125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-21",
@@ -14,39 +14,39 @@
   ],
   "topConcepts": [
     {
+      "label": "Humanities",
+      "count": 17
+    },
+    {
       "label": "Medicine",
-      "count": 22
-    },
-    {
-      "label": "Physics",
-      "count": 14
-    },
-    {
-      "label": "Psychology",
-      "count": 9
+      "count": 12
     },
     {
       "label": "Computer science",
-      "count": 8
+      "count": 9
     },
     {
-      "label": "Process (computing)",
-      "count": 5
+      "label": "Physics",
+      "count": 7
     },
     {
-      "label": "Cultivar",
-      "count": 4
+      "label": "Psychology",
+      "count": 7
     },
     {
       "label": "Materials science",
+      "count": 4
+    },
+    {
+      "label": "Process (computing)",
+      "count": 4
+    },
+    {
+      "label": "Normative",
       "count": 3
     },
     {
-      "label": "Humanities",
-      "count": 3
-    },
-    {
-      "label": "Order (exchange)",
+      "label": "Immune system",
       "count": 2
     },
     {
@@ -56,154 +56,158 @@
   ],
   "topInstitutions": [
     {
-      "label": "Atomic Energy Organization of Iran",
-      "count": 5
+      "label": "State Institution \"Marzieiev Institute for Public Health of the National Academy of Medical Sciences of Ukraine\"",
+      "count": 7
     },
     {
-      "label": "Chinese Academy of Sciences",
-      "count": 4
+      "label": "Bogomolets National Medical University",
+      "count": 6
     },
     {
-      "label": "Stațiunea de Cercetare - Dezvoltare pentru Pomicultură Băneasa - București",
-      "count": 4
+      "label": "National Pirogov Memorial Medical University, Vinnytsya",
+      "count": 3
     },
     {
-      "label": "University of Agronomic Sciences and Veterinary Medicine of Bucharest",
-      "count": 4
-    },
-    {
-      "label": "New York University Abu Dhabi",
+      "label": "University of Michigan",
       "count": 2
     },
     {
-      "label": "Shanghai Normal University",
+      "label": "Leiden University",
       "count": 2
     },
     {
-      "label": "Renmin University of China",
+      "label": "The Hong Kong University of Science and Technology (Guangzhou)",
       "count": 2
     },
     {
-      "label": "King George's Medical University",
+      "label": "Southeast University",
       "count": 2
     },
     {
-      "label": "National University of Life and Environmental Sciences of Ukraine",
+      "label": "University College London",
       "count": 2
     },
     {
-      "label": "National Scientific Center Institute of Agriculture of the National Academy of Agrarian Sciences of Ukraine",
+      "label": "Université Joseph Ki-Zerbo",
+      "count": 2
+    },
+    {
+      "label": "University of Kinshasa",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "US",
-      "count": 35
-    },
-    {
       "label": "CN",
-      "count": 26
-    },
-    {
-      "label": "IN",
-      "count": 17
-    },
-    {
-      "label": "IR",
-      "count": 16
-    },
-    {
-      "label": "ID",
-      "count": 13
+      "count": 28
     },
     {
       "label": "UA",
-      "count": 11
-    },
-    {
-      "label": "RO",
-      "count": 10
-    },
-    {
-      "label": "JP",
-      "count": 9
+      "count": 25
     },
     {
       "label": "IT",
+      "count": 21
+    },
+    {
+      "label": "GB",
+      "count": 14
+    },
+    {
+      "label": "US",
+      "count": 12
+    },
+    {
+      "label": "JP",
+      "count": 12
+    },
+    {
+      "label": "DE",
+      "count": 9
+    },
+    {
+      "label": "SA",
       "count": 7
     },
     {
-      "label": "AU",
+      "label": "FR",
       "count": 6
+    },
+    {
+      "label": "TR",
+      "count": 5
     }
   ],
   "topResearchers": [
     {
-      "label": "Doina Precup",
-      "count": 43198
+      "label": "Gabriel Brammer",
+      "count": 76076
     },
     {
-      "label": "Yuanchao Wang",
-      "count": 14123
+      "label": "Klaus Dolag",
+      "count": 73844
     },
     {
-      "label": "Zhifu Han",
-      "count": 11633
+      "label": "Garth D. Illingworth",
+      "count": 70775
     },
     {
-      "label": "George D. Konidaris",
-      "count": 10002
+      "label": "Ivo Labbé",
+      "count": 65721
     },
     {
-      "label": "Xiaoquan Wang",
-      "count": 9949
+      "label": "Pascal A. Oesch",
+      "count": 63180
     },
     {
-      "label": "Ganji Purnachandra Nagaraju",
-      "count": 9708
+      "label": "Stijn Wuyts",
+      "count": 49097
     },
     {
-      "label": "Feng Chen",
-      "count": 7159
+      "label": "Jenny E. Greene",
+      "count": 46734
     },
     {
-      "label": "Kentaro Nomura",
-      "count": 5659
+      "label": "Nicolas Rambaux",
+      "count": 40365
     },
     {
-      "label": "Wei Pei",
-      "count": 5390
+      "label": "Erica June Nelson",
+      "count": 36021
     },
     {
-      "label": "Mehmet Akce",
-      "count": 5027
+      "label": "Agnès Fienga",
+      "count": 35177
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 167
-    },
-    {
-      "label": "Government",
-      "count": 27
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 9
+      "count": 148
     },
     {
       "label": "Research facility",
-      "count": 8
+      "count": 40
     },
     {
-      "label": "Company",
-      "count": 2
+      "label": "Government",
+      "count": 6
     },
     {
       "label": "Nonprofit / institute",
+      "count": 5
+    },
+    {
+      "label": "Hospital / healthcare",
+      "count": 4
+    },
+    {
+      "label": "Archive",
       "count": 2
+    },
+    {
+      "label": "Organization",
+      "count": 1
     }
   ]
 }
