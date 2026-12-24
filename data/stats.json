@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T13:53:09.208Z",
+  "generatedAt": "2026-12-24T13:57:14.047Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 649,
-  "totalInstitutions": 181,
-  "totalCitations": 131,
-  "averageCitations": 0.8,
-  "openAccessRatio": 0.68125,
+  "totalResearchers": 769,
+  "totalInstitutions": 152,
+  "totalCitations": 21,
+  "averageCitations": 0.1,
+  "openAccessRatio": 0.43125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-21",
@@ -14,199 +14,195 @@
   ],
   "topConcepts": [
     {
-      "label": "Humanities",
-      "count": 17
+      "label": "Process (computing)",
+      "count": 39
     },
     {
       "label": "Medicine",
-      "count": 12
-    },
-    {
-      "label": "Computer science",
-      "count": 9
+      "count": 15
     },
     {
       "label": "Physics",
-      "count": 7
-    },
-    {
-      "label": "Psychology",
-      "count": 7
+      "count": 14
     },
     {
       "label": "Materials science",
+      "count": 10
+    },
+    {
+      "label": "Biology",
       "count": 4
     },
     {
-      "label": "Process (computing)",
-      "count": 4
-    },
-    {
-      "label": "Normative",
+      "label": "Computer science",
       "count": 3
     },
     {
-      "label": "Immune system",
+      "label": "Product (mathematics)",
+      "count": 3
+    },
+    {
+      "label": "Psychology",
       "count": 2
     },
     {
-      "label": "Astrophysics",
+      "label": "Transparency (behavior)",
+      "count": 2
+    },
+    {
+      "label": "Optics",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "State Institution \"Marzieiev Institute for Public Health of the National Academy of Medical Sciences of Ukraine\"",
-      "count": 7
-    },
-    {
-      "label": "Bogomolets National Medical University",
-      "count": 6
-    },
-    {
-      "label": "National Pirogov Memorial Medical University, Vinnytsya",
-      "count": 3
-    },
-    {
-      "label": "University of Michigan",
+      "label": "Chinese Academy of Sciences",
       "count": 2
     },
     {
-      "label": "Leiden University",
+      "label": "University of Lisbon",
       "count": 2
     },
     {
-      "label": "The Hong Kong University of Science and Technology (Guangzhou)",
+      "label": "University of Tyumen",
       "count": 2
     },
     {
-      "label": "Southeast University",
+      "label": "Tongji University",
       "count": 2
     },
     {
-      "label": "University College London",
+      "label": "Universitas Negeri Surabaya",
       "count": 2
     },
     {
-      "label": "Université Joseph Ki-Zerbo",
+      "label": "Diponegoro University",
       "count": 2
     },
     {
-      "label": "University of Kinshasa",
+      "label": "State University of Semarang",
       "count": 2
+    },
+    {
+      "label": "University of Malaya",
+      "count": 2
+    },
+    {
+      "label": "Osservatorio Astrofisico di Torino",
+      "count": 1
+    },
+    {
+      "label": "University of Insubria",
+      "count": 1
     }
   ],
   "topCountries": [
     {
       "label": "CN",
-      "count": 28
+      "count": 36
     },
     {
-      "label": "UA",
-      "count": 25
+      "label": "ID",
+      "count": 20
     },
     {
-      "label": "IT",
-      "count": 21
-    },
-    {
-      "label": "GB",
+      "label": "RU",
       "count": 14
     },
     {
+      "label": "MY",
+      "count": 8
+    },
+    {
+      "label": "IT",
+      "count": 8
+    },
+    {
+      "label": "GB",
+      "count": 8
+    },
+    {
       "label": "US",
-      "count": 12
+      "count": 8
     },
     {
-      "label": "JP",
-      "count": 12
-    },
-    {
-      "label": "DE",
-      "count": 9
-    },
-    {
-      "label": "SA",
-      "count": 7
-    },
-    {
-      "label": "FR",
+      "label": "PT",
       "count": 6
     },
     {
-      "label": "TR",
-      "count": 5
+      "label": "ES",
+      "count": 4
+    },
+    {
+      "label": "VN",
+      "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "Gabriel Brammer",
-      "count": 76076
+      "label": "Roberto Maiolino",
+      "count": 98522
     },
     {
-      "label": "Klaus Dolag",
-      "count": 73844
+      "label": "Alessandro Sozzetti",
+      "count": 74833
     },
     {
-      "label": "Garth D. Illingworth",
-      "count": 70775
+      "label": "Francesco Alfonso Pepe",
+      "count": 63679
     },
     {
-      "label": "Ivo Labbé",
-      "count": 65721
+      "label": "Paolo P. Molaro",
+      "count": 56159
     },
     {
-      "label": "Pascal A. Oesch",
-      "count": 63180
+      "label": "Andrea Grazian",
+      "count": 44022
     },
     {
-      "label": "Stijn Wuyts",
-      "count": 49097
+      "label": "Nelson J. Nunes",
+      "count": 40891
     },
     {
-      "label": "Jenny E. Greene",
-      "count": 46734
+      "label": "María Rosa Zapatero Osorio",
+      "count": 24929
     },
     {
-      "label": "Nicolas Rambaux",
-      "count": 40365
+      "label": "Hannah Übler",
+      "count": 24632
     },
     {
-      "label": "Erica June Nelson",
-      "count": 36021
+      "label": "Luca Pasquini",
+      "count": 24322
     },
     {
-      "label": "Agnès Fienga",
-      "count": 35177
+      "label": "Gaspare Lo Curto",
+      "count": 21109
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 148
-    },
-    {
-      "label": "Research facility",
-      "count": 40
+      "count": 128
     },
     {
       "label": "Government",
-      "count": 6
+      "count": 10
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 5
+      "label": "Research facility",
+      "count": 10
     },
     {
       "label": "Hospital / healthcare",
-      "count": 4
+      "count": 9
     },
     {
-      "label": "Archive",
+      "label": "Nonprofit / institute",
       "count": 2
     },
     {
-      "label": "Organization",
+      "label": "Company",
       "count": 1
     }
   ]
