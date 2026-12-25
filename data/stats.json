@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-24T13:57:14.047Z",
+  "generatedAt": "2026-12-25T13:52:20.913Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 769,
-  "totalInstitutions": 152,
-  "totalCitations": 21,
+  "totalResearchers": 596,
+  "totalInstitutions": 140,
+  "totalCitations": 22,
   "averageCitations": 0.1,
-  "openAccessRatio": 0.43125,
+  "openAccessRatio": 0.73125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-21",
@@ -14,23 +14,19 @@
   ],
   "topConcepts": [
     {
-      "label": "Process (computing)",
-      "count": 39
+      "label": "Medicine",
+      "count": 36
     },
     {
-      "label": "Medicine",
-      "count": 15
+      "label": "Process (computing)",
+      "count": 11
     },
     {
       "label": "Physics",
-      "count": 14
+      "count": 7
     },
     {
-      "label": "Materials science",
-      "count": 10
-    },
-    {
-      "label": "Biology",
+      "label": "Psychology",
       "count": 4
     },
     {
@@ -38,172 +34,172 @@
       "count": 3
     },
     {
-      "label": "Product (mathematics)",
+      "label": "Psychological intervention",
       "count": 3
     },
     {
-      "label": "Psychology",
+      "label": "Humanities",
+      "count": 3
+    },
+    {
+      "label": "Materials science",
       "count": 2
     },
     {
-      "label": "Transparency (behavior)",
+      "label": "Vietnamese",
       "count": 2
     },
     {
-      "label": "Optics",
+      "label": "Tourism",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Chinese Academy of Sciences",
+      "label": "Sindh Institute of Urology and Transplantation",
+      "count": 4
+    },
+    {
+      "label": "American University of Armenia",
+      "count": 4
+    },
+    {
+      "label": "University of Finance - Marketing",
+      "count": 4
+    },
+    {
+      "label": "Universitas Muhammadiyah Bandung",
+      "count": 3
+    },
+    {
+      "label": "Ljubljana University Medical Centre",
+      "count": 3
+    },
+    {
+      "label": "Muhammadiyah University of Yogyakarta",
       "count": 2
     },
     {
-      "label": "University of Lisbon",
+      "label": "Universitas Airlangga",
       "count": 2
     },
     {
-      "label": "University of Tyumen",
+      "label": "Durham University",
       "count": 2
     },
     {
-      "label": "Tongji University",
+      "label": "Universitas Islam Negeri Alauddin Makassar",
       "count": 2
     },
     {
-      "label": "Universitas Negeri Surabaya",
+      "label": "Federal Service for Surveillance on Consumer Rights Protection and Human Wellbeing",
       "count": 2
-    },
-    {
-      "label": "Diponegoro University",
-      "count": 2
-    },
-    {
-      "label": "State University of Semarang",
-      "count": 2
-    },
-    {
-      "label": "University of Malaya",
-      "count": 2
-    },
-    {
-      "label": "Osservatorio Astrofisico di Torino",
-      "count": 1
-    },
-    {
-      "label": "University of Insubria",
-      "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 36
-    },
-    {
       "label": "ID",
-      "count": 20
-    },
-    {
-      "label": "RU",
-      "count": 14
-    },
-    {
-      "label": "MY",
-      "count": 8
-    },
-    {
-      "label": "IT",
-      "count": 8
-    },
-    {
-      "label": "GB",
-      "count": 8
-    },
-    {
-      "label": "US",
-      "count": 8
-    },
-    {
-      "label": "PT",
-      "count": 6
-    },
-    {
-      "label": "ES",
-      "count": 4
+      "count": 29
     },
     {
       "label": "VN",
+      "count": 18
+    },
+    {
+      "label": "CN",
+      "count": 15
+    },
+    {
+      "label": "IN",
+      "count": 12
+    },
+    {
+      "label": "RU",
+      "count": 11
+    },
+    {
+      "label": "SI",
+      "count": 7
+    },
+    {
+      "label": "US",
+      "count": 7
+    },
+    {
+      "label": "PK",
+      "count": 6
+    },
+    {
+      "label": "GB",
+      "count": 6
+    },
+    {
+      "label": "AM",
       "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "Roberto Maiolino",
-      "count": 98522
+      "label": "P. Tanga",
+      "count": 45468
     },
     {
-      "label": "Alessandro Sozzetti",
-      "count": 74833
+      "label": "Laurent Galluccio",
+      "count": 42656
     },
     {
-      "label": "Francesco Alfonso Pepe",
-      "count": 63679
+      "label": "Thierry Pauwels",
+      "count": 40039
     },
     {
-      "label": "Paolo P. Molaro",
-      "count": 56159
+      "label": "Michał Jerzy Michałowski",
+      "count": 22445
     },
     {
-      "label": "Andrea Grazian",
-      "count": 44022
+      "label": "Agnieszka Pollo",
+      "count": 17760
     },
     {
-      "label": "Nelson J. Nunes",
-      "count": 40891
+      "label": "Matthew L. Lister",
+      "count": 16199
     },
     {
-      "label": "María Rosa Zapatero Osorio",
-      "count": 24929
+      "label": "Daniel C. Homan",
+      "count": 9031
     },
     {
-      "label": "Hannah Übler",
-      "count": 24632
+      "label": "K. Małek",
+      "count": 8985
     },
     {
-      "label": "Luca Pasquini",
-      "count": 24322
+      "label": "Alexander B. Pushkarev",
+      "count": 8208
     },
     {
-      "label": "Gaspare Lo Curto",
-      "count": 21109
+      "label": "Alexander V. Plavin",
+      "count": 3294
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 128
-    },
-    {
-      "label": "Government",
-      "count": 10
-    },
-    {
-      "label": "Research facility",
-      "count": 10
+      "count": 123
     },
     {
       "label": "Hospital / healthcare",
+      "count": 16
+    },
+    {
+      "label": "Research facility",
+      "count": 12
+    },
+    {
+      "label": "Government",
       "count": 9
     },
     {
-      "label": "Nonprofit / institute",
+      "label": "Organization",
       "count": 2
-    },
-    {
-      "label": "Company",
-      "count": 1
     }
   ]
 }
