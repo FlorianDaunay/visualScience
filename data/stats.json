@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T13:52:20.913Z",
+  "generatedAt": "2026-12-26T13:10:25.514Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 596,
-  "totalInstitutions": 140,
-  "totalCitations": 22,
-  "averageCitations": 0.1,
-  "openAccessRatio": 0.73125,
+  "totalResearchers": 577,
+  "totalInstitutions": 118,
+  "totalCitations": 6,
+  "averageCitations": 0,
+  "openAccessRatio": 0.9625,
   "weeklySeries": [
     {
       "weekStart": "2026-12-21",
@@ -15,191 +15,191 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 36
-    },
-    {
-      "label": "Process (computing)",
-      "count": 11
-    },
-    {
-      "label": "Physics",
-      "count": 7
+      "count": 27
     },
     {
       "label": "Psychology",
-      "count": 4
+      "count": 10
     },
     {
       "label": "Computer science",
-      "count": 3
+      "count": 8
     },
     {
-      "label": "Psychological intervention",
-      "count": 3
+      "label": "Process (computing)",
+      "count": 8
     },
     {
       "label": "Humanities",
+      "count": 7
+    },
+    {
+      "label": "Political science",
+      "count": 4
+    },
+    {
+      "label": "Physics",
       "count": 3
     },
     {
-      "label": "Materials science",
+      "label": "Likert scale",
       "count": 2
     },
     {
-      "label": "Vietnamese",
+      "label": "Islam",
       "count": 2
     },
     {
-      "label": "Tourism",
+      "label": "Cell biology",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Sindh Institute of Urology and Transplantation",
+      "label": "University of Debrecen",
+      "count": 8
+    },
+    {
+      "label": "University of Muhammadiyah Mataram",
       "count": 4
     },
     {
-      "label": "American University of Armenia",
-      "count": 4
+      "label": "International University of Sarajevo",
+      "count": 2
     },
     {
-      "label": "University of Finance - Marketing",
-      "count": 4
+      "label": "Ho Chi Minh City University of Technology",
+      "count": 2
+    },
+    {
+      "label": "Universidade Federal do Ceará",
+      "count": 2
+    },
+    {
+      "label": "GLS University",
+      "count": 2
     },
     {
       "label": "Universitas Muhammadiyah Bandung",
-      "count": 3
-    },
-    {
-      "label": "Ljubljana University Medical Centre",
-      "count": 3
-    },
-    {
-      "label": "Muhammadiyah University of Yogyakarta",
       "count": 2
     },
     {
-      "label": "Universitas Airlangga",
+      "label": "Lampung University",
       "count": 2
     },
     {
-      "label": "Durham University",
+      "label": "Institut Teknologi Kalimantan",
       "count": 2
     },
     {
-      "label": "Universitas Islam Negeri Alauddin Makassar",
-      "count": 2
-    },
-    {
-      "label": "Federal Service for Surveillance on Consumer Rights Protection and Human Wellbeing",
-      "count": 2
+      "label": "Mariupol State University",
+      "count": 1
     }
   ],
   "topCountries": [
     {
       "label": "ID",
-      "count": 29
+      "count": 35
     },
     {
-      "label": "VN",
-      "count": 18
+      "label": "BR",
+      "count": 13
     },
     {
       "label": "CN",
-      "count": 15
-    },
-    {
-      "label": "IN",
       "count": 12
     },
     {
+      "label": "HU",
+      "count": 10
+    },
+    {
+      "label": "TR",
+      "count": 9
+    },
+    {
+      "label": "IN",
+      "count": 5
+    },
+    {
+      "label": "BD",
+      "count": 5
+    },
+    {
+      "label": "UZ",
+      "count": 5
+    },
+    {
       "label": "RU",
-      "count": 11
+      "count": 4
     },
     {
-      "label": "SI",
-      "count": 7
-    },
-    {
-      "label": "US",
-      "count": 7
-    },
-    {
-      "label": "PK",
-      "count": 6
-    },
-    {
-      "label": "GB",
-      "count": 6
-    },
-    {
-      "label": "AM",
+      "label": "TH",
       "count": 4
     }
   ],
   "topResearchers": [
     {
-      "label": "P. Tanga",
-      "count": 45468
+      "label": "M. Safiur Rahman",
+      "count": 9080
     },
     {
-      "label": "Laurent Galluccio",
-      "count": 42656
+      "label": "Hasan Baharun",
+      "count": 8956
     },
     {
-      "label": "Thierry Pauwels",
-      "count": 40039
+      "label": "Tasrina Rabia Choudhury",
+      "count": 4411
     },
     {
-      "label": "Michał Jerzy Michałowski",
-      "count": 22445
+      "label": "Mohammad Zakir Hossain",
+      "count": 4355
     },
     {
-      "label": "Agnieszka Pollo",
-      "count": 17760
+      "label": "Benny Prasetiya",
+      "count": 1693
     },
     {
-      "label": "Matthew L. Lister",
-      "count": 16199
+      "label": "Md. Zakiul Alam",
+      "count": 1671
     },
     {
-      "label": "Daniel C. Homan",
-      "count": 9031
+      "label": "Farooq Ahmed Khan",
+      "count": 1464
     },
     {
-      "label": "K. Małek",
-      "count": 8985
+      "label": "Md. Syful Islam",
+      "count": 809
     },
     {
-      "label": "Alexander B. Pushkarev",
-      "count": 8208
+      "label": "Shafayat Sultan",
+      "count": 759
     },
     {
-      "label": "Alexander V. Plavin",
-      "count": 3294
+      "label": "Tanmay Das",
+      "count": 652
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 123
+      "count": 117
     },
     {
       "label": "Hospital / healthcare",
-      "count": 16
-    },
-    {
-      "label": "Research facility",
-      "count": 12
+      "count": 10
     },
     {
       "label": "Government",
-      "count": 9
+      "count": 4
     },
     {
-      "label": "Organization",
-      "count": 2
+      "label": "Research facility",
+      "count": 3
+    },
+    {
+      "label": "Archive",
+      "count": 1
     }
   ]
 }
