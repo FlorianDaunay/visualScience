@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-26T13:10:25.514Z",
+  "generatedAt": "2026-12-27T13:23:44.155Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 577,
-  "totalInstitutions": 118,
-  "totalCitations": 6,
+  "totalResearchers": 610,
+  "totalInstitutions": 97,
+  "totalCitations": 2,
   "averageCitations": 0,
-  "openAccessRatio": 0.9625,
+  "openAccessRatio": 0.83125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-21",
@@ -15,190 +15,190 @@
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 27
-    },
-    {
-      "label": "Psychology",
-      "count": 10
-    },
-    {
-      "label": "Computer science",
-      "count": 8
+      "count": 58
     },
     {
       "label": "Process (computing)",
-      "count": 8
+      "count": 45
     },
     {
       "label": "Humanities",
+      "count": 8
+    },
+    {
+      "label": "Psychology",
       "count": 7
     },
     {
-      "label": "Political science",
+      "label": "Business",
       "count": 4
     },
     {
-      "label": "Physics",
+      "label": "Political science",
       "count": 3
     },
     {
-      "label": "Likert scale",
+      "label": "Engineering",
       "count": 2
     },
     {
-      "label": "Islam",
+      "label": "Computer science",
       "count": 2
     },
     {
-      "label": "Cell biology",
-      "count": 2
+      "label": "Simple (philosophy)",
+      "count": 1
+    },
+    {
+      "label": "West bengal",
+      "count": 1
     }
   ],
   "topInstitutions": [
     {
-      "label": "University of Debrecen",
-      "count": 8
+      "label": "Capital Medical University",
+      "count": 3
     },
     {
-      "label": "University of Muhammadiyah Mataram",
-      "count": 4
+      "label": "Tokat Gaziosmanpaşa Üniversitesi",
+      "count": 3
     },
     {
-      "label": "International University of Sarajevo",
+      "label": "First Hospital of Jilin University",
       "count": 2
     },
     {
-      "label": "Ho Chi Minh City University of Technology",
+      "label": "Sağlık Bilimleri Üniversitesi",
       "count": 2
     },
     {
-      "label": "Universidade Federal do Ceará",
+      "label": "Al-Azhar University",
       "count": 2
     },
     {
-      "label": "GLS University",
+      "label": "Cebu Technological University",
       "count": 2
     },
     {
-      "label": "Universitas Muhammadiyah Bandung",
+      "label": "Agricultural Research Center",
       "count": 2
     },
     {
-      "label": "Lampung University",
+      "label": "Riau University",
       "count": 2
     },
     {
-      "label": "Institut Teknologi Kalimantan",
-      "count": 2
+      "label": "University of Bari Aldo Moro",
+      "count": 1
     },
     {
-      "label": "Mariupol State University",
+      "label": "Wangjing Hospital of China Academy of Chinese Medical Sciences",
       "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "ID",
-      "count": 35
-    },
-    {
-      "label": "BR",
-      "count": 13
-    },
-    {
       "label": "CN",
-      "count": 12
+      "count": 38
     },
     {
-      "label": "HU",
-      "count": 10
+      "label": "ID",
+      "count": 14
     },
     {
       "label": "TR",
-      "count": 9
+      "count": 12
+    },
+    {
+      "label": "EG",
+      "count": 11
+    },
+    {
+      "label": "NG",
+      "count": 5
     },
     {
       "label": "IN",
-      "count": 5
-    },
-    {
-      "label": "BD",
-      "count": 5
-    },
-    {
-      "label": "UZ",
-      "count": 5
-    },
-    {
-      "label": "RU",
       "count": 4
     },
     {
-      "label": "TH",
-      "count": 4
+      "label": "PH",
+      "count": 3
+    },
+    {
+      "label": "IT",
+      "count": 3
+    },
+    {
+      "label": "ES",
+      "count": 2
+    },
+    {
+      "label": "US",
+      "count": 2
     }
   ],
   "topResearchers": [
     {
-      "label": "M. Safiur Rahman",
-      "count": 9080
+      "label": "Jiabin Zhang",
+      "count": 7044
     },
     {
-      "label": "Hasan Baharun",
-      "count": 8956
+      "label": "Yi Feng",
+      "count": 3865
     },
     {
-      "label": "Tasrina Rabia Choudhury",
-      "count": 4411
+      "label": "Eunice Eunhee Jang",
+      "count": 2603
     },
     {
-      "label": "Mohammad Zakir Hossain",
-      "count": 4355
+      "label": "Jun Pan",
+      "count": 850
     },
     {
-      "label": "Benny Prasetiya",
-      "count": 1693
+      "label": "Yongfeng Chen",
+      "count": 800
     },
     {
-      "label": "Md. Zakiul Alam",
-      "count": 1671
+      "label": "Minghua Ma",
+      "count": 711
     },
     {
-      "label": "Farooq Ahmed Khan",
-      "count": 1464
+      "label": "Yu Xiong",
+      "count": 588
     },
     {
-      "label": "Md. Syful Islam",
-      "count": 809
+      "label": "Guoyong Chen",
+      "count": 481
     },
     {
-      "label": "Shafayat Sultan",
-      "count": 759
+      "label": "Shaotang Zhou",
+      "count": 245
     },
     {
-      "label": "Tanmay Das",
-      "count": 652
+      "label": "Alberto Fornasari",
+      "count": 109
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 117
+      "count": 76
     },
     {
       "label": "Hospital / healthcare",
-      "count": 10
-    },
-    {
-      "label": "Government",
-      "count": 4
+      "count": 24
     },
     {
       "label": "Research facility",
-      "count": 3
+      "count": 4
     },
     {
-      "label": "Archive",
+      "label": "Company",
+      "count": 2
+    },
+    {
+      "label": "Government",
       "count": 1
     }
   ]
