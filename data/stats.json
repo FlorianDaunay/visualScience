@@ -1,204 +1,208 @@
 {
-  "generatedAt": "2026-12-27T13:23:44.155Z",
+  "generatedAt": "2026-12-28T16:44:56.803Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 610,
-  "totalInstitutions": 97,
-  "totalCitations": 2,
-  "averageCitations": 0,
-  "openAccessRatio": 0.83125,
+  "totalResearchers": 590,
+  "totalInstitutions": 160,
+  "totalCitations": 27,
+  "averageCitations": 0.2,
+  "openAccessRatio": 0.9625,
   "weeklySeries": [
     {
-      "weekStart": "2026-12-21",
+      "weekStart": "2026-12-28",
       "count": 160
     }
   ],
   "topConcepts": [
     {
       "label": "Medicine",
-      "count": 58
-    },
-    {
-      "label": "Process (computing)",
-      "count": 45
-    },
-    {
-      "label": "Humanities",
-      "count": 8
+      "count": 24
     },
     {
       "label": "Psychology",
-      "count": 7
-    },
-    {
-      "label": "Business",
-      "count": 4
+      "count": 10
     },
     {
       "label": "Political science",
-      "count": 3
+      "count": 10
     },
     {
-      "label": "Engineering",
-      "count": 2
+      "label": "Humanities",
+      "count": 6
     },
     {
       "label": "Computer science",
+      "count": 6
+    },
+    {
+      "label": "Physics",
+      "count": 4
+    },
+    {
+      "label": "Process (computing)",
+      "count": 3
+    },
+    {
+      "label": "Gynecology",
+      "count": 3
+    },
+    {
+      "label": "Sustainability",
       "count": 2
     },
     {
-      "label": "Simple (philosophy)",
-      "count": 1
-    },
-    {
-      "label": "West bengal",
-      "count": 1
+      "label": "Mathematics",
+      "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Capital Medical University",
+      "label": "Universitas Yatsi Madani",
+      "count": 5
+    },
+    {
+      "label": "University of Bengkulu",
+      "count": 5
+    },
+    {
+      "label": "G.S. Kostiuk Institute of Psychology of the National Academy of Educational Sciences of Ukraine",
+      "count": 4
+    },
+    {
+      "label": "Siberian Federal University",
+      "count": 4
+    },
+    {
+      "label": "Universitas Prof Dr Moestopo",
       "count": 3
     },
     {
-      "label": "Tokat Gaziosmanpaşa Üniversitesi",
+      "label": "Krasnoyarsk Scientific Center",
       "count": 3
     },
     {
-      "label": "First Hospital of Jilin University",
+      "label": "Universitas Sumatera Utara",
       "count": 2
     },
     {
-      "label": "Sağlık Bilimleri Üniversitesi",
+      "label": "Hong Kong Polytechnic University",
       "count": 2
     },
     {
-      "label": "Al-Azhar University",
+      "label": "Lomonosov Moscow State University",
       "count": 2
     },
     {
-      "label": "Cebu Technological University",
+      "label": "Hasanuddin University",
       "count": 2
-    },
-    {
-      "label": "Agricultural Research Center",
-      "count": 2
-    },
-    {
-      "label": "Riau University",
-      "count": 2
-    },
-    {
-      "label": "University of Bari Aldo Moro",
-      "count": 1
-    },
-    {
-      "label": "Wangjing Hospital of China Academy of Chinese Medical Sciences",
-      "count": 1
     }
   ],
   "topCountries": [
     {
-      "label": "CN",
-      "count": 38
-    },
-    {
       "label": "ID",
-      "count": 14
+      "count": 73
     },
     {
-      "label": "TR",
-      "count": 12
+      "label": "RU",
+      "count": 22
     },
     {
-      "label": "EG",
-      "count": 11
-    },
-    {
-      "label": "NG",
-      "count": 5
-    },
-    {
-      "label": "IN",
-      "count": 4
-    },
-    {
-      "label": "PH",
-      "count": 3
-    },
-    {
-      "label": "IT",
-      "count": 3
-    },
-    {
-      "label": "ES",
-      "count": 2
+      "label": "CN",
+      "count": 22
     },
     {
       "label": "US",
+      "count": 18
+    },
+    {
+      "label": "UA",
+      "count": 9
+    },
+    {
+      "label": "GB",
+      "count": 6
+    },
+    {
+      "label": "TR",
+      "count": 4
+    },
+    {
+      "label": "HK",
+      "count": 3
+    },
+    {
+      "label": "MK",
+      "count": 3
+    },
+    {
+      "label": "JP",
       "count": 2
     }
   ],
   "topResearchers": [
     {
-      "label": "Jiabin Zhang",
-      "count": 7044
+      "label": "Takashi Taniguchi",
+      "count": 261601
     },
     {
-      "label": "Yi Feng",
-      "count": 3865
+      "label": "Satoru Hayami",
+      "count": 10215
     },
     {
-      "label": "Eunice Eunhee Jang",
-      "count": 2603
+      "label": "X. C. Xie",
+      "count": 8717
     },
     {
-      "label": "Jun Pan",
-      "count": 850
+      "label": "Jack X. Xin",
+      "count": 6545
     },
     {
-      "label": "Yongfeng Chen",
-      "count": 800
+      "label": "Qingxin Li",
+      "count": 4606
     },
     {
-      "label": "Minghua Ma",
-      "count": 711
+      "label": "Lei Wang",
+      "count": 4519
     },
     {
-      "label": "Yu Xiong",
-      "count": 588
+      "label": "Zhiwen Zhang",
+      "count": 3466
     },
     {
-      "label": "Guoyong Chen",
-      "count": 481
+      "label": "Zhengru Zhang",
+      "count": 1764
     },
     {
-      "label": "Shaotang Zhou",
-      "count": 245
+      "label": "Zhongjian Wang",
+      "count": 1264
     },
     {
-      "label": "Alberto Fornasari",
-      "count": 109
+      "label": "Jianpeng Liu",
+      "count": 1005
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 76
+      "count": 158
     },
     {
       "label": "Hospital / healthcare",
-      "count": 24
+      "count": 13
     },
     {
       "label": "Research facility",
-      "count": 4
-    },
-    {
-      "label": "Company",
-      "count": 2
+      "count": 11
     },
     {
       "label": "Government",
+      "count": 5
+    },
+    {
+      "label": "Company",
+      "count": 3
+    },
+    {
+      "label": "Nonprofit / institute",
       "count": 1
     }
   ]
