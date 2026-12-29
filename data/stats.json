@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-28T16:44:56.803Z",
+  "generatedAt": "2026-12-29T15:04:21.092Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 590,
-  "totalInstitutions": 160,
-  "totalCitations": 27,
+  "totalResearchers": 599,
+  "totalInstitutions": 165,
+  "totalCitations": 28,
   "averageCitations": 0.2,
-  "openAccessRatio": 0.9625,
+  "openAccessRatio": 0.73125,
   "weeklySeries": [
     {
       "weekStart": "2026-12-28",
@@ -14,195 +14,203 @@
   ],
   "topConcepts": [
     {
-      "label": "Medicine",
-      "count": 24
+      "label": "Process (computing)",
+      "count": 17
+    },
+    {
+      "label": "Physics",
+      "count": 10
     },
     {
       "label": "Psychology",
-      "count": 10
-    },
-    {
-      "label": "Political science",
-      "count": 10
-    },
-    {
-      "label": "Humanities",
-      "count": 6
+      "count": 9
     },
     {
       "label": "Computer science",
       "count": 6
     },
     {
-      "label": "Physics",
+      "label": "Cultivar",
+      "count": 5
+    },
+    {
+      "label": "Medicine",
       "count": 4
     },
     {
-      "label": "Process (computing)",
+      "label": "Knowledge management",
       "count": 3
     },
     {
-      "label": "Gynecology",
-      "count": 3
-    },
-    {
-      "label": "Sustainability",
+      "label": "Humanities",
       "count": 2
     },
     {
-      "label": "Mathematics",
+      "label": "Literal and figurative language",
+      "count": 2
+    },
+    {
+      "label": "Astrophysics",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Universitas Yatsi Madani",
-      "count": 5
+      "label": "Taiz University",
+      "count": 8
     },
     {
-      "label": "University of Bengkulu",
-      "count": 5
+      "label": "Kampala International University",
+      "count": 6
     },
     {
-      "label": "G.S. Kostiuk Institute of Psychology of the National Academy of Educational Sciences of Ukraine",
+      "label": "Ilocos Sur Polytechnic State College",
+      "count": 6
+    },
+    {
+      "label": "Institut Bisnis dan Teknologi Indonesia",
       "count": 4
     },
     {
-      "label": "Siberian Federal University",
-      "count": 4
-    },
-    {
-      "label": "Universitas Prof Dr Moestopo",
+      "label": "Samarkand State University named after Sharof Rashidov",
       "count": 3
     },
     {
-      "label": "Krasnoyarsk Scientific Center",
+      "label": "Benguet State University",
       "count": 3
     },
     {
-      "label": "Universitas Sumatera Utara",
-      "count": 2
+      "label": "Shanghai Jiao Tong University",
+      "count": 3
     },
     {
-      "label": "Hong Kong Polytechnic University",
-      "count": 2
+      "label": "Universitas Mulia",
+      "count": 3
     },
     {
-      "label": "Lomonosov Moscow State University",
-      "count": 2
+      "label": "King Khalid University",
+      "count": 3
     },
     {
-      "label": "Hasanuddin University",
+      "label": "University of Helsinki",
       "count": 2
     }
   ],
   "topCountries": [
     {
       "label": "ID",
-      "count": 73
-    },
-    {
-      "label": "RU",
       "count": 22
     },
     {
       "label": "CN",
-      "count": 22
+      "count": 14
+    },
+    {
+      "label": "ES",
+      "count": 14
+    },
+    {
+      "label": "IT",
+      "count": 13
+    },
+    {
+      "label": "PH",
+      "count": 11
+    },
+    {
+      "label": "NG",
+      "count": 10
     },
     {
       "label": "US",
-      "count": 18
+      "count": 10
     },
     {
-      "label": "UA",
+      "label": "YE",
       "count": 9
     },
     {
-      "label": "GB",
-      "count": 6
+      "label": "SA",
+      "count": 9
     },
     {
-      "label": "TR",
-      "count": 4
-    },
-    {
-      "label": "HK",
-      "count": 3
-    },
-    {
-      "label": "MK",
-      "count": 3
-    },
-    {
-      "label": "JP",
-      "count": 2
+      "label": "UA",
+      "count": 8
     }
   ],
   "topResearchers": [
     {
-      "label": "Takashi Taniguchi",
-      "count": 261601
+      "label": "Ramon Miquel",
+      "count": 142025
     },
     {
-      "label": "Satoru Hayami",
-      "count": 10215
+      "label": "Francisco Javier Castander",
+      "count": 133320
     },
     {
-      "label": "X. C. Xie",
-      "count": 8717
+      "label": "Juan García-Bellido",
+      "count": 104777
     },
     {
-      "label": "Jack X. Xin",
-      "count": 6545
+      "label": "Pablo Fosalba",
+      "count": 76909
     },
     {
-      "label": "Qingxin Li",
-      "count": 4606
+      "label": "Jorge Carretero",
+      "count": 59898
     },
     {
-      "label": "Lei Wang",
-      "count": 4519
+      "label": "Henk Hoekstra",
+      "count": 58305
     },
     {
-      "label": "Zhiwen Zhang",
-      "count": 3466
+      "label": "Ignacio Sevilla-Noarbe",
+      "count": 56843
     },
     {
-      "label": "Zhengru Zhang",
-      "count": 1764
+      "label": "Daniel Schaerer",
+      "count": 46541
     },
     {
-      "label": "Zhongjian Wang",
-      "count": 1264
+      "label": "Hendrik Hildebrandt",
+      "count": 37698
     },
     {
-      "label": "Jianpeng Liu",
-      "count": 1005
+      "label": "Corinne Charbonnel",
+      "count": 18106
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 158
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 13
+      "count": 160
     },
     {
       "label": "Research facility",
-      "count": 11
+      "count": 22
     },
     {
       "label": "Government",
-      "count": 5
+      "count": 7
     },
     {
-      "label": "Company",
+      "label": "Organization",
       "count": 3
     },
     {
       "label": "Nonprofit / institute",
+      "count": 3
+    },
+    {
+      "label": "Archive",
+      "count": 3
+    },
+    {
+      "label": "Hospital / healthcare",
+      "count": 3
+    },
+    {
+      "label": "Company",
       "count": 1
     }
   ]
