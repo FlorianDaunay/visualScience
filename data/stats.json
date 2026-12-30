@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-29T15:04:21.092Z",
+  "generatedAt": "2026-12-30T14:23:58.160Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 599,
-  "totalInstitutions": 165,
-  "totalCitations": 28,
-  "averageCitations": 0.2,
-  "openAccessRatio": 0.73125,
+  "totalResearchers": 773,
+  "totalInstitutions": 231,
+  "totalCitations": 141,
+  "averageCitations": 0.9,
+  "openAccessRatio": 1,
   "weeklySeries": [
     {
       "weekStart": "2026-12-28",
@@ -14,203 +14,203 @@
   ],
   "topConcepts": [
     {
-      "label": "Process (computing)",
-      "count": 17
-    },
-    {
-      "label": "Physics",
-      "count": 10
-    },
-    {
       "label": "Psychology",
-      "count": 9
-    },
-    {
-      "label": "Computer science",
-      "count": 6
-    },
-    {
-      "label": "Cultivar",
-      "count": 5
+      "count": 11
     },
     {
       "label": "Medicine",
-      "count": 4
+      "count": 10
     },
     {
-      "label": "Knowledge management",
-      "count": 3
+      "label": "Biology",
+      "count": 8
     },
     {
       "label": "Humanities",
+      "count": 3
+    },
+    {
+      "label": "Environmental science",
+      "count": 3
+    },
+    {
+      "label": "Geography",
+      "count": 3
+    },
+    {
+      "label": "Depression (economics)",
       "count": 2
     },
     {
-      "label": "Literal and figurative language",
+      "label": "Vocational education",
       "count": 2
     },
     {
-      "label": "Astrophysics",
+      "label": "Chemistry",
+      "count": 2
+    },
+    {
+      "label": "Social psychology",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Taiz University",
-      "count": 8
+      "label": "University of Life Sciences \"King Mihai I\" from Timisoara",
+      "count": 26
     },
     {
-      "label": "Kampala International University",
+      "label": "University of Agronomic Sciences and Veterinary Medicine of Bucharest",
       "count": 6
     },
     {
-      "label": "Ilocos Sur Polytechnic State College",
-      "count": 6
-    },
-    {
-      "label": "Institut Bisnis dan Teknologi Indonesia",
-      "count": 4
-    },
-    {
-      "label": "Samarkand State University named after Sharof Rashidov",
+      "label": "Russian Academy of Sciences",
       "count": 3
     },
     {
-      "label": "Benguet State University",
+      "label": "Fudan University",
       "count": 3
     },
     {
-      "label": "Shanghai Jiao Tong University",
+      "label": "Zhejiang University",
       "count": 3
     },
     {
-      "label": "Universitas Mulia",
-      "count": 3
+      "label": "Institute for Fundamental Physics of the Universe",
+      "count": 2
     },
     {
-      "label": "King Khalid University",
-      "count": 3
+      "label": "Tianjin Normal University",
+      "count": 2
     },
     {
-      "label": "University of Helsinki",
+      "label": "Universidad Nacional Autónoma de México",
+      "count": 2
+    },
+    {
+      "label": "Chinese Academy of Sciences",
+      "count": 2
+    },
+    {
+      "label": "Kyoto University",
       "count": 2
     }
   ],
   "topCountries": [
     {
-      "label": "ID",
-      "count": 22
-    },
-    {
       "label": "CN",
-      "count": 14
+      "count": 55
     },
     {
-      "label": "ES",
-      "count": 14
+      "label": "RO",
+      "count": 35
     },
     {
-      "label": "IT",
-      "count": 13
-    },
-    {
-      "label": "PH",
-      "count": 11
-    },
-    {
-      "label": "NG",
-      "count": 10
+      "label": "MX",
+      "count": 31
     },
     {
       "label": "US",
-      "count": 10
+      "count": 17
     },
     {
-      "label": "YE",
+      "label": "GB",
+      "count": 13
+    },
+    {
+      "label": "TR",
+      "count": 13
+    },
+    {
+      "label": "JP",
       "count": 9
     },
     {
-      "label": "SA",
-      "count": 9
+      "label": "RU",
+      "count": 8
     },
     {
-      "label": "UA",
+      "label": "KR",
+      "count": 8
+    },
+    {
+      "label": "CA",
       "count": 8
     }
   ],
   "topResearchers": [
     {
-      "label": "Ramon Miquel",
-      "count": 142025
+      "label": "Arthur Jeremy Willsey",
+      "count": 29304
     },
     {
-      "label": "Francisco Javier Castander",
-      "count": 133320
+      "label": "Stefano Zibetti",
+      "count": 25166
     },
     {
-      "label": "Juan García-Bellido",
-      "count": 104777
+      "label": "Michaela Hirschmann",
+      "count": 22987
     },
     {
-      "label": "Pablo Fosalba",
-      "count": 76909
+      "label": "Martin Kampmann",
+      "count": 17900
     },
     {
-      "label": "Jorge Carretero",
-      "count": 59898
+      "label": "Hani Goodarzi",
+      "count": 16854
     },
     {
-      "label": "Henk Hoekstra",
-      "count": 58305
+      "label": "Fabio Fontanot",
+      "count": 16251
     },
     {
-      "label": "Ignacio Sevilla-Noarbe",
-      "count": 56843
+      "label": "Hyun Uk Kim",
+      "count": 15893
     },
     {
-      "label": "Daniel Schaerer",
-      "count": 46541
+      "label": "Francesco La Barbera",
+      "count": 7484
     },
     {
-      "label": "Hendrik Hildebrandt",
-      "count": 37698
+      "label": "Ruilin Tian",
+      "count": 3531
     },
     {
-      "label": "Corinne Charbonnel",
-      "count": 18106
+      "label": "Ki Yong Chung",
+      "count": 2589
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 160
+      "count": 228
     },
     {
       "label": "Research facility",
-      "count": 22
-    },
-    {
-      "label": "Government",
-      "count": 7
-    },
-    {
-      "label": "Organization",
-      "count": 3
-    },
-    {
-      "label": "Nonprofit / institute",
-      "count": 3
-    },
-    {
-      "label": "Archive",
-      "count": 3
+      "count": 20
     },
     {
       "label": "Hospital / healthcare",
-      "count": 3
+      "count": 19
+    },
+    {
+      "label": "Government",
+      "count": 10
+    },
+    {
+      "label": "Nonprofit / institute",
+      "count": 5
+    },
+    {
+      "label": "Archive",
+      "count": 2
     },
     {
       "label": "Company",
+      "count": 1
+    },
+    {
+      "label": "Organization",
       "count": 1
     }
   ]
