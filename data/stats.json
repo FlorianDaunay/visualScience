@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-30T14:23:58.160Z",
+  "generatedAt": "2026-12-31T14:36:34.426Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 773,
-  "totalInstitutions": 231,
-  "totalCitations": 141,
-  "averageCitations": 0.9,
-  "openAccessRatio": 1,
+  "totalResearchers": 489,
+  "totalInstitutions": 182,
+  "totalCitations": 35,
+  "averageCitations": 0.2,
+  "openAccessRatio": 0.9625,
   "weeklySeries": [
     {
       "weekStart": "2026-12-28",
@@ -14,203 +14,203 @@
   ],
   "topConcepts": [
     {
+      "label": "Computer science",
+      "count": 9
+    },
+    {
       "label": "Psychology",
-      "count": 11
-    },
-    {
-      "label": "Medicine",
-      "count": 10
-    },
-    {
-      "label": "Biology",
       "count": 8
     },
     {
+      "label": "Big data",
+      "count": 8
+    },
+    {
+      "label": "Medicine",
+      "count": 6
+    },
+    {
       "label": "Humanities",
+      "count": 5
+    },
+    {
+      "label": "Mathematics",
+      "count": 5
+    },
+    {
+      "label": "Physics",
       "count": 3
     },
     {
-      "label": "Environmental science",
-      "count": 3
-    },
-    {
-      "label": "Geography",
-      "count": 3
-    },
-    {
-      "label": "Depression (economics)",
+      "label": "Cancer research",
       "count": 2
     },
     {
-      "label": "Vocational education",
+      "label": "Biology",
       "count": 2
     },
     {
-      "label": "Chemistry",
-      "count": 2
-    },
-    {
-      "label": "Social psychology",
+      "label": "Computer security",
       "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "University of Life Sciences \"King Mihai I\" from Timisoara",
-      "count": 26
-    },
-    {
-      "label": "University of Agronomic Sciences and Veterinary Medicine of Bucharest",
+      "label": "University of Oradea",
       "count": 6
     },
     {
-      "label": "Russian Academy of Sciences",
+      "label": "University of Zagreb",
+      "count": 5
+    },
+    {
+      "label": "University of Rijeka",
       "count": 3
     },
     {
-      "label": "Fudan University",
+      "label": "National University of Sciences and Technology",
       "count": 3
     },
     {
-      "label": "Zhejiang University",
+      "label": "Polish Air Force Academy",
       "count": 3
     },
     {
-      "label": "Institute for Fundamental Physics of the Universe",
+      "label": "Technical University of Cluj-Napoca",
       "count": 2
     },
     {
-      "label": "Tianjin Normal University",
+      "label": "Almaty Humanitarian-Economic University",
       "count": 2
     },
     {
-      "label": "Universidad Nacional Autónoma de México",
+      "label": "Ministry of Internal Affairs of the Republic of Kazakhstan",
       "count": 2
     },
     {
-      "label": "Chinese Academy of Sciences",
+      "label": "Croatian Biospeleological Society",
       "count": 2
     },
     {
-      "label": "Kyoto University",
+      "label": "Islamic Azad University",
       "count": 2
     }
   ],
   "topCountries": [
     {
+      "label": "IN",
+      "count": 24
+    },
+    {
+      "label": "PK",
+      "count": 19
+    },
+    {
+      "label": "HR",
+      "count": 18
+    },
+    {
       "label": "CN",
-      "count": 55
+      "count": 18
     },
     {
       "label": "RO",
-      "count": 35
-    },
-    {
-      "label": "MX",
-      "count": 31
-    },
-    {
-      "label": "US",
       "count": 17
     },
     {
-      "label": "GB",
-      "count": 13
+      "label": "US",
+      "count": 11
     },
     {
-      "label": "TR",
-      "count": 13
-    },
-    {
-      "label": "JP",
+      "label": "PL",
       "count": 9
     },
     {
-      "label": "RU",
+      "label": "ID",
       "count": 8
     },
     {
-      "label": "KR",
+      "label": "TR",
       "count": 8
     },
     {
-      "label": "CA",
-      "count": 8
+      "label": "NG",
+      "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Arthur Jeremy Willsey",
-      "count": 29304
+      "label": "Cláudio Ricci",
+      "count": 14921
     },
     {
-      "label": "Stefano Zibetti",
-      "count": 25166
+      "label": "Bożena Czerny",
+      "count": 12756
     },
     {
-      "label": "Michaela Hirschmann",
-      "count": 22987
+      "label": "Patrick Solé",
+      "count": 10137
     },
     {
-      "label": "Martin Kampmann",
-      "count": 17900
+      "label": "Sylvain Guilley",
+      "count": 8754
     },
     {
-      "label": "Hani Goodarzi",
-      "count": 16854
+      "label": "Olivier Rioul",
+      "count": 7749
     },
     {
-      "label": "Fabio Fontanot",
-      "count": 16251
+      "label": "Vinoth Ramalingam",
+      "count": 3356
     },
     {
-      "label": "Hyun Uk Kim",
-      "count": 15893
+      "label": "Xinwu Cao",
+      "count": 3050
     },
     {
-      "label": "Francesco La Barbera",
-      "count": 7484
+      "label": "Poupak Rahimzadeh",
+      "count": 1990
     },
     {
-      "label": "Ruilin Tian",
-      "count": 3531
+      "label": "Seyed Hamid Reza Faiz",
+      "count": 1988
     },
     {
-      "label": "Ki Yong Chung",
-      "count": 2589
+      "label": "Marzena Śniegowska",
+      "count": 1547
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 228
-    },
-    {
-      "label": "Research facility",
-      "count": 20
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 19
+      "count": 176
     },
     {
       "label": "Government",
-      "count": 10
+      "count": 9
     },
     {
-      "label": "Nonprofit / institute",
-      "count": 5
+      "label": "Hospital / healthcare",
+      "count": 8
     },
     {
       "label": "Archive",
-      "count": 2
-    },
-    {
-      "label": "Company",
-      "count": 1
+      "count": 6
     },
     {
       "label": "Organization",
+      "count": 5
+    },
+    {
+      "label": "Nonprofit / institute",
+      "count": 4
+    },
+    {
+      "label": "Research facility",
+      "count": 4
+    },
+    {
+      "label": "Company",
       "count": 1
     }
   ]
