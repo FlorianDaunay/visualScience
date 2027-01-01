@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-31T14:36:34.426Z",
+  "generatedAt": "2027-01-01T14:59:56.004Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 489,
-  "totalInstitutions": 182,
-  "totalCitations": 35,
-  "averageCitations": 0.2,
-  "openAccessRatio": 0.9625,
+  "totalResearchers": 550,
+  "totalInstitutions": 214,
+  "totalCitations": 342,
+  "averageCitations": 2.1,
+  "openAccessRatio": 0.9,
   "weeklySeries": [
     {
       "weekStart": "2026-12-28",
@@ -15,6 +15,10 @@
   "topConcepts": [
     {
       "label": "Computer science",
+      "count": 13
+    },
+    {
+      "label": "Inference",
       "count": 9
     },
     {
@@ -22,15 +26,7 @@
       "count": 8
     },
     {
-      "label": "Big data",
-      "count": 8
-    },
-    {
-      "label": "Medicine",
-      "count": 6
-    },
-    {
-      "label": "Humanities",
+      "label": "Multivariate statistics",
       "count": 5
     },
     {
@@ -38,180 +34,180 @@
       "count": 5
     },
     {
-      "label": "Physics",
+      "label": "Chemistry",
+      "count": 4
+    },
+    {
+      "label": "Quantile",
       "count": 3
     },
     {
-      "label": "Cancer research",
-      "count": 2
+      "label": "Nonparametric statistics",
+      "count": 3
     },
     {
-      "label": "Biology",
-      "count": 2
+      "label": "Regression",
+      "count": 3
     },
     {
-      "label": "Computer security",
-      "count": 2
+      "label": "Medicine",
+      "count": 3
     }
   ],
   "topInstitutions": [
     {
-      "label": "University of Oradea",
-      "count": 6
+      "label": "Fudan University",
+      "count": 7
     },
     {
-      "label": "University of Zagreb",
+      "label": "Nankai University",
       "count": 5
     },
     {
-      "label": "University of Rijeka",
-      "count": 3
+      "label": "Chinese University of Hong Kong",
+      "count": 5
     },
     {
-      "label": "National University of Sciences and Technology",
-      "count": 3
+      "label": "Purdue University West Lafayette",
+      "count": 5
     },
     {
-      "label": "Polish Air Force Academy",
-      "count": 3
+      "label": "Northeast Normal University",
+      "count": 4
     },
     {
-      "label": "Technical University of Cluj-Napoca",
-      "count": 2
+      "label": "Cornell University",
+      "count": 4
     },
     {
-      "label": "Almaty Humanitarian-Economic University",
-      "count": 2
+      "label": "University of Science and Technology of China",
+      "count": 4
     },
     {
-      "label": "Ministry of Internal Affairs of the Republic of Kazakhstan",
-      "count": 2
+      "label": "University of Wisconsin–Madison",
+      "count": 4
     },
     {
-      "label": "Croatian Biospeleological Society",
-      "count": 2
+      "label": "University of Michigan",
+      "count": 4
     },
     {
-      "label": "Islamic Azad University",
-      "count": 2
+      "label": "Renmin University of China",
+      "count": 4
     }
   ],
   "topCountries": [
     {
-      "label": "IN",
-      "count": 24
-    },
-    {
-      "label": "PK",
-      "count": 19
-    },
-    {
-      "label": "HR",
-      "count": 18
+      "label": "US",
+      "count": 97
     },
     {
       "label": "CN",
-      "count": 18
+      "count": 67
     },
     {
-      "label": "RO",
-      "count": 17
+      "label": "JP",
+      "count": 20
     },
     {
-      "label": "US",
+      "label": "CA",
       "count": 11
     },
     {
-      "label": "PL",
-      "count": 9
-    },
-    {
-      "label": "ID",
+      "label": "HK",
       "count": 8
     },
     {
-      "label": "TR",
+      "label": "KR",
       "count": 8
     },
     {
-      "label": "NG",
+      "label": "DE",
+      "count": 8
+    },
+    {
+      "label": "IN",
+      "count": 8
+    },
+    {
+      "label": "GB",
+      "count": 6
+    },
+    {
+      "label": "ES",
       "count": 6
     }
   ],
   "topResearchers": [
     {
-      "label": "Cláudio Ricci",
-      "count": 14921
+      "label": "T. Tony Cai",
+      "count": 27971
     },
     {
-      "label": "Bożena Czerny",
-      "count": 12756
+      "label": "Hernando C. Ombao",
+      "count": 7746
     },
     {
-      "label": "Patrick Solé",
-      "count": 10137
+      "label": "Changliang Zou",
+      "count": 6291
     },
     {
-      "label": "Sylvain Guilley",
-      "count": 8754
+      "label": "Andrea Volkamer",
+      "count": 5604
     },
     {
-      "label": "Olivier Rioul",
-      "count": 7749
+      "label": "Zhaojun Wang",
+      "count": 4449
     },
     {
-      "label": "Vinoth Ramalingam",
-      "count": 3356
+      "label": "Masanobu Taniguchi",
+      "count": 3565
     },
     {
-      "label": "Xinwu Cao",
-      "count": 3050
+      "label": "Esther Heid",
+      "count": 2664
     },
     {
-      "label": "Poupak Rahimzadeh",
-      "count": 1990
+      "label": "Kristof Hoorelbeke",
+      "count": 2507
     },
     {
-      "label": "Seyed Hamid Reza Faiz",
-      "count": 1988
+      "label": "Wenguang Sun",
+      "count": 2148
     },
     {
-      "label": "Marzena Śniegowska",
-      "count": 1547
+      "label": "Naved Iqbal",
+      "count": 1922
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 176
-    },
-    {
-      "label": "Government",
-      "count": 9
+      "count": 251
     },
     {
       "label": "Hospital / healthcare",
-      "count": 8
-    },
-    {
-      "label": "Archive",
-      "count": 6
-    },
-    {
-      "label": "Organization",
-      "count": 5
-    },
-    {
-      "label": "Nonprofit / institute",
-      "count": 4
+      "count": 11
     },
     {
       "label": "Research facility",
-      "count": 4
+      "count": 11
+    },
+    {
+      "label": "Government",
+      "count": 8
+    },
+    {
+      "label": "Organization",
+      "count": 3
     },
     {
       "label": "Company",
-      "count": 1
+      "count": 3
+    },
+    {
+      "label": "Nonprofit / institute",
+      "count": 2
     }
   ]
 }
