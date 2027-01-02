@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2027-01-01T14:59:56.004Z",
+  "generatedAt": "2027-01-02T13:47:12.557Z",
   "totalDiscoveries": 160,
-  "totalResearchers": 550,
-  "totalInstitutions": 214,
-  "totalCitations": 342,
-  "averageCitations": 2.1,
-  "openAccessRatio": 0.9,
+  "totalResearchers": 652,
+  "totalInstitutions": 152,
+  "totalCitations": 59,
+  "averageCitations": 0.4,
+  "openAccessRatio": 0.95,
   "weeklySeries": [
     {
       "weekStart": "2026-12-28",
@@ -14,200 +14,196 @@
   ],
   "topConcepts": [
     {
-      "label": "Computer science",
-      "count": 13
-    },
-    {
-      "label": "Inference",
-      "count": 9
+      "label": "Medicine",
+      "count": 23
     },
     {
       "label": "Psychology",
-      "count": 8
+      "count": 10
     },
     {
-      "label": "Multivariate statistics",
+      "label": "Biology",
+      "count": 7
+    },
+    {
+      "label": "Humanities",
       "count": 5
     },
     {
-      "label": "Mathematics",
-      "count": 5
-    },
-    {
-      "label": "Chemistry",
+      "label": "Computer science",
       "count": 4
     },
     {
-      "label": "Quantile",
-      "count": 3
+      "label": "Physics",
+      "count": 4
     },
     {
-      "label": "Nonparametric statistics",
-      "count": 3
+      "label": "Mathematics",
+      "count": 4
     },
     {
-      "label": "Regression",
-      "count": 3
+      "label": "Materials science",
+      "count": 2
     },
     {
-      "label": "Medicine",
-      "count": 3
+      "label": "Championship",
+      "count": 2
+    },
+    {
+      "label": "Chemistry",
+      "count": 2
     }
   ],
   "topInstitutions": [
     {
-      "label": "Fudan University",
-      "count": 7
+      "label": "IPB University",
+      "count": 10
     },
     {
-      "label": "Nankai University",
-      "count": 5
+      "label": "National Research and Innovation Agency",
+      "count": 6
     },
     {
-      "label": "Chinese University of Hong Kong",
-      "count": 5
+      "label": "Universidade Federal Fluminense",
+      "count": 3
     },
     {
-      "label": "Purdue University West Lafayette",
-      "count": 5
+      "label": "Universitas Sebelas Maret",
+      "count": 3
     },
     {
-      "label": "Northeast Normal University",
-      "count": 4
+      "label": "Malikussaleh University",
+      "count": 3
     },
     {
-      "label": "Cornell University",
-      "count": 4
+      "label": "University of Colombo",
+      "count": 3
     },
     {
-      "label": "University of Science and Technology of China",
-      "count": 4
+      "label": "Universitas Muhammadiyah Magelang",
+      "count": 2
     },
     {
-      "label": "University of Wisconsin–Madison",
-      "count": 4
+      "label": "Universitas Buana Perjuangan Karawang",
+      "count": 2
     },
     {
-      "label": "University of Michigan",
-      "count": 4
+      "label": "Université de Yaoundé I",
+      "count": 2
     },
     {
-      "label": "Renmin University of China",
-      "count": 4
+      "label": "Universidade Estadual de Campinas (UNICAMP)",
+      "count": 2
     }
   ],
   "topCountries": [
     {
+      "label": "ID",
+      "count": 86
+    },
+    {
+      "label": "BR",
+      "count": 30
+    },
+    {
       "label": "US",
-      "count": 97
+      "count": 13
     },
     {
       "label": "CN",
-      "count": 67
-    },
-    {
-      "label": "JP",
-      "count": 20
-    },
-    {
-      "label": "CA",
-      "count": 11
-    },
-    {
-      "label": "HK",
       "count": 8
     },
     {
-      "label": "KR",
-      "count": 8
-    },
-    {
-      "label": "DE",
-      "count": 8
+      "label": "MY",
+      "count": 7
     },
     {
       "label": "IN",
-      "count": 8
+      "count": 4
     },
     {
-      "label": "GB",
-      "count": 6
+      "label": "NG",
+      "count": 4
     },
     {
-      "label": "ES",
-      "count": 6
+      "label": "BF",
+      "count": 4
+    },
+    {
+      "label": "LK",
+      "count": 3
+    },
+    {
+      "label": "CM",
+      "count": 3
     }
   ],
   "topResearchers": [
     {
-      "label": "T. Tony Cai",
-      "count": 27971
+      "label": "Henry T. Nguyen",
+      "count": 41556
     },
     {
-      "label": "Hernando C. Ombao",
-      "count": 7746
+      "label": "Todd P. Michael",
+      "count": 20238
     },
     {
-      "label": "Changliang Zou",
-      "count": 6291
+      "label": "Wolfgang Busch",
+      "count": 14074
     },
     {
-      "label": "Andrea Volkamer",
-      "count": 5604
+      "label": "Heng Ye",
+      "count": 1750
     },
     {
-      "label": "Zhaojun Wang",
-      "count": 4449
+      "label": "Yenan Chen",
+      "count": 1728
     },
     {
-      "label": "Masanobu Taniguchi",
-      "count": 3565
+      "label": "Stanislav Minsker",
+      "count": 1677
     },
     {
-      "label": "Esther Heid",
-      "count": 2664
+      "label": "Sunghwan Jung",
+      "count": 1425
     },
     {
-      "label": "Kristof Hoorelbeke",
-      "count": 2507
+      "label": "Helen Blank",
+      "count": 1062
     },
     {
-      "label": "Wenguang Sun",
-      "count": 2148
+      "label": "Ling Zhang",
+      "count": 896
     },
     {
-      "label": "Naved Iqbal",
-      "count": 1922
+      "label": "Aditya Kolakoti",
+      "count": 864
     }
   ],
   "institutionTypes": [
     {
       "label": "University / school",
-      "count": 251
-    },
-    {
-      "label": "Hospital / healthcare",
-      "count": 11
-    },
-    {
-      "label": "Research facility",
-      "count": 11
+      "count": 168
     },
     {
       "label": "Government",
       "count": 8
     },
     {
-      "label": "Organization",
-      "count": 3
+      "label": "Hospital / healthcare",
+      "count": 8
     },
     {
       "label": "Company",
-      "count": 3
+      "count": 2
     },
     {
       "label": "Nonprofit / institute",
-      "count": 2
+      "count": 1
+    },
+    {
+      "label": "Organization",
+      "count": 1
     }
   ]
 }
